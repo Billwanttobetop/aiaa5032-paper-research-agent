@@ -1,0 +1,342 @@
+{
+  "table_id": "arxiv_2205_14865::tab_001",
+  "paper_id": "arxiv_2205_14865",
+  "display_label": "Table 3",
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      162.18,
+      488.66,
+      285.8,
+      554.4
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td></td><td>Base</td><td>New</td><td>H.</td></tr><tr><td>CLIP</td><td>61.72</td><td>65.91</td><td>63.64</td></tr><tr><td>CoOp</td><td>71.96</td><td>61.26</td><td>65.58</td></tr><tr><td>CoCoOp</td><td>72.23</td><td>60.77</td><td>65.35</td></tr><tr><td>ProGrad</td><td>73.29</td><td>65.96</td><td>69.06</td></tr></tbody></table>",
+  "caption": "Table 3: Averaged accuracy (%) over 11 datasets for base-to-new generalization.",
+  "caption_element_id": "arxiv_2205_14865::el_0078",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2205_14865::chk_0014"
+  ],
+  "num_rows": 5,
+  "num_cols": 4,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H.",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.91",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.64",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "H."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.96",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.26",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "H."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.35",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "H."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ProGrad",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.96",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_001::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.06",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "H."
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

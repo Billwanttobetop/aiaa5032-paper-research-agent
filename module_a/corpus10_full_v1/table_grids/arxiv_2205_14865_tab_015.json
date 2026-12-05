@@ -1,0 +1,319 @@
+{
+  "table_id": "arxiv_2205_14865::tab_015",
+  "paper_id": "arxiv_2205_14865",
+  "display_label": null,
+  "location": {
+    "pdf_page": 17,
+    "bbox": [
+      227.05,
+      129.1,
+      310.28,
+      353.23
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Base New</td><td>H</td></tr><tr><td>64.4659.9965.4957.7066.2158.01</td><td>62.1461.3561.84</td></tr><tr><td>66.9660.04</td><td>63.23</td></tr><tr><td>(f) Flowers</td><td>102.</td></tr><tr><td>Base New</td><td>H</td></tr><tr><td>64.1070.9289.3362.7788.0766.26</td><td>67.3473.7375.62</td></tr><tr><td>88.1969.38</td><td>77.66</td></tr><tr><td colspan=2>(j) DTD.</td></tr><tr><td>Base New</td><td>H</td></tr><tr><td>49.3154.3567.7143.9263.5440.78</td><td>51.7153.2849.68</td></tr><tr><td>66.9053.06</td><td>59.18</td></tr></table>",
+  "caption": "(b) ImageNet.",
+  "caption_element_id": "arxiv_2205_14865::el_0164",
+  "footnotes": [],
+  "referring_chunk_ids": [],
+  "num_rows": 11,
+  "num_cols": 2,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.4659.9965.4957.7066.2158.01",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.1461.3561.84",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.9660.04",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "66.9660.04"
+      ],
+      "col_header_path": [
+        "H",
+        "62.1461.3561.84"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "(f) Flowers",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "102.",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.1070.9289.3362.7788.0766.26",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.3473.7375.62",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.1969.38",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.66",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "88.1969.38"
+      ],
+      "col_header_path": [
+        "67.3473.7375.62"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 2,
+      "text": "(j) DTD.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r8c0",
+      "row": 8,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r9c0",
+      "row": 9,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49.3154.3567.7143.9263.5440.78",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r9c1",
+      "row": 9,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "51.7153.2849.68",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r10c0",
+      "row": 10,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.9053.06",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_015::r10c1",
+      "row": 10,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "(j) DTD.",
+        "66.9053.06"
+      ],
+      "col_header_path": [
+        "51.7153.2849.68"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

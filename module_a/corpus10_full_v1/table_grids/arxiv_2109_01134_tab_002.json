@@ -1,0 +1,120 @@
+{
+  "table_id": "arxiv_2109_01134::tab_002",
+  "paper_id": "arxiv_2109_01134",
+  "display_label": "Table 3",
+  "location": {
+    "pdf_page": 9,
+    "bbox": [
+      103.58,
+      389.8,
+      217.87,
+      433.57
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td></td><td>Avg %</td></tr><tr><td>[V]1[V]2[V]3[V]4</td><td>72.65</td></tr><tr><td>\"a photo of a\"</td><td>72.65</td></tr></tbody></table>",
+  "caption": "Table 3 Random vs manual initialization.",
+  "caption_element_id": "arxiv_2109_01134::el_0093",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2109_01134::chk_0013"
+  ],
+  "num_rows": 3,
+  "num_cols": 2,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2109_01134::tab_002::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_002::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Avg %",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_002::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "[V]1[V]2[V]3[V]4",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_002::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.65",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "[V]1[V]2[V]3[V]4"
+      ],
+      "col_header_path": [
+        "Avg %"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_002::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a\"",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_002::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.65",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "\"a photo of a\""
+      ],
+      "col_header_path": [
+        "Avg %"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

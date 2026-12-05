@@ -1,0 +1,600 @@
+{
+  "table_id": "arxiv_2211_02219::tab_003",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": null,
+  "location": {
+    "pdf_page": 9,
+    "bbox": [
+      121.18,
+      444.31,
+      488.38,
+      526.68
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td></td><td>Source ImageNet</td><td>ImageNet-V2</td><td>Target ImageNet-Sketch</td><td>ImageNet-A</td><td>ImageNet-R</td></tr><tr><td>Zero-shot CLIP</td><td>58.18</td><td>51.34</td><td>33.32</td><td>21.65</td><td>56.00</td></tr><tr><td>CoOp</td><td>59.74</td><td>52.52</td><td>31.42</td><td>22.25</td><td>53.51</td></tr><tr><td>CoCoOp</td><td>61.01</td><td>53.87</td><td>32.65</td><td>22.56</td><td>54.31</td></tr><tr><td>CoOp + SubPT</td><td>62.48</td><td>55.36</td><td>34.73</td><td>23.95</td><td>57.58</td></tr><tr><td>CoOp + SubPT + NFL</td><td>62.58</td><td>55.44</td><td>35.30</td><td>24.52</td><td>58.64</td></tr></tbody></table>",
+  "caption": "COMPARISON WITH STATE-OF-THE-ART APPROACHES ON DOMAIN GENERALIZATION. BEST AND SECOND BEST RESULTS ARE HIGHLIGHTED.",
+  "caption_element_id": "arxiv_2211_02219::el_0122",
+  "footnotes": [],
+  "referring_chunk_ids": [],
+  "num_rows": 6,
+  "num_cols": 6,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Source ImageNet",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet-V2",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Target ImageNet-Sketch",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet-A",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r0c5",
+      "row": 0,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet-R",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Zero-shot CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Zero-shot CLIP"
+      ],
+      "col_header_path": [
+        "Source ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "51.34",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Zero-shot CLIP"
+      ],
+      "col_header_path": [
+        "ImageNet-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "33.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Zero-shot CLIP"
+      ],
+      "col_header_path": [
+        "Target ImageNet-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "21.65",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Zero-shot CLIP"
+      ],
+      "col_header_path": [
+        "ImageNet-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Zero-shot CLIP"
+      ],
+      "col_header_path": [
+        "ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Source ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "52.52",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ImageNet-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "31.42",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target ImageNet-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "22.25",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ImageNet-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "53.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Source ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "53.87",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "ImageNet-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "32.65",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Target ImageNet-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "22.56",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "ImageNet-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "54.31",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp + SubPT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "Source ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "55.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "ImageNet-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "34.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "Target ImageNet-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "23.95",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "ImageNet-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "57.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp + SubPT + NFL",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "Source ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "55.44",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "ImageNet-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "35.30",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "Target ImageNet-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "24.52",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "ImageNet-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_003::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.64",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "ImageNet-R"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

@@ -1,0 +1,342 @@
+{
+  "table_id": "arxiv_2211_02219::tab_005",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": "Table 6",
+  "location": {
+    "pdf_page": 9,
+    "bbox": [
+      319.46,
+      582.91,
+      553.86,
+      630.43
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Text prompt</td><td>mIoU</td><td>mACC</td><td>mIoU-novel</td><td>pACC-novel</td></tr><tr><td>Manual</td><td>36.99</td><td>50.97</td><td>27.29</td><td>29.48</td></tr><tr><td>Learnt</td><td>35.88</td><td>50.68</td><td>29.61</td><td>39.83</td></tr><tr><td>Learnt + SubPT</td><td>37.89</td><td>51.36</td><td>32.84</td><td>42.13</td></tr></tbody></table>",
+  "caption": "TABLE VI PERFORMANCE ON ZERO-SHOT SEMANTIC SEGMENTATION. BEST RESULTS ARE HIGHLIGHTED.",
+  "caption_element_id": "arxiv_2211_02219::el_0127",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2211_02219::chk_0022"
+  ],
+  "num_rows": 4,
+  "num_cols": 5,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Text prompt",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mIoU",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mACC",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mIoU-novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "pACC-novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Manual",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "36.99",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Manual"
+      ],
+      "col_header_path": [
+        "mIoU"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50.97",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Manual"
+      ],
+      "col_header_path": [
+        "mACC"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "27.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Manual"
+      ],
+      "col_header_path": [
+        "mIoU-novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "29.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Manual"
+      ],
+      "col_header_path": [
+        "pACC-novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Learnt",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "35.88",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt"
+      ],
+      "col_header_path": [
+        "mIoU"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50.68",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt"
+      ],
+      "col_header_path": [
+        "mACC"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "29.61",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt"
+      ],
+      "col_header_path": [
+        "mIoU-novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "39.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt"
+      ],
+      "col_header_path": [
+        "pACC-novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Learnt + SubPT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "37.89",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt + SubPT"
+      ],
+      "col_header_path": [
+        "mIoU"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "51.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt + SubPT"
+      ],
+      "col_header_path": [
+        "mACC"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "32.84",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt + SubPT"
+      ],
+      "col_header_path": [
+        "mIoU-novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_005::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "42.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learnt + SubPT"
+      ],
+      "col_header_path": [
+        "pACC-novel"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

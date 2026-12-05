@@ -1,0 +1,5 @@
+# 上传 PDF 解析（可选；不装也能用 Full10 语料和对话）
+pypdf>=5.0
+
+# Teammate B retrieval dependencies
+-r module_b/requirements.txt

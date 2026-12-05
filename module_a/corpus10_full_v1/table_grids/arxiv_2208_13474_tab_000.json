@@ -1,0 +1,199 @@
+{
+  "table_id": "arxiv_2208_13474::tab_000",
+  "paper_id": "arxiv_2208_13474",
+  "display_label": "Table 1",
+  "location": {
+    "pdf_page": 5,
+    "bbox": [
+      312.73,
+      114.05,
+      537.34,
+      191.66
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Method</td><td>prompt context&#x27;s proximity</td><td>task&#x27;s proximity</td></tr><tr><td>Hard</td><td>0</td><td>N/A</td></tr><tr><td>Soft</td><td> $\\| \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { k } - \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { t } \\|$ </td><td> $\\| \\pmb { g } _ { k } - \\pmb { g } _ { t } \\| ,   \\pmb { g } _ { * } = g ( \\pmb { u } _ { * } )$ </td></tr><tr><td>Soft w/o TE</td><td> $\\| \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { k } - \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { t } \\|$ </td><td> $\\| { \\pmb g } _ { k } - { \\pmb g } _ { t } \\| ,$  9* is unconstrained</td></tr></table>",
+  "caption": "Table 1. Prompt context's and task's proximity in different methods. ‘Soft w/o TE’ denotes the text encoder in SoftCPT's meta network is removed. Refer to Section 4.4 for more details.",
+  "caption_element_id": "arxiv_2208_13474::el_0071",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2208_13474::chk_0016",
+    "arxiv_2208_13474::chk_0017"
+  ],
+  "num_rows": 4,
+  "num_cols": 3,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "prompt context's proximity",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "task's proximity",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Hard",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Hard"
+      ],
+      "col_header_path": [
+        "prompt context's proximity"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Hard"
+      ],
+      "col_header_path": [
+        "task's proximity"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Soft",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\| \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { k } - \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { t } \\|$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\| \\pmb { g } _ { k } - \\pmb { g } _ { t } \\| , \\pmb { g } _ { * } = g ( \\pmb { u } _ { * } )$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Soft w/o TE",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\| \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { k } - \\boldsymbol { W } ^ { T } \\boldsymbol { g } _ { t } \\|$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_000::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\| { \\pmb g } _ { k } - { \\pmb g } _ { t } \\| ,$ 9* is unconstrained",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

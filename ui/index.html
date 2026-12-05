@@ -1,0 +1,1563 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Research · 论文研究助手</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%2711%27 fill=%27%233b5bdb%27/%3E%3Ctext x=%2712%27 y=%2728%27 fill=%27white%27 font-size=%2727%27 font-family=%27sans-serif%27%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f6f7f9; --surface:#ffffff; --surface-2:#fafbfc;
+    --line:#e7e9ef; --line-strong:#d8dbe4;
+    --ink:#161a22; --muted:#6b7280; --faint:#9aa1ad;
+    --accent:#3b5bdb; --accent-ink:#2f49b0; --accent-weak:#eef1fd;
+    --ok:#12805c; --ok-weak:#e9f7f0;
+    --warn:#b45309; --warn-weak:#fdf3e3;
+    --bad:#b42318; --bad-weak:#fdecea;
+    --radius:12px; --radius-sm:9px;
+    --shadow:0 1px 2px rgba(16,24,40,.04), 0 1px 3px rgba(16,24,40,.06);
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+       display:flex;flex-direction:column;overflow:hidden}
+
+  /* ---------- 顶栏 ---------- */
+  .topbar{height:56px;flex:none;display:flex;align-items:center;gap:14px;
+          padding:0 20px;background:var(--surface);border-bottom:1px solid var(--line);z-index:20}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:650;font-size:15px;letter-spacing:-.01em}
+  .brand .mark{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#4c6ef5,#3b5bdb);
+               display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700}
+  .chip{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;
+        border:1px solid var(--line);border-radius:999px;background:var(--surface-2);
+        font-size:12px;color:var(--muted);white-space:nowrap}
+  .chip b{color:var(--ink);font-weight:600}
+  .topbar .spacer{flex:1}
+  .iconbtn{height:32px;padding:0 12px;border:1px solid var(--line);background:var(--surface);
+           border-radius:8px;cursor:pointer;font:500 12.5px inherit;color:var(--ink)}
+  .iconbtn:hover{border-color:var(--line-strong);background:var(--surface-2)}
+
+  /* ---------- 三栏 ---------- */
+  .app{flex:1;display:grid;grid-template-columns:232px minmax(0,1fr) 360px;
+       min-height:0;transition:grid-template-columns .18s ease}
+  body.tools-closed .app{grid-template-columns:232px minmax(0,1fr) 0}
+  body.tools-closed .drawer{display:none}
+  body.reader-focus .app{grid-template-columns:0 minmax(0,1fr) 0}
+  body.reader-focus .sidebar,body.reader-focus .drawer{display:none}
+
+  .sidebar{grid-column:1;border-right:1px solid var(--line);background:var(--surface);
+           display:flex;flex-direction:column;min-height:0}
+  .side-head{display:flex;align-items:center;justify-content:space-between;
+             padding:16px 16px 8px;font-size:11.5px;letter-spacing:.08em;
+             text-transform:uppercase;color:var(--faint);font-weight:600}
+  .side-list{flex:1;overflow-y:auto;padding:4px 10px 10px}
+  .proj{padding:10px 11px;border:1px solid transparent;border-radius:10px;cursor:pointer;margin-bottom:4px}
+  .proj:hover{background:var(--surface-2)}
+  .proj.active{background:var(--accent-weak);border-color:#d7defb}
+  .proj .pname{font-weight:600;font-size:13.5px;display:flex;align-items:center;gap:7px}
+  .proj .dot{width:6px;height:6px;border-radius:50%;background:var(--faint);flex:none}
+  .proj.active .dot{background:var(--accent)}
+  .proj .pfolder{font:11px var(--mono);color:var(--faint);margin:3px 0 0 13px;
+                 overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .proj .pmeta{font-size:11.5px;color:var(--muted);margin:4px 0 0 13px}
+  .side-foot{padding:10px 12px 14px;border-top:1px solid var(--line)}
+  .side-foot .iconbtn{width:100%;justify-content:center}
+
+  .main{grid-column:2;overflow-y:auto;min-width:0;padding:22px 26px 40px}
+  .main-inner{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+
+  /* ---------- 抽屉 ---------- */
+  .drawer{grid-column:3;border-left:1px solid var(--line);background:var(--surface);
+          overflow-y:auto;min-width:0;padding:16px}
+  .drawer h2{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);
+             margin:0 0 10px;font-weight:600;display:flex;align-items:center;gap:8px}
+  .drawer h2 .spacer{flex:1}
+
+  /* ---------- 通用组件 ---------- */
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+        box-shadow:var(--shadow);padding:18px}
+  .card.pad-sm{padding:14px}
+  .card h3{margin:0 0 12px;font-size:13px;font-weight:650;display:flex;align-items:center;gap:8px}
+  .card h3 .right{margin-left:auto;font-weight:500;font-size:12px;color:var(--muted)}
+  .tabs{display:flex;gap:4px;padding:4px;background:var(--surface);border:1px solid var(--line);
+        border-radius:11px;box-shadow:var(--shadow);flex-wrap:wrap}
+  .tab{padding:7px 13px;border-radius:8px;cursor:pointer;font-size:13px;color:var(--muted);
+       border:none;background:transparent;font-family:inherit}
+  .tab:hover{color:var(--ink);background:var(--surface-2)}
+  .tab.active{background:var(--accent);color:#fff;font-weight:600}
+
+  textarea,input[type=text],input:not([type]),select{
+    width:100%;border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:10px 12px;font:14px/1.55 inherit;color:inherit;background:var(--surface);
+    transition:border-color .12s, box-shadow .12s}
+  textarea{resize:vertical;min-height:84px}
+  textarea:focus,input:focus,select:focus{outline:none;border-color:var(--accent);
+    box-shadow:0 0 0 3px var(--accent-weak)}
+  label.field{display:block;font-size:12px;color:var(--muted);margin:0 0 6px}
+
+  button{border-radius:var(--radius-sm);padding:9px 14px;font:600 13px inherit;cursor:pointer;
+         border:1px solid transparent;transition:background .12s,border-color .12s}
+  button.primary{background:var(--accent);color:#fff}
+  button.primary:hover{background:var(--accent-ink)}
+  button.ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+  button.ghost:hover{background:var(--surface-2);border-color:var(--line-strong)}
+  button.small{padding:5px 10px;font-size:12px;font-weight:500}
+  button:disabled{opacity:.5;cursor:not-allowed}
+
+  .row{display:flex;gap:10px}
+  .row > *{flex:1}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  .actions.three{grid-template-columns:1fr 1fr 1fr}
+  .actions.one{grid-template-columns:1fr}
+
+  .samples{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 2px}
+  .chip-btn{font-size:12px;border:1px solid var(--line);background:var(--surface-2);
+            border-radius:999px;padding:4px 10px;cursor:pointer;color:var(--muted);
+            max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .chip-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-weak)}
+
+  fieldset{border:1px solid var(--line);border-radius:var(--radius-sm);margin:0;padding:10px 12px;
+           max-height:220px;overflow-y:auto;overflow-x:hidden;min-width:0}
+  legend{font-size:12px;color:var(--muted);padding:0 4px}
+  label.paper{display:flex;align-items:center;gap:9px;padding:5px 4px;border-radius:7px;cursor:pointer;min-width:0}
+  label.paper:hover{background:var(--surface-2)}
+  label.paper input{flex:none}
+  label.paper .pid{font:11.5px var(--mono);color:var(--accent-ink);flex:none}
+  label.paper .title{flex:1;min-width:0;font-size:12.5px;color:var(--muted);
+                     overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tag{font:10.5px var(--mono);border-radius:5px;padding:1px 6px;background:var(--accent-weak);
+       color:var(--accent-ink);flex:none}
+
+  .status{margin-top:10px;font-size:12.5px;color:var(--muted);min-height:18px}
+  .status.err{color:var(--bad);white-space:pre-wrap}
+  .hint{font-size:12px;color:var(--faint);margin:8px 0 0}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;border:1px solid var(--line);
+        border-radius:999px;padding:4px 10px;background:var(--surface-2);color:var(--muted)}
+  .pill b{color:var(--ink);font-weight:600}
+  .pill.ok{border-color:#c9ecdc;background:var(--ok-weak);color:var(--ok)}
+  .pill.bad{border-color:#f3cdc7;background:var(--bad-weak);color:var(--bad)}
+
+  .answer{white-space:pre-wrap;background:var(--surface-2);border:1px solid var(--line);
+          border-radius:10px;padding:14px;font-size:13.5px;line-height:1.65}
+  .empty{color:var(--faint);font-size:13px;text-align:center;padding:26px 10px}
+
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11px;color:var(--faint);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+  tr:last-child td{border-bottom:none}
+  td.mono{font-family:var(--mono);font-size:11px;word-break:break-all}
+
+  /* 工具卡 */
+  .tool{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;
+        background:var(--surface)}
+  .tool-head{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600}
+  .tool-key{font:10.5px var(--mono);background:var(--accent-weak);color:var(--accent-ink);
+            border-radius:5px;padding:1px 6px}
+  .tool-status{margin-left:auto;font:10.5px var(--mono);border-radius:5px;padding:1px 6px}
+  .tool-status.ok{background:var(--ok-weak);color:var(--ok)}
+  .tool-status.off{background:var(--warn-weak);color:var(--warn)}
+  .tool-desc{font-size:11.5px;color:var(--muted);margin-top:4px}
+  .tool-stats{font:11px var(--mono);color:var(--faint);margin-top:5px}
+
+  ol.trace{list-style:none;margin:0;padding:0 0 0 6px;border-left:1px solid var(--line)}
+  ol.trace li{position:relative;padding:6px 0 6px 14px}
+  ol.trace li:before{content:"";position:absolute;left:-4px;top:13px;width:7px;height:7px;
+                     border-radius:50%;background:var(--accent)}
+  .step{font:12px var(--mono);color:var(--muted)}
+  .step b{color:var(--ink);font-weight:600}
+  .st{font:10.5px var(--mono);border-radius:5px;padding:1px 5px;margin-left:6px}
+  .st.ok{background:var(--ok-weak);color:var(--ok)}
+  .st.warn{background:var(--warn-weak);color:var(--warn)}
+  .st.bad{background:var(--bad-weak);color:var(--bad)}
+  .detail{font-size:11.5px;color:var(--faint)}
+
+  /* 搜索结果 */
+  .result{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+  .result:hover{border-color:var(--line-strong)}
+  .r-title{font-weight:600;font-size:13.5px;line-height:1.45}
+  .r-meta{font-size:11.5px;color:var(--faint);margin-top:3px}
+  .r-abstract{font-size:12.5px;color:var(--muted);margin-top:6px;
+              display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .r-actions{display:flex;gap:8px;margin-top:8px;align-items:center;flex-wrap:wrap}
+  .r-actions a{font-size:12px;color:var(--accent);text-decoration:none}
+
+  /* 上传 */
+  .dropzone{border:1.5px dashed var(--line-strong);border-radius:12px;padding:34px 18px;
+            text-align:center;cursor:pointer;background:var(--surface-2);transition:.15s}
+  .dropzone:hover,.dropzone.hover{border-color:var(--accent);background:var(--accent-weak)}
+  .dropzone b{display:block;margin-bottom:6px;font-size:13.5px}
+  .fields dl{display:grid;grid-template-columns:96px 1fr;gap:8px 14px;margin:0;font-size:13px}
+  .fields dt{color:var(--faint)}
+  .fields dd{margin:0}
+
+  /* 阅读器 */
+  .pager{display:flex;align-items:center;gap:10px;margin:10px 0}
+  .pdf-toolbar{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+  #zoomLabel{font-size:12px;color:var(--muted);min-width:46px;text-align:center}
+  .pdf-stage{background:#eef0f4;border:1px solid var(--line);border-radius:10px;padding:14px;
+             height:calc(100vh - 330px);min-height:400px;overflow:auto;
+             display:flex;justify-content:center;align-items:flex-start}
+  #pdfCanvas{background:#fff;box-shadow:0 2px 12px rgba(16,24,40,.14);max-width:100%}
+  .page-text{white-space:pre-wrap;font-size:13px;line-height:1.7;background:var(--surface-2);
+             border:1px solid var(--line);border-radius:10px;padding:14px;
+             max-height:calc(100vh - 290px);overflow-y:auto}
+  .cite{cursor:pointer}
+  .cite:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  /* 笔记 */
+  .note-item{padding:8px 10px;border-radius:8px;cursor:pointer;font-size:12.5px;margin-bottom:2px}
+  .note-item:hover{background:var(--surface-2)}
+  .note-item.active{background:var(--accent-weak);font-weight:600}
+  .note-item .detail{font-weight:400}
+  #noteBody{min-height:240px}
+
+  /* 对话 */
+  .chat{display:flex;flex-direction:column;gap:12px;min-height:340px;max-height:52vh;
+        overflow-y:auto;padding:6px 2px}
+  .msg{padding:11px 14px;border-radius:12px;max-width:86%;white-space:pre-wrap;font-size:13.5px;
+       line-height:1.6}
+  .msg.user{align-self:flex-end;background:var(--accent-weak);color:var(--ink)}
+  .msg.assistant{align-self:flex-start;background:var(--surface);border:1px solid var(--line)}
+  .msg.sys{align-self:center;background:transparent;color:var(--faint);font-size:12px}
+  .chatbar{display:flex;gap:10px;margin-top:12px}
+  .chatbar textarea{min-height:52px}
+  .chatbar button{width:92px;flex:none;align-self:stretch}
+
+  /* 弹窗 */
+  #modal{position:fixed;inset:0;background:rgba(16,24,40,.42);backdrop-filter:blur(2px);
+         display:flex;align-items:center;justify-content:center;z-index:50}
+  #modal.hidden{display:none}
+  .modal-card{background:var(--surface);border-radius:16px;padding:22px;width:min(560px,92vw);
+              max-height:86vh;overflow:auto;box-shadow:0 20px 50px rgba(16,24,40,.22)}
+  .modal-card h3{font-size:16px;margin:0 0 4px}
+  .fslist{max-height:210px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:10px}
+  .fsrow{padding:8px 12px;cursor:pointer;font-size:13px;border-bottom:1px solid var(--line);
+         display:flex;align-items:center;gap:8px}
+  .fsrow:last-child{border-bottom:none}
+  .fsrow:hover{background:var(--accent-weak)}
+
+  .hidden{display:none !important}
+  @media (max-width:1240px){.app{grid-template-columns:220px minmax(0,1fr) 320px}}
+  @media (max-width:1020px){
+    .app{grid-template-columns:0 minmax(0,1fr) 0}
+    .sidebar,.drawer{display:none}
+    .main{padding:16px}
+  }
+
+/* Incremental changes on the DPC interface: separate audiences, same application. */
+body .app,body.tools-closed .app{grid-template-columns:210px minmax(0,1fr)}
+body .drawer{display:none}
+body .main-inner{max-width:1100px}
+body .workspace-heading{display:none}
+body .sidebar .tabs{display:none}
+.tabs{align-items:center}.tab{white-space:nowrap}
+.nav-icon{display:none}
+.progress-note{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);padding:4px 2px}
+.progress-dot{height:6px;width:6px;border-radius:50%;background:var(--accent)}
+.empty-answer{color:var(--muted);text-align:center;padding:24px}
+.page-link{padding:3px 7px;background:var(--accent-weak);color:var(--accent);white-space:nowrap}
+.sources{display:block;overflow-x:auto}.sources td:last-child{min-width:200px}
+.scope-selector{margin-top:12px}
+.developer-only{display:none!important}
+.console-heading{display:flex;justify-content:space-between;align-items:center}.console-heading h2{font-size:18px;letter-spacing:0;color:var(--ink)}
+.console-kicker{color:var(--accent);font-size:11px;margin-bottom:8px;letter-spacing:.06em}
+.console-caption{font-size:12px;color:var(--muted);line-height:1.8}
+.console-tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);margin:16px 0}
+.console-tab{background:transparent;color:var(--muted);border-radius:0;padding:8px 4px;border-bottom:2px solid transparent}
+.console-tab.active{color:var(--accent);border-bottom-color:var(--accent)}
+.stop-explanation{padding:12px;background:var(--accent-weak);border-radius:8px;margin:12px 0;font-size:13px}
+.trace details summary{cursor:pointer;list-style:none}.trace summary:after{content:'＋';float:right}.trace details[open] summary:after{content:'−'}
+.trace pre{font:11px/1.7 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface-2);padding:12px;border:1px solid var(--line);border-radius:8px;max-height:240px;overflow:auto}
+.trace-label{font:11px var(--mono);margin-top:10px;color:var(--muted)}
+.duration-track{height:3px;background:var(--line);margin:8px 0}.duration-fill{height:100%;background:#99aaf0}
+body.tools-view .main,body.tools-view .sidebar{display:none}
+body.tools-view .app{display:block;overflow-y:auto;background:var(--bg)}
+body.tools-view .drawer{display:block;max-width:1040px;margin:24px auto;padding:24px;background:white;border:1px solid var(--line);border-radius:12px;overflow:visible}
+body.tools-view #toolList{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+body.tools-view .developer-only{display:block!important}
+body.tools-view #projectChip,body.tools-view #corpus{display:none}
+body.demo-view .app{grid-template-columns:0 minmax(0,1fr) 380px}
+body.demo-view .sidebar{display:none}body.demo-view .drawer{display:block}
+body.reader-focus .app{grid-template-columns:0 minmax(0,1fr)}
+body.reader-focus .sidebar{display:none}
+#tab-read:not(.hidden){display:grid!important;grid-template-columns:minmax(0,1fr) 300px;gap:16px!important;align-items:start}
+#tab-read>.card{min-width:0}#tab-read>.card:nth-child(2){position:sticky;top:0}
+#tab-read .pdf-stage{height:calc(100vh - 290px)}
+#tab-read .answer{font-size:13px;max-height:50vh;overflow:auto}
+#libraryList .library-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}
+.library-info{min-width:0}.library-title{font-size:13px;font-weight:500}.library-meta{font-size:11px;color:var(--muted);margin-top:4px}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:1050px){#tab-read:not(.hidden){grid-template-columns:1fr!important}#tab-read>.card:nth-child(2){position:static}}
+@media(max-width:760px){body .app,body.tools-closed .app{grid-template-columns:1fr}.sidebar{display:none}.main{grid-column:1;padding:12px}.topbar{padding:0 12px;gap:8px}#modelBadge,#projectChip,#corpus{display:none}.tabs{flex-wrap:nowrap;overflow:auto}.tab{padding:8px}.row{flex-wrap:wrap}body.tools-view .drawer{margin:12px}body.tools-view #toolList{grid-template-columns:1fr}.actions{grid-template-columns:1fr}body.demo-view .app{grid-template-columns:1fr}body.demo-view .drawer{grid-column:1}}
+
+/* Conversation-first surface; the existing tools and reader remain in the same app. */
+body:not(.tools-view):not(.demo-view) .app{grid-template-columns:1fr}
+body:not(.projects-open):not(.tools-view):not(.demo-view) .sidebar{display:none}
+body.projects-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:210px minmax(0,1fr)}
+body:not(.tools-view):not(.demo-view) .main{grid-column:1;padding:18px 28px 0}
+body.projects-open:not(.tools-view):not(.demo-view) .main{grid-column:2}
+body:not(.tools-view):not(.demo-view) #corpus,body:not(.tools-view):not(.demo-view) #projectChip,body:not(.tools-view):not(.demo-view) #modelBadge,body:not(.tools-view) #presentToggle{display:none!important}
+body:not(.demo-view) .main-inner>.tabs,body:not(.demo-view) #workProgress{display:none}
+.workspace-nav{display:flex;gap:6px;align-items:center;max-width:1100px;width:100%;margin:0 auto 12px}
+.workspace-nav button,.workspace-nav summary{background:none;border:0;color:var(--muted);font-size:13px;font-weight:400;padding:7px 12px;cursor:pointer;border-radius:7px;list-style:none}
+.workspace-nav button.active{color:var(--ink);background:#edf0f7;font-weight:500}
+.workspace-nav details{position:relative;margin-left:auto}.workspace-nav details[open] .more-menu{display:flex}
+.more-menu{display:none;position:absolute;right:0;top:34px;min-width:150px;flex-direction:column;align-items:stretch;background:white;border:1px solid var(--line);border-radius:10px;padding:5px;box-shadow:0 8px 24px #15213512;z-index:25}.more-menu button{text-align:left}
+#conversation{width:min(760px,100%);margin:0 auto;min-height:calc(100vh - 128px);display:flex;flex-direction:column}
+.conversation-welcome{text-align:center;margin:auto 0 32px;padding-top:8vh}.conversation-welcome h1{font-size:29px;font-weight:550;letter-spacing:-.7px;margin:0 0 12px}.conversation-welcome p{font-size:14px;color:var(--muted);margin:0}
+#messageThread{display:flex;flex-direction:column;gap:30px;padding:20px 0 32px}.chat-turn{font-size:14px;line-height:1.85;overflow-wrap:anywhere}.chat-turn.user{align-self:flex-end;max-width:85%;background:#eef0f7;padding:10px 16px;border-radius:18px 18px 4px 18px;white-space:pre-wrap}.chat-turn.assistant{width:100%;padding:0 3px}.reply-label{font-size:12px;color:var(--accent);margin-bottom:8px}.reply-body{white-space:pre-wrap}.reply-cites{margin-top:14px}.reply-cites summary{cursor:pointer;font-size:12px;color:var(--muted)}.quote-row{padding:12px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.8}.quote-row .quote-id{font:10px var(--mono);color:var(--faint);overflow-wrap:anywhere}
+.conversation-composer{position:sticky;bottom:0;background:var(--bg);padding:8px 0 20px;margin-top:auto}.composer-box{border:1px solid #dce1eb;background:white;border-radius:18px;padding:12px 14px;box-shadow:0 3px 14px #15213505}.composer-box textarea{border:none;box-shadow:none!important;resize:none;min-height:58px;max-height:180px;padding:4px 2px;background:transparent;font-size:14px}.composer-box textarea:focus{outline:none}.composer-bottom{display:flex;gap:9px;align-items:center}.composer-bottom select{width:auto;max-width:65%;border:0;background:#f5f6fa;font-size:12px;padding:5px 8px;border-radius:8px;overflow:hidden;text-overflow:ellipsis}.attach-btn{font-size:20px!important;color:var(--muted);background:none;padding:0;width:28px;height:30px}.send-research{margin-left:auto;border-radius:50%;width:34px;height:34px;padding:0!important;background:var(--accent);color:#fff;font-size:21px!important}.composer-footnote{text-align:center;color:var(--faint);font-size:11px;margin:8px 0 0}.conversation-suggestions{display:flex;justify-content:center;gap:8px;margin:16px 0 26px;flex-wrap:wrap}.conversation-suggestions button{background:none;border:1px solid var(--line);color:var(--muted);font-size:12px;font-weight:400;padding:6px 12px;border-radius:20px}.conversation-notice{font-size:12px;color:var(--muted);padding:6px 3px;min-height:24px}.conversation-notice.error{color:var(--bad)}
+body.has-conversation .conversation-welcome,body.has-conversation .conversation-suggestions{display:none}
+body.tools-view #conversation,body.demo-view #conversation,body.tools-view .workspace-nav,body.demo-view .workspace-nav{display:none!important}
+#tab-upload .card,#tab-notes .card{box-shadow:none}#tab-upload{max-width:900px;margin:0 auto;width:100%}
+.paper-search-hit{padding:12px 0;border-bottom:1px solid var(--line)}.paper-search-hit b{font-size:13px;font-weight:550}.paper-search-hit small{color:var(--muted)}.paper-search-hit .ghost{margin-top:6px}
+@media(max-width:760px){body:not(.tools-view):not(.demo-view) .main{padding:10px 16px 0}.conversation-welcome h1{font-size:24px}#conversation{min-height:calc(100dvh - 125px)}.workspace-nav button,.workspace-nav summary{font-size:12px;padding:6px 9px}.conversation-suggestions{gap:6px}.composer-bottom select{max-width:65%}.composer-footnote{font-size:10px}}
+
+
+.view-switch{display:flex;gap:3px;background:#f0f2f7;padding:3px;border-radius:9px}.view-switch button{padding:5px 12px;background:none;color:var(--muted);font-size:12px;font-weight:500;border-radius:7px}.view-switch button.active{background:white;color:var(--ink);box-shadow:0 1px 4px #1521350c}
+#readerDialog{width:calc(100vw - 40px);height:calc(100dvh - 40px);max-width:1550px;max-height:none;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overflow:hidden}
+#readerDialog::backdrop{background:#17203850;backdrop-filter:blur(2px)}.reader-dialog-bar{height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--line);background:#fff;gap:15px}.reader-dialog-bar span{font-size:13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.reader-dialog-body{display:grid;grid-template-columns:minmax(0,1fr) 360px;height:calc(100% - 50px)}#readerDocumentPane{min-width:0;overflow:auto;padding:12px}#readerConversationPane{display:flex;flex-direction:column;min-width:0;overflow:auto;border-left:1px solid var(--line);background:white;padding:12px 16px}.reader-chat-title{font-size:12px;color:var(--muted);padding:3px 0 14px}
+#readerDialog #tab-read:not(.hidden){display:block!important}#readerDialog #tab-read>.card{padding:10px;border:0;box-shadow:none;background:transparent}#readerDialog #tab-read>.card:nth-child(2),#readerDialog #readPaper,#readerDialog #tab-read h3,#readerDialog #pdfOpen{display:none}#readerDialog #tab-read .pdf-stage{height:calc(100dvh - 210px);min-height:250px}
+#readerDialog #conversation{width:100%;min-height:0;height:100%;flex:1;margin:0}#readerDialog .conversation-welcome,#readerDialog .conversation-suggestions,#readerDialog .composer-footnote{display:none}#readerDialog #messageThread{gap:20px;padding-top:0}#readerDialog .conversation-composer{bottom:-12px;background:white;padding-bottom:12px}#readerDialog .composer-box{border-radius:13px;padding:8px}#readerDialog .composer-bottom select{max-width:70%;font-size:11px}#readerDialog .chat-turn{font-size:13px}
+@media(max-width:800px){#readerDialog{width:100vw;height:100dvh;border-radius:0;border:0}.reader-dialog-body{grid-template-columns:1fr;grid-template-rows:minmax(200px,50%) minmax(200px,50%)}#readerConversationPane{border-left:0;border-top:1px solid var(--line)}#readerDialog #tab-read .pdf-stage{height:calc(50dvh - 120px);min-height:140px}}
+
+
+body.projects-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:var(--sidebar-width,245px) minmax(0,1fr)}
+body.projects-open:not(.tools-view) .sidebar{display:flex!important;position:relative;grid-column:1;min-width:0;background:#f0f2f7}
+.sidebar .side-head{display:flex;align-items:center;justify-content:space-between}.sidebar .side-list{flex:0 1 auto;max-height:34%;overflow:auto}.sidebar .pfolder{display:none}.sidebar .pmeta{font-size:11px}.sidebar .proj{background:transparent}.sidebar .proj.active{background:#e6eafa}
+.chat-list{flex:1;overflow:auto;padding:0 10px}.saved-chat{display:block;width:100%;text-align:left;background:none;font-size:12px;font-weight:400;padding:9px 10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.saved-chat.active{background:#e3e8f8;color:var(--ink)}.saved-chat:hover{background:#e8ebf2}
+#sidebarResize{position:absolute;right:-3px;top:0;bottom:0;width:6px;cursor:col-resize;touch-action:none;z-index:9}#sidebarResize:hover,#sidebarResize:focus-visible{background:#c4ccef}.tools-view #sidebarToggle{display:none}
+@media(max-width:760px){body.projects-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:1fr}body.projects-open:not(.tools-view) .main{grid-column:1}.sidebar{z-index:20}body.projects-open:not(.tools-view) .sidebar{position:fixed;left:0;top:56px;bottom:0;width:min(var(--sidebar-width,245px),85vw);box-shadow:10px 0 35px #18243718}}
+
+
+.module-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}.module-node{padding:12px;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;gap:3px;font-size:12px}.module-node b{font-size:20px;color:var(--accent)}.module-node small{color:var(--muted)}.module-node.unused{opacity:.5}.module-node.running{border-color:var(--accent);background:var(--accent-weak)}.module-provenance{font-size:12px;color:var(--muted);line-height:1.8;padding:10px 0}.trace .step{font-family:inherit;font-size:13px}.trace>li{padding-bottom:16px}
+@media(max-width:600px){.module-flow{grid-template-columns:1fr 1fr}}
+.model-live{margin:12px 0 18px;padding:13px 16px;background:var(--surface-2);border-radius:10px;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.module-node{padding:9px 12px;flex-direction:row;align-items:center;gap:8px}.module-node b{font-size:16px}.module-node small{margin-left:auto;font-size:10px}.module-flow{gap:8px}.trace .detail{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.console-caption{margin-bottom:14px}.trace .step{gap:12px}.trace .step b{font-weight:500}.trace li:before{top:15px}.trace details[open] summary{margin-bottom:12px}
+@media(max-width:700px){.module-flow{grid-template-columns:repeat(2,1fr)}.module-node small{display:none}}
+#tab-upload>.card:not(:first-child){display:none}.console-checks{font-size:12px;color:var(--muted);margin-bottom:12px}.console-checks>summary{cursor:pointer}#libraryFolder{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Current conversation surface: bubbles and a file/notes rail. */
+.chat-turn.assistant{align-self:flex-start;width:100%;min-width:0;padding:18px 20px;background:white;border:1px solid var(--line);border-radius:4px 18px 18px 18px;box-shadow:0 2px 7px #18243703}
+.reply-label{font-size:11px;margin-bottom:10px;color:var(--muted)}.reply-body.markdown{white-space:normal}
+.markdown{line-height:1.8;overflow-wrap:anywhere;min-width:0}.markdown>:first-child{margin-top:0}.markdown>:last-child{margin-bottom:0}.markdown p{margin:0 0 12px}.markdown h1,.markdown h2,.markdown h3,.markdown h4{line-height:1.5;margin:18px 0 8px}.markdown h1{font-size:21px}.markdown h2{font-size:18px}.markdown h3{font-size:15px}.markdown ul,.markdown ol{padding-left:23px;margin:8px 0 14px}.markdown li{margin:3px 0}.markdown li p{margin:0}.markdown blockquote{border-left:3px solid #dce2f0;padding:4px 14px;margin:12px 0;color:#5f6879;background:#fafbfe}.markdown code{font:12px/1.7 var(--mono);background:#f1f3f8;border-radius:4px;padding:2px 5px}.markdown pre{overflow:auto;max-width:100%;padding:14px;background:#f5f6fa;border:1px solid var(--line);border-radius:9px}.markdown pre code{padding:0;background:none;white-space:pre}.markdown table{display:block;max-width:100%;overflow:auto;border-collapse:collapse;margin:12px 0}.markdown th,.markdown td{padding:7px 11px;border:1px solid var(--line);font-size:13px}.markdown th{background:#f6f7fb}.markdown a{color:var(--accent);text-underline-offset:3px}.markdown hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+#researchScope{display:none!important}.selected-context{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 4px}.selected-context:empty{display:none}.context-chip{display:inline-flex;gap:6px;align-items:center;max-width:100%;font-size:11px;background:#f2f4fb;border:1px solid #e5e9f5;border-radius:7px;padding:4px 7px}.context-chip span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:230px}.context-chip button{background:none;padding:0 2px;color:var(--muted);font-size:14px}.turn-attachments{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}.turn-attachments span{background:#e6eaf4;border-radius:5px;padding:2px 6px;font-size:10px;color:var(--muted)}
+.context-panel{display:none;background:#fcfcfe;border-left:1px solid var(--line);min-width:0;grid-row:1;grid-column:-2/-1;flex-direction:column;overflow:hidden}.context-head{display:flex;align-items:center;justify-content:space-between;padding:18px 16px 5px}.context-head h2{font-size:13px;margin:0;font-weight:600}.context-head>div{display:flex;gap:3px}.context-head .iconbtn{padding:4px 7px;background:none;border:none;font-size:16px;color:var(--muted)}.context-folder{padding:0 16px 12px;font-size:11px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.context-filter{padding:0 12px 12px}.context-filter input{width:100%;border:1px solid var(--line);outline-color:var(--accent);padding:7px 10px;background:white;font-size:12px;border-radius:7px}.context-list{overflow:auto;flex:1;padding:0 8px}.context-section{font-size:10px;letter-spacing:.4px;color:var(--faint);padding:8px}.context-row{display:flex;align-items:flex-start;gap:9px;padding:10px 8px;margin:2px 0;border-radius:8px}.context-row:hover{background:#f2f4f9}.context-row.is-selected{background:#edf1fb}.context-row input{flex:none;width:14px;height:14px;margin-top:3px;accent-color:var(--accent);cursor:pointer}.context-row>div{min-width:0;flex:1}.context-title{border:0;background:none;padding:0;text-align:left;font-size:12px;line-height:1.55;font-weight:400;width:100%;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.context-kind{display:block;font-size:10px;color:var(--faint);margin-top:3px}.context-empty{color:var(--faint);font-size:12px;padding:12px 9px;line-height:1.7}.context-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:10px 14px;font-size:11px;color:var(--muted)}.context-foot button{font-size:11px;padding:3px}.context-add{display:flex;gap:7px;padding:0 12px 12px}.context-add button{flex:1;font-size:11px;background:white}
+body.context-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:minmax(0,1fr) 280px}body.context-open.projects-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:var(--sidebar-width,245px) minmax(0,1fr) 280px}body.context-open:not(.tools-view) .context-panel{display:flex}.main,.sidebar{grid-row:1}body.tools-view .context-panel{display:none!important}#conversation{width:min(760px,100%)}
+#contextPreview{width:min(700px,94vw);max-height:86dvh;border:1px solid var(--line);border-radius:14px;padding:0;color:var(--ink)}#contextPreview::backdrop{background:#17213a55}.context-preview-head{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:white;border-bottom:1px solid var(--line)}#previewContent{padding:20px 24px;font-size:14px}
+@media(max-width:1150px){body.context-open.projects-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:210px minmax(0,1fr) 250px}.chat-turn.assistant{padding:14px}.main{padding-left:18px;padding-right:18px}}
+@media(max-width:950px){body.context-open:not(.tools-view):not(.demo-view) .app,body.context-open.projects-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:1fr}body.context-open.projects-open:not(.tools-view) .main{grid-column:1}.context-panel{position:fixed;right:0;top:56px;bottom:0;width:min(320px,88vw);z-index:24;box-shadow:-12px 0 35px #18243718}.chat-turn.assistant{padding:14px 15px}.context-chip span{max-width:180px}}
+
+.research-comparison{margin:18px 0}.research-comparison h3{font-size:15px;margin:0 0 7px}.comparison-scroll{overflow:auto;margin:12px 0}.comparison-scroll table{width:100%;min-width:520px;border-collapse:collapse;table-layout:fixed}.comparison-scroll th,.comparison-scroll td{border:1px solid var(--line);padding:10px;font-size:12px;line-height:1.7;vertical-align:top}.comparison-scroll th{background:#f5f7fc;text-align:left}.comparison-scroll th:first-child{width:24%}.comparison-scroll td small{display:block;color:var(--muted);margin-top:7px;font-size:10px}.alignment-row{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+#keySettings{width:min(460px,94vw);border:1px solid var(--line);border-radius:14px;padding:0;color:var(--ink)}#keySettings::backdrop{background:#17213a55}.key-settings-body{padding:18px 22px}.key-settings-body label{display:block;font-size:13px;margin-bottom:7px}.key-settings-body input{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;margin:0 0 6px;font:14px var(--mono)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <button id="sidebarToggle" class="iconbtn" aria-label="收起或展开项目栏" aria-expanded="true">☰</button><div class="brand"><span class="mark">P</span>Paper Research</div>
+  <span class="chip" id="corpus">加载中…</span>
+  <span class="chip" id="projectChip">未选择项目</span>
+  <span class="spacer"></span>
+  <span class="chip" id="modelBadge">模型：—</span>
+
+  <button id="modelSettings" class="ghost small">设置</button><div class="view-switch" role="group" aria-label="页面视图"><button id="userView" class="active" aria-pressed="true">对话</button><button id="toolsToggle" aria-pressed="false">后台</button></div>
+</header>
+
+<div class="app">
+  <!-- 项目栏 -->
+  <aside class="sidebar">
+    <div class="side-head">项目文件夹 <button id="addFolder" class="ghost small" aria-label="添加项目文件夹">＋</button></div>
+    <div class="side-list" id="projectList"><div class="detail" style="padding:8px 6px">加载中…</div></div>
+    <div class="side-head">当前项目的对话</div><button id="newConversation" class="ghost small" style="margin:0 12px 10px">＋ 新对话</button><div id="conversationList" class="chat-list"></div><div class="side-foot"><button class="iconbtn" id="newProjectBtn">选择本地文件夹</button></div><div id="sidebarResize" role="separator" aria-label="调整项目栏宽度" aria-orientation="vertical" tabindex="0"></div>
+  </aside>
+
+  <!-- 主区 -->
+  <main class="main">
+    <div class="main-inner">
+      <nav class="workspace-nav" aria-label="工作区"><button id="backConversation" class="active">对话</button><button id="navLibrary" aria-expanded="true">文件与笔记</button><details id="moreMenu"><summary>更多 ···</summary><div class="more-menu"><button id="moreProjects">项目管理</button><button id="moreNotes">笔记</button><button id="moreChat">思路讨论（未核验）</button><button id="moreCompare">跨论文问答</button></div></details></nav>
+      <section id="conversation">
+        <div class="conversation-welcome"><h1>今天想研究什么？</h1><p>找论文，读原文，一起把问题弄清楚。</p></div>
+        <div id="messageThread" aria-live="polite" aria-relevant="additions"></div>
+        <div class="conversation-composer">
+          <div class="composer-box"><div id="selectedContext" class="selected-context" aria-label="当前对话附件"></div><textarea id="researchInput" rows="2" aria-label="研究问题" placeholder="问一个研究问题，或上传论文开始…"></textarea><div class="composer-bottom"><button class="attach-btn" id="attachResearch" aria-label="上传 PDF" title="上传 PDF">＋</button><select id="researchScope" hidden aria-hidden="true" tabindex="-1"><option value="">找相关论文</option></select><button id="sendResearch" class="send-research" aria-label="发送">↑</button></div></div>
+          <div id="conversationNotice" class="conversation-notice" role="status"></div>
+          <div class="conversation-suggestions"><button data-prompt="找几篇最近关于 RAG 的论文">找最近的论文</button><button data-prompt="梳理一下 RAG 的研究方向和相关工作">了解一个研究方向</button><button id="tryPaperQuestion">试试论文问答</button></div>
+          <p class="composer-footnote">论文回答附原文证据，点页码即可回查。</p>
+        </div>
+      </section>
+      <div class="tabs">
+        <button class="tab" data-tab="search"><span class="nav-icon" aria-hidden="true">⌕</span>文献搜索</button>
+        <button class="tab active" data-tab="ask"><span class="nav-icon" aria-hidden="true">↗</span>论文问答</button>
+        <button class="tab" data-tab="upload"><span class="nav-icon" aria-hidden="true">↑</span>论文库</button>
+        <button class="tab" data-tab="read"><span class="nav-icon" aria-hidden="true">▤</span>阅读器</button>
+        <button class="tab" data-tab="notes"><span class="nav-icon" aria-hidden="true">≡</span>笔记</button>
+        <button class="tab" data-tab="chat"><span class="nav-icon" aria-hidden="true">◌</span>直接对话</button>
+      </div>
+      <header class="workspace-heading"><div><div class="eyebrow">RESEARCH WORKSPACE</div><h1 id="viewTitle">从问题到证据</h1><p id="viewDescription">选择论文、提出问题，让每个结论都有据可查。</p></div><span class="workspace-index" id="viewIndex">01</span></header>
+      <div class="progress-note" id="workProgress" role="status" aria-live="polite"><span class="progress-dot"></span><span id="progressText">准备就绪 · 选择下方示例即可开始</span></div>
+
+      <!-- 搜索 -->
+      <section id="tab-search" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+        <div class="card">
+          <h3>关键词检索 <span class="right">OpenAlex · 无需 key</span></h3>
+          <textarea id="searchQuery" placeholder="例如：retrieval augmented generation survey"></textarea>
+          <div class="row" style="margin-top:10px">
+            <div>
+              <label class="field">检索范围</label>
+              <select id="searchDepth" aria-label="调研深度，由系统自动判断">
+                <option value="auto">自动判断（推荐）</option>
+
+
+              </select>
+            </div>
+            <div style="display:flex;align-items:flex-end"><button class="primary" id="searchBtn" style="width:100%">检索</button></div>
+          </div>
+          <div class="status" id="searchStatus"></div>
+        </div>
+        <div class="card">
+          <h3>结果 <span class="right"><a href="#" id="searchPlanBtn" style="color:var(--accent);text-decoration:none;font-size:12px">看检索计划</a></span></h3>
+          <div class="chips" id="searchSummary"></div>
+          <div id="searchPlan" class="detail hidden" style="margin:10px 0"></div>
+          <div id="searchResults" class="empty">还没有检索。</div>
+        </div>
+      </section>
+
+      <!-- 问答 -->
+      <section id="tab-ask" style="display:flex;flex-direction:column;gap:16px">
+        <div class="card">
+          <h3>你想了解什么？ <span class="right">Ctrl/Cmd + Enter 提交</span></h3>
+          <textarea id="question" placeholder="例如：CoOp 与 ProGrad 如何训练提示？"></textarea>
+          <details style="margin-top:10px"><summary class="detail" style="cursor:pointer">试一个示例问题</summary><div class="samples" id="samples"></div></details>
+          <details id="scopeSettings" open style="margin-top:14px"><summary style="cursor:pointer;color:var(--muted);font-size:12px">论文范围与回答策略 <span id="selectionCount"></span></summary><fieldset style="margin-top:12px">
+            <legend>选择论文（可多选）</legend>
+            <div id="papers"></div>
+          </fieldset>
+          <div class="developer-only" style="margin-top:12px">
+            <label class="field">控制器（D 的两种调度）</label>
+            <select id="controller">
+              <option value="adaptive">adaptive — 有界补检（正式入口）</option>
+              <option value="fixed">fixed — 一次检索后直接返回</option>
+            </select>
+          </div>
+          </details>
+          <div class="actions one">
+            <button class="primary" id="askBtn">查找证据并回答 →</button>
+            <button class="ghost developer-only" id="cmpBtn">两种调度对比</button>
+          </div>
+          <div class="actions one developer-only">
+            <button class="ghost" id="demoBtn">运行课堂示例 · 两组准确率能直接比较吗？</button>
+          </div>
+          <div class="status" id="status"></div>
+        </div>
+
+        <div class="card">
+          <h3>回答 <span class="right"><button class="ghost small" id="copyBtn" style="display:none">复制回答</button></span></h3>
+          <div class="chips" id="summary"></div>
+          <div id="single">
+            <div class="answer empty-answer" id="answer" style="margin-top:10px">答案从原文出发<br><small>运行问题后，在这里查看结论、证据和未解决的问题。</small></div>
+            <h3 style="margin:18px 0 8px">证据（可回到 PDF 页码）</h3>
+            <table class="sources">
+              <thead><tr><th>证据 ID</th><th>页</th><th>类型</th><th>摘录</th></tr></thead>
+              <tbody id="sources"><tr><td colspan="4" class="empty">—</td></tr></tbody>
+            </table>
+            <details id="followWrap" class="hidden" style="margin-top:10px">
+              <summary class="detail" style="cursor:pointer">待查项 <span id="followCount"></span></summary>
+              <ul id="follow" class="detail"></ul>
+            </details>
+          </div>
+          <div id="compare" class="hidden">
+            <table>
+              <thead><tr>
+                <th>控制器</th><th>状态</th><th>停止原因</th><th>检索</th><th>比较轮</th>
+                <th>证据</th><th>待查</th><th>耗时</th>
+              </tr></thead>
+              <tbody id="cmpBody"></tbody>
+            </table>
+            <p class="hint">同一套 A/B/C，只换 D；检索次数与比较轮数来自 D 的预算记录。</p>
+            <div id="cmpDetail"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 上传 -->
+      <section id="tab-upload" class="hidden" style="display:flex;flex-direction:column;gap:16px"><div class="card"><h3>论文库 <span class="right"><span id="libraryCount"></span> <button class="ghost small" id="libraryAttach">＋ 添加 PDF</button></span></h3><p id="libraryFolder" class="hint"></p><div id="libraryList" class="empty">正在加载论文…</div></div>
+        <div class="card">
+          <h3>上传 PDF</h3>
+          <div class="dropzone" id="drop">
+            <b>把 PDF 拖到这里，或点击选择</b>
+            <span class="detail">解析后抽取标题、方法、数据集、指标与主结果；每一页作为可引用的证据。</span>
+          </div>
+          <input type="file" id="file" accept="application/pdf" class="hidden">
+          <div class="status" id="upStatus"></div>
+        </div>
+        <div class="card">
+          <h3>抽取结果</h3>
+          <div id="upResult" class="empty">还没有上传。</div>
+        </div>
+      </section>
+
+      <!-- 阅读器 -->
+      <section id="tab-read" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+        <div class="card">
+          <h3>阅读器
+            <span class="right">
+              <button class="ghost small" id="focusBtn">专注阅读</button>
+            </span>
+          </h3>
+          <select id="readPaper"><option value="">选择一篇论文（库或上传）</option></select>
+          <div class="pager">
+            <button class="ghost small" id="prevPage">上一页</button>
+            <span class="detail" id="pageLabel">—</span>
+            <button class="ghost small" id="nextPage">下一页</button>
+          </div>
+          <div id="pdfWrap" class="hidden">
+            <div class="pdf-toolbar">
+              <button class="ghost small" id="zoomOut">−</button>
+              <span id="zoomLabel">100%</span>
+              <button class="ghost small" id="zoomIn">＋</button>
+              <a id="pdfOpen" href="#" target="_blank" rel="noopener" class="detail" style="margin-left:auto">在新标签页打开</a>
+            </div>
+            <div class="pdf-stage" id="pdfStage"><canvas id="pdfCanvas"></canvas></div>
+          </div>
+          <div class="page-text" id="pageText">选择一篇论文开始阅读。</div>
+        </div>
+        <div class="card">
+          <h3>问答（当前论文）</h3>
+          <textarea id="readQuestion" placeholder="例如：这篇论文的方法是什么？"></textarea>
+          <div class="actions one"><button class="primary" id="readAsk">提问</button></div>
+          <div class="status" id="readStatus"></div>
+          <div class="answer" id="readAnswer" style="margin-top:10px">—</div>
+          <div style="margin-top:8px"><button class="ghost small" id="readExpand" style="display:none">展开全文</button></div>
+          <div class="chips" id="readCites" style="margin-top:10px"></div>
+        </div>
+      </section>
+
+      <!-- 笔记 -->
+      <section id="tab-notes" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+        <div class="card">
+          <h3>笔记 <span class="right" id="noteProject"></span></h3>
+          <div style="display:grid;grid-template-columns:180px minmax(0,1fr);gap:14px">
+            <div id="noteList" class="detail">还没有笔记。</div>
+            <div>
+              <input id="noteName" placeholder="笔记名称">
+              <textarea id="noteBody" placeholder="Markdown 笔记…" style="margin-top:10px"></textarea>
+              <div class="actions three">
+                <button class="primary" id="saveNote">保存</button>
+                <button class="ghost" id="newNote">新建</button>
+                <button class="ghost" id="deleteNote">删除</button>
+              </div>
+              <div class="status" id="noteStatus"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 对话 -->
+      <section id="tab-chat" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+        <div class="card">
+          <h3>思路讨论（未核验）</h3><p class="hint">未选择论文时，回复不经过 A/B/C 证据核验；选择论文后走证据问答。</p>
+          <label class="field">附带论文（可选，回答会优先依据原文并标注页码）</label>
+          <select id="chatPaper"><option value="">不附带</option></select>
+          <div class="chat" id="chatLog" style="margin-top:12px"></div>
+          <div class="chatbar">
+            <textarea id="chatInput" placeholder="问点什么…（Ctrl/Cmd + Enter 发送）"></textarea>
+            <button class="primary" id="sendBtn">发送</button>
+          </div>
+          <div class="status" id="chatStatus"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <aside id="contextPanel" class="context-panel" aria-label="项目文件与笔记">
+    <div class="context-head"><h2>文件与笔记</h2><div><button id="refreshContext" class="iconbtn" title="刷新文件" aria-label="刷新文件">↻</button><button id="closeContext" class="iconbtn" aria-label="收起文件栏">×</button></div></div>
+    <div id="contextFolder" class="context-folder"></div>
+    <div class="context-filter"><input id="contextFilter" type="search" aria-label="筛选文件与笔记" placeholder="搜索文件或笔记"></div>
+    <div id="contextList" class="context-list" aria-live="polite"></div>
+    <div class="context-foot"><span id="contextCount">勾选后加入对话</span><button id="clearContext" class="ghost small">清空</button></div>
+    <div class="context-add"><button id="contextUpload" class="ghost small">＋ 添加 PDF</button><button id="contextNewNote" class="ghost small">＋ 新笔记</button></div>
+  </aside>
+
+  <!-- 工具抽屉 -->
+  <aside class="drawer">
+    <div class="console-kicker">LIVE WORKFLOW</div>
+    <div class="console-heading"><h2>执行过程</h2><button class="ghost small" id="toolsRefresh">刷新</button></div>
+    <p class="console-caption">实际运行 · 每一步对应一次调用</p>
+    <div class="console-tabs"><button class="console-tab active" data-console="execution">执行过程</button><button class="console-tab" data-console="metrics">工具与语料</button></div>
+    <details class="console-checks"><summary>运行检查</summary><div class="developer-only card" style="margin-bottom:16px"><h3>课堂演示</h3><p class="hint">与用户端使用同一服务和论文数据。示例会真实执行，不是动画回放。</p><div class="actions"><button class="primary" id="consoleDemo">运行问答示例</button><button class="ghost" id="consoleCompare">固定流程与自适应对比</button></div><div id="consoleStatus" class="status" role="status"></div><div id="consoleComparison"></div></div></details><section id="console-execution"><div id="moduleFlow" class="module-flow"></div><div id="liveModel" class="model-live" aria-live="polite">模型尚未调用</div><div id="runMeta" class="chips" style="margin-bottom:14px"></div><div id="stopExplanation" class="hidden stop-explanation"></div><ol class="trace" id="trace"><li class="detail">发送问题后，这里显示真实调用步骤。</li></ol></section>
+    <section id="console-metrics" class="hidden"><div id="toolList"></div><h2 style="margin-top:20px">语料与模型</h2><div id="counts" class="detail">—</div></section>
+  </aside>
+</div>
+
+<div id="modal" class="hidden">
+  <div class="modal-card">
+    <h3>新建项目</h3>
+    <p class="hint" style="margin-top:0">每个项目绑定一个本地文件夹，论文和笔记都存在里面。</p>
+    <label class="field" style="margin-top:14px">项目名称</label>
+    <input id="projName" placeholder="例如：RAG 调研">
+    <label class="field" style="margin-top:12px">保存文件夹（绝对路径）</label>
+    <input id="projFolder" placeholder="/Users/you/research/rag">
+    <div class="pager">
+      <button class="ghost small" id="fsUp">上一级</button>
+      <span class="detail" id="fsPath">—</span>
+    </div>
+    <div class="fslist" id="fsList"></div>
+    <div class="actions">
+      <button class="primary" id="projCreate">创建项目</button>
+      <button class="ghost" id="projCancel">取消</button>
+    </div>
+    <div class="status" id="projStatus"></div>
+  </div>
+</div>
+
+<dialog id="keySettings"><div class="context-preview-head"><b>DeepSeek API key</b><button id="closeKeySettings" class="ghost small">关闭 ×</button></div><div class="key-settings-body"><p id="keyState" class="hint"></p><label for="userApiKey">填写你自己的密钥</label><input id="userApiKey" type="password" autocomplete="off" placeholder="sk-…"><p class="hint">仅保存在本机配置，不随项目上传。留空保存可清除密钥。</p><button id="saveUserKey" class="primary">保存到本机</button><p id="keyStatus" class="status"></p></div></dialog>
+<dialog id="contextPreview"><div class="context-preview-head"><b id="previewTitle"></b><button id="closePreview" class="ghost small">关闭 ×</button></div><div id="previewContent" class="markdown"></div></dialog>
+<script src="/vendor/pdf.min.js"></script>
+<script src="/vendor/marked.umd.js"></script>
+<script src="/vendor/markdown-render.js"></script>
+<script>
+const LANG_EN=new URLSearchParams(location.search).get("lang")==="en";
+if(LANG_EN)document.documentElement.lang="en";
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => (
+  {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let META = null, BUSY = false, SELECTED_CASE = null, LAST = null, CHAT = [];
+let SEARCH_RESULTS = [], SEARCH_SHOWN = 10, LAST_SEARCH = null;
+let READER = {pid: "", pages: [], index: 0, pdf: false};
+let READ_ANSWER_FULL = "";
+let PROJECTS = {active: null, projects: []};
+let FS = {path: null, parent: null};
+let ACTIVE_CHAT=null, CHATS=[], CHAT_LOADING=false, RESEARCH_PENDING=false;
+
+function setStatus(id, msg, err=false){
+  const el = $(id);
+  if (!el) return;
+  el.textContent = msg || "";
+  el.className = "status" + (err ? " err" : "");
+}
+function setBusy(b){
+  BUSY = b;
+  document.body.classList.toggle("working", b);
+  $("workProgress").setAttribute("aria-busy", String(b));
+  $("progressText").textContent = b ? "正在处理你的请求 · 正在等待原文检索与核验结果" : "处理已结束，可继续查看答案与原文证据";
+  ["demoBtn", "sendBtn"].forEach(id => $(id).disabled = b);
+  $("askBtn").disabled = b; $("cmpBtn").disabled = b;
+  $("sendResearch").disabled=b; $("attachResearch").disabled=b;
+  if ($("searchBtn")) $("searchBtn").disabled = b;
+  if ($("readAsk")) $("readAsk").disabled = b;
+}
+function selectedPapers(){
+  return [...new Set([...document.querySelectorAll("input[pid]:checked")].map(i => i.getAttribute("pid")))];
+}
+function statusClass(s){
+  const v = String(s || "");
+  if (v === "OK" || v === "ok" || v === "done") return "ok";
+  if (v.startsWith("NO_") || v.startsWith("LOW_") || v === "partial") return "warn";
+  if (v === "running") return "warn";
+  if (v === "error" || v === "BUDGET_EXCEEDED") return "bad";
+  return "";
+}
+function textOf(q){ return typeof q === "string" ? q : (q && q.text) || ""; }
+
+/* ---------- tabs ---------- */
+document.querySelectorAll(".tab").forEach(tab => tab.onclick = () => {
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === tab));
+  ["search", "ask", "upload", "read", "notes", "chat"].forEach(n =>
+    $("tab-" + n).classList.toggle("hidden", n !== tab.dataset.tab));
+  const views = {ask:["从问题到证据","选择论文、提出问题，让每个结论都有据可查。","01"], search:["发现下一篇论文","从研究主题出发，发现相关工作并收入项目。","02"],upload:["把论文带进工作台","上传 PDF，保留可回查的原文与页码。","03"],read:["回到论文原文","阅读全文，对照证据，继续追问。","04"],notes:["留下研究的线索","整理发现、疑问与下一步，保存在当前项目。","05"],chat:["一起梳理想法","自由讨论研究思路；论文事实请用证据问答核验。","06"]};
+  const view = views[tab.dataset.tab];
+  $("viewTitle").textContent=view[0]; $("viewDescription").textContent=view[1]; $("viewIndex").textContent=view[2];
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t===tab ? "page" : "false"));
+  document.body.classList.remove("reader-focus");
+  if (tab.dataset.tab === "notes") loadNotes();
+  if(typeof VIEW!=="undefined" && VIEW==="user") {$("conversation").classList.add("hidden"); document.querySelectorAll(".workspace-nav>button").forEach(b=>b.classList.remove("active")); $("moreMenu").open=false;}
+});
+let VIEW=location.pathname==="/tools" ? "tools" : "user";
+function setView(view){
+  VIEW=view;document.body.classList.toggle("tools-view",view==="tools");document.body.classList.remove("demo-view");
+  $("toolsToggle").classList.toggle("active",view==="tools");$("userView").classList.toggle("active",view==="user");
+  $("toolsToggle").setAttribute("aria-pressed",view==="tools");$("userView").setAttribute("aria-pressed",view==="user");
+  document.title=(view==="tools"?"后台 · ":"")+"Paper Research";
+  if(view==="tools")loadTools();
+}
+$("toolsToggle").onclick=()=>setView("tools");$("userView").onclick=()=>setView("user");
+if(location.pathname==="/tools"||location.search.includes("view="))history.replaceState(null,"","/");
+setView(VIEW);
+$("consoleDemo").onclick=async()=>{if(BUSY||!META)return;setStatus("consoleStatus","正在执行真实问答…");applyCase("base-new");await ask();setStatus("consoleStatus",$("status").textContent,$("status").classList.contains("err"));};
+$("consoleCompare").onclick=async()=>{if(BUSY||!META)return;setStatus("consoleStatus","正在执行两种调度…");applyCase("needs-review");await compare();$("consoleComparison").innerHTML=$("compare").innerHTML;setStatus("consoleStatus",$("status").textContent,$("status").classList.contains("err"));};
+document.querySelectorAll("[data-console]").forEach(btn=>btn.onclick=()=>{document.querySelectorAll("[data-console]").forEach(b=>b.classList.toggle("active",b===btn));["execution","metrics"].forEach(n=>$("console-"+n).classList.toggle("hidden",n!==btn.dataset.console));});
+setInterval(()=>{if(!document.hidden&&(VIEW==="tools"||BUSY))loadTools();},800);
+
+/* ---------- 项目 ---------- */
+async function loadProjects(){
+  try{
+    const r = await fetch("/api/projects");
+    PROJECTS = await r.json();
+    renderProjects();
+  }catch(e){ $("projectList").innerHTML = '<div class="detail">加载失败</div>'; }
+}
+function renderProjects(){
+  const list = PROJECTS.projects || [];
+  $("projectList").innerHTML = list.length ? list.map(p => `
+    <div class="proj ${p.id === PROJECTS.active ? "active" : ""}" data-pid="${esc(p.id)}">
+      <div class="pname"><span class="dot"></span>${esc(p.name)}</div>
+      <div class="pfolder">${esc(p.folder)}</div>
+      <div class="pmeta">${p.papers} 篇论文 · ${p.notes} 条笔记</div>
+    </div>`).join("")
+    : '<div class="detail" style="padding:8px 6px">还没有项目。点下面「新建项目」选一个本地文件夹。</div>';
+  document.querySelectorAll(".proj").forEach(el => el.onclick = () => activateProject(el.dataset.pid));
+  const active = list.find(p => p.id === PROJECTS.active);
+  $("projectChip").innerHTML = active ? `项目：<b>${esc(active.name)}</b>` : "未选择项目";
+  $("noteProject").textContent = active ? "项目：" + active.name : "";
+}
+async function activateProject(id){
+  if(BUSY||CHAT_LOADING||RESEARCH_PENDING)return;
+  CHAT_LOADING=true;$("researchInput").disabled=true;
+  try{
+    await saveConversation();
+    const r=await fetch("/api/projects/activate", {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id})});
+    const d=await r.json();if(!r.ok)throw Error(d.error);
+    ACTIVE_CHAT=null;await loadProjects();await loadMeta();await loadNotes();await loadConversations();showConversation();
+  }catch(e){$("conversationNotice").textContent="未切换项目："+e.message;}
+  finally{CHAT_LOADING=false;$("researchInput").disabled=false;}
+}
+
+async function openProjectModal(){
+  $("modal").classList.remove("hidden");
+  setStatus("projStatus", "");
+  $("projName").value = "";
+  await browseFs(null);
+}
+async function browseFs(path){
+  try{
+    const url = path ? `/api/fs/list?path=${encodeURIComponent(path)}` : "/api/fs/list";
+    const r = await fetch(url);
+    const d = await r.json();
+    FS = d;
+    $("fsPath").textContent = d.path;
+    $("projFolder").value = d.path;
+    $("fsList").innerHTML = (d.dirs || []).map(x =>
+      `<div class="fsrow" data-dir="${esc(x.path)}"><span>📁</span>${esc(x.name)}</div>`).join("")
+      || '<div class="fsrow detail">（没有子文件夹）</div>';
+    document.querySelectorAll(".fsrow[data-dir]").forEach(el => el.onclick = () => browseFs(el.dataset.dir));
+  }catch(e){ setStatus("projStatus", "浏览失败：" + e, true); }
+}
+async function createProject(){
+  const name = $("projName").value.trim(), folder = $("projFolder").value.trim();
+  if (!name || !folder){ setStatus("projStatus", "名称和文件夹都要填。", true); return; }
+  try{
+    if(BUSY||RESEARCH_PENDING)return;
+    await saveConversation();
+    const r = await fetch("/api/projects", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({name, folder})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    $("modal").classList.add("hidden");
+    ACTIVE_CHAT=null;
+    await loadProjects(); await loadMeta(); await loadNotes(); await loadConversations();
+  }catch(e){ setStatus("projStatus", "创建失败：" + e.message, true); }
+}
+
+/* ---------- meta ---------- */
+function renderPapers(){
+  $("papers").innerHTML = META.papers.map(p => `
+    <label class="paper">
+      <input type="checkbox" pid="${esc(p.paper_id)}">
+      <span class="pid">${esc(p.paper_id.slice(0, 20))}</span>
+      <span class="title">${esc(p.title)}</span>
+      <span class="tag">${p.source === "upload" ? "上传" : p.source === "library" ? "库" : p.source === "project" ? "项目" : "Full10"}</span>
+    </label>`).join("");
+  $("chatPaper").innerHTML = ['<option value="">不附带</option>'].concat(
+    META.papers.map(p => `<option value="${esc(p.paper_id)}">${esc(p.title.slice(0, 40))}</option>`)
+  ).join("");
+  fillReaderPapers();
+  renderLibrary();
+  fillResearchScope();
+}
+async function renderLibrary(){
+  const projectId=PROJECTS.active;
+  $("libraryList").classList.add("empty");$("libraryList").textContent="正在读取文件夹…";
+  if(!projectId){$("libraryList").textContent="先在左侧选择一个本地项目文件夹。";$("libraryCount").textContent="";return;}
+  try{const r=await fetch(`/api/project/files?project_id=${encodeURIComponent(projectId)}`);const d=await r.json();if(!r.ok)throw Error(d.error);if(PROJECTS.active!==projectId)return;
+    $("libraryFolder").textContent=d.folder;$("libraryCount").textContent=`${d.items.length} 项${d.truncated?" · 仅显示前 500 项":""}`;
+    $("libraryList").classList.toggle("empty",!d.items.length);
+    $("libraryList").innerHTML=d.items.length?d.items.map((p,i)=>`<div class="library-row"><div class="library-info"><div class="library-title">${esc(p.title)}</div><div class="library-meta">${esc(p.kind)} · ${esc(p.path||"已收藏文章")}</div></div><button class="ghost small" data-folder-item="${i}">打开</button></div>`).join(""):"这个文件夹还没有论文。可以上传 PDF，或把文件放进文件夹后刷新。";
+    $("libraryList").querySelectorAll("[data-folder-item]").forEach(b=>b.onclick=async()=>{if(BUSY)return;const item=d.items[Number(b.dataset.folderItem)];b.disabled=true;try{let pid=item.paper_id;if(!pid){b.textContent="解析中…";const r=await fetch('/api/project/files/open',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_id:projectId,path:item.path})});const info=await r.json();if(!r.ok)throw Error(info.error);pid=info.paper_id;await loadMeta();}await openReaderDocument(pid);}catch(e){$("libraryFolder").textContent=e.message;}finally{b.disabled=false;b.textContent="打开";}});
+  }catch(e){$("libraryList").textContent="无法读取文件夹："+e.message;}
+}
+
+async function loadMeta(){
+  try{
+    const r = await fetch("/api/meta");
+    META = await r.json();
+    const count = (src) => META.papers.filter(p => p.source === src).length;
+    const parts = [`Full10 ${count("full10")} 篇`];
+    if (count("upload")) parts.push(`上传 ${count("upload")}`);
+    if (count("library")) parts.push(`库 ${count("library")}`);
+    if (count("project")) parts.push(`项目 ${count("project")}`);
+    $("corpus").textContent = parts.join(" · ");
+    $("modelBadge").textContent = (LANG_EN ? "Model: " : "模型：") + (META.llm.available ? META.llm.model : (LANG_EN ? "Not configured" : "未配置"));
+    renderPapers();
+    await refreshContextFiles();
+    $("samples").innerHTML = META.cases.map(c =>
+      `<span class="chip-btn" data-case="${esc(c.id)}">${esc(c.id)} · ${esc(textOf(c.question).slice(0, 18))}</span>`
+    ).join("");
+    document.querySelectorAll(".chip-btn").forEach(el => el.onclick = () => applyCase(el.dataset.case));
+    if (META.cases.length && !SELECTED_CASE) applyCase(META.cases[0].id);
+    if (META.uploads && META.uploads.length) renderUpload(META.uploads[META.uploads.length - 1]);
+  }catch(e){ setStatus("status", "加载失败：" + e, true); }
+}
+function applyCase(caseId){
+  const c = META.cases.find(x => x.id === caseId);
+  if (!c) return;
+  SELECTED_CASE = c;
+  $("question").value = textOf(c.question);
+  const want = new Set(c.paper_ids);
+  document.querySelectorAll("input[pid]").forEach(i => i.checked = want.has(i.getAttribute("pid")));
+}
+function currentQuestion(){
+  if (SELECTED_CASE && textOf(SELECTED_CASE.question) === $("question").value.trim()) return SELECTED_CASE.question;
+  return $("question").value.trim();
+}
+
+/* ---------- 问答 ---------- */
+function renderSummary(d){
+  const pill = (label, value, cls="") => `<span class="pill ${cls}"><b>${label}</b> ${esc(value)}</span>`;
+  const b = d.budget || {};
+  $("summary").innerHTML = [pill("状态",d.status==="ok"?"已完成":"部分完成",d.status==="ok"?"ok":""),pill("证据",(d.sources||[]).length),pill("待查",(d.follow_up_questions||[]).length)].join("");
+  if(d.run_id)$("summary").insertAdjacentHTML("beforeend",`<span class="pill" title="可在工具展示端核对">任务 ${esc(d.run_id)}</span>`);
+}
+function renderAnswer(d){
+  const labels=d.labels||[];
+  const lead=labels.includes("mismatched")?"核验结论：实验条件存在差异，不能直接进行数值排名。":labels.includes("unknown")?"当前证据不足以确认这些结果是否可比，仍需补查信息。":"";
+  $("answer").textContent=lead || d.answer || "暂无回答。";
+  if(lead)$("answer").insertAdjacentHTML("beforeend",`<details style="margin-top:12px"><summary class="detail" style="cursor:pointer">查看详细核验结果与引用</summary><div style="margin-top:8px">${esc(d.answer)}</div></details>`);
+}
+function renderSources(sources){
+  if (!sources || !sources.length){
+    $("sources").innerHTML = '<tr><td colspan="4" class="empty">没有返回证据。</td></tr>'; return;
+  }
+  $("sources").innerHTML = sources.map(s => `<tr>
+      <td class="mono">${esc(s.evidence_id)}</td>
+      <td><button class="page-link" data-source-paper="${esc(s.paper_id)}" data-source-page="${esc(s.page)}">第 ${esc(s.page)} 页 ↗</button></td><td>${esc(s.kind)}</td><td>${esc(s.text)}</td></tr>`).join("");
+}
+function renderFollow(follow){
+  const wrap = $("followWrap");
+  if (!follow || !follow.length){ wrap.classList.add("hidden"); return; }
+  wrap.classList.remove("hidden");
+  $("followCount").textContent = `（${follow.length} 条）`;
+  $("follow").innerHTML = follow.map(f => `<li>${esc(f)}</li>`).join("");
+}
+$("sources").addEventListener("click",e=>{const b=e.target.closest("[data-source-paper]");if(b)openReaderDocument(b.dataset.sourcePaper,Number(b.dataset.sourcePage),{text:b.closest("tr").lastElementChild.textContent});});
+async function ask(){
+  if (BUSY) return;
+  const question = currentQuestion(), paper_ids = selectedPapers();
+  if (!textOf(question) || !paper_ids.length){ setStatus("status", "请填写问题并至少选一篇论文。", true); return; }
+  setBusy(true); setStatus("status", "运行中…");
+  $("compare").classList.add("hidden"); $("single").classList.remove("hidden");
+  try{
+    const r = await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({question, paper_ids, controller: $("controller").value})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    LAST = d; $("copyBtn").style.display = "inline-block";
+    renderSummary(d); $("answer").classList.remove("empty-answer"); renderAnswer(d);
+    renderSources(d.sources); renderFollow(d.follow_up_questions); $("scopeSettings").open=false; $("selectionCount").textContent=`· 已选 ${paper_ids.length} 篇`;
+    setStatus("status", "完成：" + d.stop_reason);
+    await loadTools();
+  }catch(e){ setStatus("status", "出错：" + e.message, true); }
+  finally{ setBusy(false); }
+}
+async function compare(){
+  if (BUSY) return;
+  const question = currentQuestion(), paper_ids = selectedPapers();
+  if (!textOf(question) || !paper_ids.length){ setStatus("status", "请填写问题并至少选一篇论文。", true); return; }
+  setBusy(true); setStatus("status", "两种调度依次运行…");
+  try{
+    const r = await fetch("/api/compare", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({question, paper_ids})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    $("single").classList.add("hidden"); $("compare").classList.remove("hidden");
+    $("summary").innerHTML = "";
+    $("cmpBody").innerHTML = d.rows.map(x => {
+      const b = x.budget || {};
+      return `<tr>
+        <td>${esc(x.controller)}</td>
+        <td>${x.status === "ok" ? "✅ ok" : (x.status === "partial" ? "⚠️ partial" : "— " + esc(x.status))}</td>
+        <td class="mono">${esc(x.stop_reason)}</td><td class="mono">${b.searches ?? "—"}</td>
+        <td class="mono">${b.rounds ?? "—"}</td><td class="mono">${(x.sources || []).length}</td>
+        <td class="mono">${(x.follow_up_questions || []).length}</td>
+        <td class="mono">${x.elapsed}s</td></tr>`;
+    }).join("");
+    $("cmpDetail").innerHTML = d.rows.map(x => `
+      <details style="margin-top:8px"><summary class="detail" style="cursor:pointer"><b>${esc(x.controller)}</b> 的回答</summary>
+      <div class="answer" style="margin-top:8px">${esc(x.answer || "—")}</div></details>`).join("");
+    setStatus("status", "对比完成。");
+    await loadTools();
+  }catch(e){ setStatus("status", "出错：" + e.message, true); }
+  finally{ setBusy(false); }
+}
+
+/* ---------- 搜索 ---------- */
+function renderSearch(d){
+  LAST_SEARCH=d;
+  const pill = (label, value, cls="") => `<span class="pill ${cls}"><b>${label}</b> ${esc(value)}</span>`;
+  $("searchSummary").innerHTML = [
+    pill("深度", d.depth === "deep" ? "deep · 深度调研" : "quick · 快速查找",
+         d.depth === "deep" ? "ok" : ""),
+    pill("停止", d.stop_reason, ["done", "budget"].includes(d.stop_reason) ? "ok" : ""),
+    pill("检索轮次", d.budget?.queries ?? "—"),
+    pill("候选池", d.pool ?? "—"),
+    pill("返回", (d.results || []).length),
+    pill("耗时", d.elapsed + "s"),
+  ].join("") + `<div class="hint" style="width:100%">判断理由：${esc(d.reason || "—")}</div>`;
+  $("searchPlan").innerHTML = (d.trace || []).map(t =>
+    `<div class="step">${t.step}. ${esc(t.query)} → ${t.hits} 命中 · 新增 ${t.new} · ${esc(t.note || "")}</div>`
+  ).join("");
+  SEARCH_RESULTS = d.results || [];
+  SEARCH_SHOWN = 10;
+  paintResults();
+}
+function paintResults(){
+  const list = SEARCH_RESULTS;
+  const box = $("searchResults");
+  box.classList.remove("empty");
+  if (!list.length){ box.classList.add("empty"); box.innerHTML = "没有检索到结果。"; return; }
+  $("searchResults").innerHTML = list.slice(0, SEARCH_SHOWN).map(r => `
+    <div class="result">
+      <div class="r-title">${esc(r.title || "(无标题)")}</div>
+      <div class="r-meta">${r.year || "—"} · ${esc(r.venue || "未知来源")} · 引用 ${r.cited_by ?? "—"}` +
+      (r.authors && r.authors.length ? ` · ${esc(r.authors.slice(0, 3).join(", "))}` : "") + `</div>
+      ${r.abstract ? `<div class="r-abstract">${esc(r.abstract)}</div>` : ""}
+      <div class="r-actions">
+        <button class="ghost small" data-import="${esc(r.work_id)}">导入库</button>
+        <button class="ghost small" data-seed="${esc(r.title || "")}">以此为种子</button>
+        ${r.doi ? `<a href="https://doi.org/${esc(r.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}
+        ${r.oa_url ? `<a href="${esc(r.oa_url)}" target="_blank" rel="noopener">开放获取</a>` : ""}
+      </div>
+    </div>`).join("") + (list.length > SEARCH_SHOWN
+      ? `<div class="actions one" style="margin-top:6px"><button class="ghost small" id="moreBtn">展开剩余 ${list.length - SEARCH_SHOWN} 条</button></div>` : "");
+  document.querySelectorAll("[data-seed]").forEach(btn => btn.onclick = () => {
+    $("searchQuery").value = btn.dataset.seed; $("searchQuery").focus();
+  });
+  document.querySelectorAll("[data-import]").forEach(btn => btn.onclick = () => importWork(btn.dataset.import));
+  const more = $("moreBtn");
+  if (more) more.onclick = () => { SEARCH_SHOWN = list.length; paintResults(); };
+}
+async function runSearch(seedPaperId=""){
+  if (BUSY) return;
+  const query = $("searchQuery").value.trim();
+  if (!query){ setStatus("searchStatus", "请输入关键词。", true); return; }
+  setBusy(true); setStatus("searchStatus", "检索中…（深度调研可能多轮）");
+  try{
+    const r = await fetch("/api/search", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({query, depth: $("searchDepth").value,seed_paper_id:typeof seedPaperId==="string"?seedPaperId:""})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    renderSearch(d);
+    setStatus("searchStatus",searchOutcomeMessage(d),d.stop_reason==="search_error"&&!(d.results||[]).length);
+    await loadTools();
+  }catch(e){ setStatus("searchStatus", "出错：" + e.message, true); }
+  finally{ setBusy(false); }
+}
+async function importWork(workId){
+  setStatus("searchStatus", "导入中…（会尝试下载开放获取 PDF）");
+  try{
+    const r = await fetch("/api/library/import", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({work_id: workId, source: $("searchQuery").value.slice(0, 60)})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    setStatus("searchStatus", `已入库：${d.paper_id}（${d.pages} 页${d.pdf ? "，含 PDF" : "，仅摘要"}）`);
+    await loadMeta(); await loadTools(); await loadProjects();
+  }catch(e){ setStatus("searchStatus", "导入失败：" + e.message, true); }
+}
+
+/* ---------- 上传 ---------- */
+function renderUpload(d){
+  $("upResult").classList.remove("empty");
+  $("upResult").innerHTML = `
+    <div class="fields"><dl>
+      <dt>论文 ID</dt><dd class="mono">${esc(d.paper_id)}</dd>
+      <dt>标题</dt><dd>${esc(d.title)}</dd>
+      <dt>页数</dt><dd>${esc(d.pages)}</dd>
+      <dt>方法</dt><dd>${esc(d.method || "—")}</dd>
+      <dt>数据集</dt><dd>${esc(Array.isArray(d.datasets) ? (d.datasets.join(", ") || "—") : (d.datasets || "—"))}</dd>
+      <dt>指标</dt><dd>${esc(Array.isArray(d.metrics) ? (d.metrics.join(", ") || "—") : (d.metrics || "—"))}</dd>
+      <dt>主结果</dt><dd>${esc(d.main_results || "—")}</dd>
+    </dl></div>
+    <p class="hint">已加入论文列表，可以在「论文问答」里选它提问或与其他论文对比。</p>`;
+}
+function fileToBase64(file){
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result).split(",")[1] || "");
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+async function upload(file){
+  if (!file) return;
+  setStatus("upStatus", "解析中…（抽取字段约 5–20 秒）");
+  try{
+    const data_b64 = await fileToBase64(file);
+    const r = await fetch("/api/upload", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({filename: file.name, data_b64})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    renderUpload(d);
+    setStatus("upStatus", "完成：" + d.title);
+    await loadMeta(); await loadTools(); await loadProjects();
+    return d;
+  }catch(e){ setStatus("upStatus", "出错：" + e.message, true); }
+}
+$("drop").onclick = () => $("file").click();
+$("file").onchange = (e) => upload(e.target.files[0]);
+$("drop").ondragover = (e) => { e.preventDefault(); $("drop").classList.add("hover"); };
+$("drop").ondragleave = () => $("drop").classList.remove("hover");
+$("drop").ondrop = (e) => { e.preventDefault(); $("drop").classList.remove("hover"); upload(e.dataTransfer.files[0]); };
+
+/* ---------- 阅读器 ---------- */
+function fillReaderPapers(){
+  const list = (META?.papers || []).filter(p =>
+    ["library", "upload", "project"].includes(p.source) ||
+    (p.paper_id.startsWith("lib-")));
+  $("readPaper").innerHTML = ['<option value="">选择一篇论文（库或上传）</option>']
+    .concat(list.map(p => `<option value="${esc(p.paper_id)}">${esc(p.title.slice(0, 46))}</option>`)).join("");
+}
+let PDF = {doc: null, num: 1, zoom: 1.0};
+if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = "/vendor/pdf.worker.min.js";
+
+async function openPaper(pid){
+  if (!pid) return;
+  $("readStatus").textContent = "加载全文…";
+  try{
+    const r = await fetch(`/api/paper/${encodeURIComponent(pid)}/pages`);
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    READER = {pid, pages: d.pages || [], index: 0, pdf: !!d.pdf};
+    if (READER.pdf){
+      PDF.doc = await pdfjsLib.getDocument(`/api/paper/${encodeURIComponent(pid)}/pdf`).promise;
+      PDF.num = 1; PDF.zoom = 1.0;
+    } else {
+      PDF.doc = null;
+    }
+    await renderPage();
+    $("readStatus").textContent = `共 ${READER.pages.length} 页`;
+    $("readAnswer").textContent = "—"; $("readCites").innerHTML = "";
+    return true;
+  }catch(e){
+    READER={pid:"",pages:[],index:0,pdf:false}; PDF.doc=null;
+    $("pdfWrap").classList.add("hidden"); $("pageText").classList.remove("hidden");
+    $("pageText").textContent="暂无可阅读的全文，请先上传对应 PDF。"; $("pageLabel").textContent="—";
+    $("readStatus").textContent = "加载失败：" + e.message; return false;
+  }
+}
+
+async function renderPdf(){
+  if (!PDF.doc) return;
+  const page = await PDF.doc.getPage(PDF.num);
+  const stage = $("pdfStage");
+  const base = page.getViewport({scale: 1});
+  const avail = Math.max(stage.clientWidth - 28, 320);
+  const viewport = page.getViewport({scale: (avail / base.width) * PDF.zoom});
+  const canvas = $("pdfCanvas");
+  const ratio = window.devicePixelRatio || 1;
+  canvas.width = Math.floor(viewport.width * ratio);
+  canvas.height = Math.floor(viewport.height * ratio);
+  canvas.style.width = viewport.width + "px";
+  canvas.style.height = viewport.height + "px";
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  await page.render({canvasContext: ctx, viewport}).promise;
+  $("zoomLabel").textContent = Math.round(PDF.zoom * 100) + "%";
+}
+
+async function renderPage(){
+  const total = READER.pages.length;
+  if (!total){ $("pageText").textContent = "这篇论文没有可读文本。"; $("pageLabel").textContent = "—"; return; }
+  READER.index = Math.max(0, Math.min(READER.index, total - 1));
+  const page = READER.pages[READER.index];
+  if (READER.pdf && PDF.doc){
+    $("pdfWrap").classList.remove("hidden");
+    $("pageText").classList.add("hidden");
+    PDF.num = page.page;
+    $("pdfOpen").href = `/api/paper/${encodeURIComponent(READER.pid)}/pdf#page=${page.page}`;
+    await renderPdf();
+  } else {
+    $("pdfWrap").classList.add("hidden");
+    $("pageText").classList.remove("hidden");
+    $("pageText").textContent = page.text || "（本页无文本）";
+    $("pageText").scrollTop = 0;
+  }
+  $("pageLabel").textContent = `第 ${page.page} 页 / 共 ${total} 页`;
+}
+
+function jumpToPage(pageNo){
+  const index = READER.pages.findIndex(p => p.page === pageNo);
+  if (index >= 0){ READER.index = index; renderPage(); }
+}
+$("prevPage").onclick = () => { READER.index -= 1; renderPage(); };
+$("nextPage").onclick = () => { READER.index += 1; renderPage(); };
+$("readPaper").onchange = (e) => openPaper(e.target.value);
+$("zoomIn").onclick = () => { PDF.zoom = Math.min(2.5, PDF.zoom + 0.2); renderPdf(); };
+$("zoomOut").onclick = () => { PDF.zoom = Math.max(0.5, PDF.zoom - 0.2); renderPdf(); };
+$("focusBtn").onclick = () => {
+  document.body.classList.toggle("reader-focus");
+  $("focusBtn").textContent = document.body.classList.contains("reader-focus") ? "退出专注" : "专注阅读";
+  if (READER.pid) setTimeout(() => renderPage(), 120);
+};
+
+function showReaderAnswer(text){
+  READ_ANSWER_FULL = text || "";
+  const limit = 1600;
+  const long = READ_ANSWER_FULL.length > limit;
+  $("readAnswer").textContent = long
+    ? READ_ANSWER_FULL.slice(0, limit) + `\n…（共 ${READ_ANSWER_FULL.length} 字）`
+    : READ_ANSWER_FULL;
+  $("readExpand").style.display = long ? "inline-block" : "none";
+  $("readExpand").onclick = () => { $("readAnswer").textContent = READ_ANSWER_FULL;
+    $("readExpand").style.display = "none"; };
+}
+async function askReader(){
+  if (BUSY || !READER.pid){ setStatus("readStatus", "先选择一篇论文。", true); return; }
+  const question = $("readQuestion").value.trim();
+  if (!question){ setStatus("readStatus", "请输入问题。", true); return; }
+  setBusy(true); setStatus("readStatus", "正在检索原文…");
+  try{
+    const r = await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({question, paper_ids: [READER.pid], controller: "adaptive"})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    showReaderAnswer(d.answer || "—");
+    $("readCites").innerHTML = (d.sources || []).map(s =>
+      `<span class="cite pill" data-page="${s.page}" title="${esc(s.evidence_id)}">p${s.page}</span>`).join("");
+    document.querySelectorAll("#readCites .cite").forEach(el => el.onclick = () => jumpToPage(Number(el.dataset.page)));
+    setStatus("readStatus", "完成：" + d.stop_reason);
+    await loadTools();
+  }catch(e){ setStatus("readStatus", "出错：" + e.message, true); }
+  finally{ setBusy(false); }
+}
+$("readAsk").onclick = askReader;
+
+/* ---------- 笔记 ---------- */
+async function loadNotes(){
+  try{
+    const r = await fetch("/api/notes");
+    const d = await r.json();
+    if (!r.ok){ $("noteList").innerHTML = '<div class="detail" style="padding:6px">' + (d.error || "先新建项目") + "</div>"; return; }
+    $("noteList").innerHTML = (d.notes || []).map(n =>
+      `<div class="note-item" data-note="${esc(n.name)}">${esc(n.name)}<div class="detail">${esc(n.updated)}</div></div>`).join("")
+      || '<div class="detail" style="padding:6px">还没有笔记。</div>';
+    document.querySelectorAll(".note-item").forEach(el => el.onclick = () => openNote(el.dataset.note));
+    $("noteProject").textContent = d.project ? "项目：" + d.project : "";
+  }catch(e){ /* ignore */ }
+}
+async function openNote(name){
+  const r = await fetch(`/api/notes/${encodeURIComponent(name)}`);
+  const d = await r.json();
+  $("noteName").value = d.name || name;
+  $("noteBody").value = d.content || "";
+  document.querySelectorAll(".note-item").forEach(el =>
+    el.classList.toggle("active", el.dataset.note === name));
+}
+async function saveNote(){
+  const name = $("noteName").value.trim();
+  if (!name){ setStatus("noteStatus", "笔记需要一个名称。", true); return; }
+  try{
+    const r = await fetch("/api/notes", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({name, content: $("noteBody").value})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    setStatus("noteStatus", "已保存：" + d.name);
+    await loadNotes(); await loadProjects(); await refreshContextFiles();
+  }catch(e){ setStatus("noteStatus", "保存失败：" + e.message, true); }
+}
+async function deleteNote(){
+  const name = $("noteName").value.trim();
+  if (!name) return;
+  await fetch(`/api/notes/${encodeURIComponent(name)}`, {method:"DELETE"});
+  $("noteName").value = ""; $("noteBody").value = "";
+  await loadNotes(); await loadProjects(); await refreshContextFiles();
+}
+$("saveNote").onclick = saveNote;
+$("newNote").onclick = () => { $("noteName").value = ""; $("noteBody").value = ""; };
+$("deleteNote").onclick = deleteNote;
+
+/* ---------- 对话 ---------- */
+function renderChat(){
+  const log = $("chatLog");
+  log.innerHTML = CHAT.map(m =>
+    `<div class="msg ${m.role === "user" ? "user" : (m.role === "assistant" ? "assistant" : "sys")}">${m.role==="assistant"?renderMarkdown(m.content):esc(m.content)}</div>`
+  ).join("");
+  const last = log.lastElementChild;
+  log.scrollTop = last ? Math.max(0, last.offsetTop - log.offsetTop - 8) : 0;
+}
+async function sendChat(){
+  const text = $("chatInput").value.trim();
+  if (!text || BUSY) return;
+  CHAT.push({role:"user", content:text});
+  $("chatInput").value = "";
+  renderChat();
+  setBusy(true); setStatus("chatStatus", "思考中…");
+  try{
+    const r = await fetch("/api/chat", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({messages: CHAT, paper_id: $("chatPaper").value})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    CHAT.push({role:"assistant", content:d.reply});
+    renderChat(); setStatus("chatStatus", "");
+    await loadTools();
+  }catch(e){
+    setStatus("chatStatus", "出错：" + e.message, true);
+    CHAT.push({role:"sys", content:"（调用失败：" + e.message + "）"});
+    renderChat();
+  }finally{ setBusy(false); }
+}
+$("sendBtn").onclick = sendChat;
+
+/* ---------- 工具 ---------- */
+function renderTools(d){
+  const tools = d.tools || [];
+  $("toolList").innerHTML = tools.map(t => `
+    <div class="tool">
+      <div class="tool-head">
+        <span class="tool-key">${esc(t.key)}</span>${esc(t.name)}
+        <span class="tool-status ${t.status === "ok" ? "ok" : "off"}">${esc(t.status)}</span>
+      </div>
+      <div class="tool-desc">${esc(t.desc)}</div>
+      <div class="tool-stats">调用 ${t.calls} · 失败 ${t.errors}` +
+        (t.avg_ms != null ? ` · 平均 ${t.avg_ms} ms` : "") +
+        (t.last_ms != null ? ` · 最近 ${t.last_ms} ms` : "") + `</div>
+    </div>`).join("");
+  const c = d.counts || {};
+  $("counts").innerHTML = `共 ${c.papers_total ?? c.papers ?? "—"} 篇（Full10 ${c.scopes?.full10 ?? c.papers ?? 0} · 上传 ${c.scopes?.uploads ?? 0} · 库 ${c.scopes?.library ?? 0} · 项目 ${c.scopes?.project ?? 0}） · ` +
+    `证据 ${c.evidence ?? "—"} 条 · 模型 ${esc(c.model || "未配置")}`;
+  const run = d.last_run || {};
+  const names=LANG_EN?{A:"Paper records",B:"Retrieval",C:"Verification",D:"Orchestration"}:{A:"论文数据",B:"证据检索",C:"比较核验",D:"编排调度"};
+  $("moduleFlow").innerHTML=Object.entries(names).map(([key,name])=>{const steps=(run.trace||[]).filter(t=>t.module===key);const active=steps.some(t=>t.status==="running");return `<div class="module-node ${active?'running':steps.length?'used':'unused'}"><b>${key}</b><span>${name}</span><small>${active?'执行中':steps.length?'已调用 '+steps.length+' 步':'本次未调用'}</small></div>`;}).join("");
+  if ((!run.trace || !run.trace.length) && run.status!=="running"){
+    $("stopExplanation").classList.add("hidden");
+    $("runMeta").innerHTML = "";
+    $("liveModel").textContent="模型尚未调用";
+    $("trace").innerHTML = '<li class="detail">发送问题后开始记录。</li>';
+    return;
+  }
+  const b = run.budget || {};
+  const modelSteps=(run.trace||[]).filter(t=>t.tool.startsWith("LLM."));
+  const latestModel=modelSteps.at(-1);
+  $("liveModel").textContent=latestModel?`${latestModel.status==="running"?"● 模型输出中":latestModel.status==="error"?"模型调用失败":"模型已使用"} · ${latestModel.outputs?.latest_line || latestModel.inputs?.purpose || latestModel.inputs?.model || "等待返回"}`:"本次尚未调用模型";
+  $("consoleStatus").textContent=run.question||"";
+  $("runMeta").innerHTML = [["状态",run.status==="running"?"执行中":run.status==="ok"?"已完成":run.status==="partial"?"仍有待查":"失败"],["检索",b.searches??0],["耗时",(run.elapsed??"—")+"s"]].map(([k,v])=>`<span class="pill"><b>${esc(k)}</b> ${esc(v)}</span>`).join("");
+  const stops={coverage_satisfied:"已达到证据覆盖目标，停止扩展。",selected_note:"已读取所选笔记；与问题的对应关系尚未核验。",done:"已取得所需证据，本次任务完成。",no_progress:"补检没有带来新证据，停止重试并保留待查项。",budget:"已达到本次检索预算，停止继续调用。",max_rounds:"已达到最大核验轮数。",no_follow_up:"没有更多可执行的补检线索。",no_new:"新增论文太少，停止扩展。",search_error:"搜索服务调用失败，本次已停止。"};
+  if(run.stop_reason==="search_error")stops.search_error=run.error?.code==="rate_limited"?`搜索服务暂时限流，停止扩展。${run.result_count?"已保留 "+run.result_count+" 篇论文。":"本次尚未取得论文。"}`:`扩展检索中断。${run.result_count?"已保留 "+run.result_count+" 篇论文。":"本次尚未取得论文。"}`;
+  $("stopExplanation").classList.remove("hidden");
+  $("stopExplanation").textContent=run.status==="running"?"正在执行 · 此处显示实际调用进度":(stops[run.stop_reason] || `停止原因：${run.stop_reason || "未提供"}`);
+
+  if(LANG_EN){$('runMeta').innerHTML=[['Status',run.status==='ok'?'Completed':run.status==='running'?'Running':run.status==='partial'?'Needs evidence':'Failed'],['Searches',b.searches??0],['Elapsed',(run.elapsed??'—')+'s']].map(([k,v])=>`<span class="pill"><b>${esc(k)}</b> ${esc(v)}</span>`).join('');Object.assign(stops,{done:"Evidence obtained; task finished.",selected_note:"Selected note loaded; relevance remains unverified.",coverage_satisfied:"Evidence coverage target reached.",no_progress:"No new evidence; stopped with unresolved items.",budget:"Research budget reached.",no_new:"Too few new papers; stopped expanding.",max_rounds:"Comparison-round limit reached.",no_follow_up:"No executable follow-up remains.",search_error:run.result_count?`Search interrupted; ${run.result_count} results retained.`:"Search interrupted; no results obtained."});$('stopExplanation').textContent=run.status==='running'?'Running · actual tool progress':(stops[run.stop_reason]||run.stop_reason);}
+  const actionEN={'S.search':'Search related publications','D.start':'Start and schedule','D.finish':'Decide when to stop','D.decide_depth':'Plan research depth','D.branch':'Open a research branch','D.follow_up':'Resolve missing references','D.check_coverage':'Check C evidence coverage','D.retry_search':'Back off and retry','A.get_paper':'Read paper records','A.get_evidence':'Fetch exact source evidence','A.load_selected':'Load selected documents','A.fetch_source':'Fetch a source document','B.search_evidence':'Retrieve relevant evidence','C.compare_papers':'Compare and verify','LLM.generate':'Generate research plan','LLM.prepare_query':'Prepare retrieval query','LLM.align_evidence':'Align source-linked fields'};
+  const opened=new Set([...$("trace").querySelectorAll("details[open]")].map(el=>el.dataset.index));
+  const statusText=LANG_EN?{running:"Running",ok:"Done",error:"Failed",partial:"Needs evidence"}:{running:"执行中",ok:"完成",error:"失败",partial:"待补查"};
+  $("trace").innerHTML = run.trace.map((t,i)=>{
+    const state=t.outputs?.comparison_status==="partial"?"partial":t.status;
+    let note=t.detail||"";
+    if(t.tool.startsWith("LLM."))note=t.outputs?.model||t.inputs?.model||"模型服务";
+    if(["D.decide_depth","D.follow_up","D.branch"].includes(t.tool))note=t.outputs?.reason||"正在判断查多深";
+    if(t.tool==="S.search")note=t.inputs?.query||"";
+    if(t.tool==="D.finish")note=stops[run.stop_reason]||run.stop_reason||"";
+    if(LANG_EN){
+      if(t.tool==='D.decide_depth')note=`Depth: ${t.outputs?.depth||'planning'} · ${t.outputs?.sub_queries?.length||0} proposed branches`;
+      if(t.tool==='D.follow_up')note='C requested missing source references; retrieve them through A.';
+      if(t.tool==='D.check_coverage')note=t.outputs?.reason||'';
+      if(t.tool==='D.branch')note=t.inputs?.query||'';
+      if(t.tool==='A.fetch_source')note=`${t.outputs?.characters||0} characters · fetched web text`;
+      if(t.tool==='A.load_selected')note=t.outputs?.title||'Selected document';
+      if(t.tool==='A.get_evidence')note=t.outputs?.page?'Source p. '+t.outputs.page:'';
+      if(t.tool==='A.get_paper')note=`${t.outputs?.evidence_count||0} evidence records · ${t.outputs?.scope||'stored corpus'}`;
+      if(t.tool==='B.search_evidence')note=`${t.outputs?.evidence_ids?.length||0} hits · ${t.outputs?.strategy||'retrieving'}`;
+      if(t.tool==='C.compare_papers')note='C result: '+(t.outputs?.comparison_status||'pending');
+    }
+    return `<li><details data-index="${i}" ${opened.has(String(i))?"open":""}><summary><div class="step"><b>${String(i+1).padStart(2,"0")} · ${esc(t.module==="辅助"?"LLM":t.module||t.tool.split(".")[0])} · ${esc(LANG_EN?(actionEN[t.tool]||t.tool):(t.action||t.tool))}</b><span class="st ${statusClass(state)}">${esc(statusText[state]||state)}</span></div><div class="detail">${esc(note)}${t.ms!=null?` · ${t.ms} ms`:""}</div></summary><div class="module-provenance">${esc(t.owner||"—")} · ${esc(t.implementation||"集成适配")}<br><code>${esc(t.tool)}</code></div><div class="trace-label">输入</div><pre>${esc(JSON.stringify(t.inputs??{},null,2))}</pre><div class="trace-label">输出</div><pre>${esc(JSON.stringify(t.outputs??{},null,2))}</pre>${t.error?`<pre>${esc(t.error)}</pre>`:""}</details></li>`;
+  }).join("");
+}
+async function loadTools(){
+  try{
+    const r = await fetch("/api/tools");
+    renderTools(await r.json());
+  }catch(e){ $("toolList").innerHTML = '<div class="detail">工具状态加载失败</div>'; }
+}
+
+/* ---------- 绑定 ---------- */
+$("askBtn").onclick = ask;
+$("cmpBtn").onclick = compare;
+$("searchBtn").onclick = runSearch;
+$("toolsRefresh").onclick = loadTools;
+$("newProjectBtn").onclick = openProjectModal;
+$("projCancel").onclick = () => $("modal").classList.add("hidden");
+$("projCreate").onclick = createProject;
+$("fsUp").onclick = () => { if (FS.parent) browseFs(FS.parent); };
+$("demoBtn").onclick = () => { applyCase("base-new"); $("controller").value = "adaptive"; ask(); };
+$("copyBtn").onclick = async () => {
+  if (!LAST) return;
+  try{ await navigator.clipboard.writeText(LAST.answer || JSON.stringify(LAST, null, 2)); setStatus("status", "已复制回答"); }
+  catch(e){ setStatus("status", "复制失败：" + e, true); }
+};
+$("question").addEventListener("input", () => { SELECTED_CASE = null; });
+$("searchPlanBtn").onclick = (e) => { e.preventDefault(); $("searchPlan").classList.toggle("hidden"); };
+document.addEventListener("keydown", (e) => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "Enter") {
+    e.preventDefault();
+    if (!$("conversation").classList.contains("hidden")) sendResearchQuestion();
+    else if (!$("tab-chat").classList.contains("hidden")) sendChat();
+    else if (!$("tab-search").classList.contains("hidden")) runSearch();
+    else if (!$("tab-read").classList.contains("hidden")) askReader();
+    else ask();
+  }
+});
+/* PDF opens over the existing conversation; moving the DOM preserves messages and handlers. */
+const readerDialog=document.createElement("dialog");readerDialog.id="readerDialog";
+readerDialog.innerHTML='<div class="reader-dialog-bar"><span id="readerDialogTitle">论文</span><button id="closeReader" class="ghost small" aria-label="关闭 PDF">关闭 ×</button></div><div class="reader-dialog-body"><div id="readerDocumentPane"></div><aside id="readerConversationPane"><div class="reader-chat-title">继续聊这篇论文</div></aside></div>';
+document.body.append(readerDialog);
+const conversationHome=$("conversation").parentNode,conversationAnchor=document.createComment("conversation-home");
+conversationHome.insertBefore(conversationAnchor,$("conversation"));
+$("readerDocumentPane").append($("tab-read"));
+let conversationWasHidden=false;
+async function openReaderDocument(pid,page,source){
+  if(!readerDialog.open){conversationWasHidden=$("conversation").classList.contains("hidden");$("readerConversationPane").append($("conversation"));$("conversation").classList.remove("hidden");$("tab-read").classList.remove("hidden");readerDialog.showModal();}
+  $("readerDialogTitle").textContent=META?.papers.find(p=>p.paper_id===pid)?.title||"论文";
+  $("readPaper").value=pid;$("researchScope").value=pid;selectContextPaper(pid);
+  if(await openPaper(pid)){if(page)await jumpToPage(page);}
+  else if(source){READER={pid,pages:[{page:page||1,text:source.text||""}],index:0,pdf:false};PDF.doc=null;await renderPage();$("readStatus").textContent="当前为证据摘录，全文 PDF 尚未入库。";$("pageLabel").textContent=`原 PDF 第 ${page||1} 页`;}
+}
+$("closeReader").onclick=()=>readerDialog.close();
+readerDialog.addEventListener("close",()=>{conversationAnchor.after($("conversation"));$("conversation").classList.toggle("hidden",conversationWasHidden);$("tab-read").classList.add("hidden");});
+
+/* The conversation is a client of the existing search / ask flows, not a second backend. */
+function showConversation(){
+  ["search","ask","upload","read","notes","chat"].forEach(n=>$("tab-"+n).classList.add("hidden"));
+  $("conversation").classList.remove("hidden");document.body.classList.remove("reader-focus");
+  document.querySelectorAll(".workspace-nav>button").forEach(b=>b.classList.toggle("active",b.id==="backConversation"));$("researchInput").focus();
+}
+function fillResearchScope(){
+  const current=$("researchScope").value;
+  const scopedPapers=PROJECTS.active?META.papers.filter(p=>p.source==="project"):META.papers.filter(p=>p.source!=="full10");
+  const papers=[...new Map(scopedPapers.map(p=>[p.paper_id,p])).values()];
+  $("researchScope").innerHTML='<option value="">找相关论文</option>'+papers.map(p=>`<option value="${esc(p.paper_id)}">问这篇：${esc(p.title.slice(0,38))}</option>`).join("")+papers.map(p=>`<option value="related:${esc(p.paper_id)}">以论文找论文：${esc(p.title.slice(0,30))}</option>`).join("")+(papers.length>=2?'<option value="@compare">比较前两篇论文的方法</option>':"");
+  if([...$("researchScope").options].some(o=>o.value===current))$("researchScope").value=current;
+}
+function addTurn(role,text){const el=document.createElement("div");el.className="chat-turn "+role;el.dataset.raw=text;if(role==="assistant"){el.innerHTML='<div class="reply-body markdown">'+renderMarkdown(text)+'</div>';}else el.textContent=text;$("messageThread").append(el);return el;}
+function resultTurn(d){
+  const turn=addTurn("assistant","");
+  turn.dataset.kind="result";turn.dataset.payload=JSON.stringify(d);
+  let lead=(d.labels||[]).includes("mismatched")?(LANG_EN?"These results use different experimental conditions; a direct numerical ranking is not justified.":"这几组结果的实验条件不同，不能直接做数值排名。"):(d.labels||[]).includes("unknown")?(LANG_EN?"The evidence is insufficient to establish comparability. Further source checks are required.":"目前的证据还不足以确认这些结果是否可比，需要继续补查。"):d.answer||"没有找到足够证据。";
+  if(d.method_table?.some(row=>row.status==="known")){
+    lead=d.method_table.filter(row=>row.status==="known").map(row=>`### ${META?.papers.find(p=>p.paper_id===row.paper_id)?.title||"论文"}\n\n${row.value}`).join("\n\n");
+  }
+  if(lead.startsWith("Source excerpts")){
+    const quote=(d.sources||[]).find(source=>(source.text||"").length>90)||(d.sources||[])[0];
+    lead=quote?`在${["note","document"].includes(quote.kind)?"所选文件":"原文第 "+quote.page+" 页"}找到了相关内容：\n\n> ${quote.text.replace(/\n/g,"\n> ")}\n\n完整出处见下方证据。`:"暂时没有找到足够的原文证据。";
+  }
+  turn.innerHTML=`<div class="reply-label">Paper Research</div><div class="reply-body markdown">${renderMarkdown(lead)}</div>`;
+  if(lead!==d.answer && d.answer && !d.answer.startsWith("Source excerpts"))turn.insertAdjacentHTML("beforeend",`<details class="reply-cites"><summary>详细核验结果</summary><div class="reply-body markdown">${renderMarkdown(d.answer)}</div></details>`);
+  if(d.sources?.length){const details=document.createElement("details");details.className="reply-cites";details.innerHTML=`<summary>${d.sources.length} 条原文证据 ↗</summary>`;
+    d.sources.forEach(source=>{const row=document.createElement("div");row.className="quote-row";row.innerHTML=`<button class="page-link">${["note","document"].includes(source.kind)?"片段 "+esc(source.page):"第 "+esc(source.page)+" 页"} ↗</button><div>${esc(source.text)}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector("button").onclick=()=>openConversationSource(source);details.append(row);});turn.append(details);}
+  if(d.follow_up_questions?.length)turn.insertAdjacentHTML("beforeend",`<details class="reply-cites"><summary>还有 ${d.follow_up_questions.length} 项待查</summary><div>${d.follow_up_questions.map(q=>esc(q)).join("<br>")}</div></details>`);
+  turn.dataset.runId=d.run_id||"";
+}
+function searchOutcomeMessage(d){
+  const count=(d.results||[]).length;
+  const failed=d.stop_reason==="search_error";
+  const limited=d.error?.code==="rate_limited" || (d.trace||[]).some(t=>t.status==="error"&&/\b429\b/.test(t.note||t.error||""));
+  if(LANG_EN){
+    if(failed)return count?`Found ${count} papers. Further search stopped. Obtained results remain available.`:'Search is unavailable. No papers were obtained in this run.';
+    return count?`Found ${count} related papers.`:'No matching papers found. Try different keywords.';
+  }
+  if(failed&&count)return `已找到 ${count} 篇论文。${limited?"搜索服务暂时限流":"后续扩展检索中断"}，已暂停继续扩展；已有结果可以查看和加入论文库。`;
+  if(failed)return limited?"搜索服务暂时限流，本次未取得论文，请稍后重试。":"本次检索未完成，暂未取得论文，请稍后重试。";
+  return count?`找到 ${count} 篇相关论文。`:"没有找到匹配的论文，可以换一组关键词再试。";
+}
+function researchComparison(a){
+  const box=document.createElement('section');box.className='research-comparison';
+  const coverage=a.coverage||{},cells=new Map((a.method_table||[]).map(c=>[c.paper_id+':'+c.field,c]));
+  const cell=(pid,field)=>{const c=cells.get(pid+':'+field);return c?.status==='known'?esc(c.value):'<span class="detail">Evidence needed</span>';};
+  box.innerHTML=`<h3>Research comparison</h3><p class="detail">${coverage.complete_papers||0} / ${coverage.target||2} papers with supported problem & method evidence · ${coverage.needs_more?'Further evidence required':'Coverage target reached'}</p><div class="comparison-scroll"><table><thead><tr><th>Paper / source</th><th>Research problem</th><th>Method</th></tr></thead><tbody>${(a.papers||[]).map(p=>`<tr><td><b>${esc(p.title)}</b><small>${esc(p.scope==='full10'?'A · Full10 SDK':p.scope==='metadata'?'Metadata only':p.scope==='search_excerpt'?'Search excerpt · D adapter':p.scope==='abstract'?'Abstract · D adapter':'Web text · D adapter')}</small></td><td>${cell(p.paper_id,'research_problem')}</td><td>${cell(p.paper_id,'method')}</td></tr>`).join('')}</tbody></table></div>`;
+  const names=new Map((a.papers||[]).map(p=>[p.paper_id,p.title]));
+  const relations=document.createElement('details');relations.className='reply-cites';relations.innerHTML=`<summary>Cross-paper alignment · ${(a.relationships||[]).length} pairs</summary>`;
+  (a.relationships||[]).forEach(r=>{const row=document.createElement('div');row.className='alignment-row';row.innerHTML=`<b>${esc(names.get(r.left))} ↔ ${esc(names.get(r.right))}</b><div class="detail">${r.fields.length?'Supported dimensions: '+esc(r.fields.join(', ')):'Insufficient evidence for a comparison'}</div>`;relations.append(row);});
+  box.append(relations);
+  const sources=document.createElement('details');sources.className='reply-cites';sources.innerHTML=`<summary>Evidence · ${(a.sources||[]).length} sources</summary>`;
+  (a.sources||[]).forEach(source=>{const row=document.createElement('div');row.className='quote-row';const label=source.page?'PDF p. '+source.page:source.scope==='abstract'?'Abstract':source.scope==='search_excerpt'?'Search excerpt':'Web text';row.innerHTML=`<button class="page-link">${esc(label)} ↗</button><div>${esc(source.text)}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector('button').onclick=()=>source.url?window.open(source.url,'_blank','noopener'):openConversationSource(source);sources.append(row);});box.append(sources);
+  if(a.missing?.length){const note=document.createElement('p');note.className='detail';note.textContent=`${a.missing.length} comparison cells still need evidence. No citation relationship or numeric superiority is inferred.`;box.append(note);}
+  return box;
+}
+
+function searchTurn(d){
+  const turn=addTurn("assistant","");turn.dataset.kind="search";turn.dataset.payload=JSON.stringify(d);turn.innerHTML=`<div class="reply-label">Paper Research</div><div>${esc(searchOutcomeMessage(d))}</div>`;
+      if(d.analysis)turn.append(researchComparison(d.analysis));
+      (d.results||[]).slice(0,5).forEach(paper=>{const row=document.createElement("div");row.className="paper-search-hit";const source=[paper.oa_url,paper.landing,paper.doi?"https://doi.org/"+paper.doi:"","https://openalex.org/"+paper.work_id].find(u=>/^https?:\/\//i.test(u||""));row.innerHTML=`<b><a href="${esc(source)}" target="_blank" rel="noopener">${esc(paper.title)} ↗</a></b><br><small>${esc(paper.year||"")} · ${esc(paper.venue||"学术论文")}</small><br><button class="ghost small">加入论文库</button>`;row.querySelector("button").onclick=async e=>{const btn=e.target;btn.disabled=true;btn.textContent="正在导入…";await importWork(paper.work_id);btn.textContent=$("searchStatus").textContent.startsWith("已入库")?"已加入论文库":"导入失败，点此重试";btn.disabled=btn.textContent==="已加入论文库";};turn.append(row);});
+      if((d.results||[]).length>5){const more=document.createElement("button");more.className="ghost small";more.textContent="查看全部论文";more.onclick=()=>{renderSearch(d);document.querySelector('.tab[data-tab="search"]').click();};turn.append(more);}turn.dataset.runId=d.run_id||"";
+}
+async function openConversationSource(source){
+  await openReaderDocument(source.paper_id,Number(source.page),source);
+}
+
+async function sendResearchQuestion(){
+  if(BUSY||!META||CHAT_LOADING||RESEARCH_PENDING)return;
+  if(!PROJECTS.active){openProjectModal();return;}
+  const input=$("researchInput"),text=input.value.trim();if(!text)return;
+  const attachments=[...SELECTED_CONTEXT.keys()];
+  RESEARCH_PENDING=true;
+  const userTurn=addTurn("user",text);addTurnAttachments(userTurn,[...SELECTED_CONTEXT.values()]);document.body.classList.add("has-conversation");input.value="";
+  const notice=$("conversationNotice");notice.className="conversation-notice";notice.textContent=attachments.length?"正在阅读所选内容…":"正在查找相关论文…";
+  $("sendResearch").disabled=true;$("attachResearch").disabled=true;
+  try{
+    await saveConversation();setBusy(true);
+    const r=await fetch('/api/conversation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_id:PROJECTS.active,question:text,attachments})});
+    const d=await r.json();if(!r.ok)throw Error(d.error||"暂时无法完成");
+    if(d.kind==="search"){renderSearch(d);searchTurn(d);}else{LAST=d;resultTurn(d);}
+    await loadMeta();await loadTools();
+    await saveConversation();
+    notice.textContent="";
+  }catch(e){addTurn("assistant",e.message);notice.className="conversation-notice error";notice.textContent="暂时未完成，可以重新发送。";try{await saveConversation();}catch(ignore){notice.textContent="保存失败，对话仍保留在当前页面，请勿刷新。";}}
+  finally{setBusy(false);RESEARCH_PENDING=false;$("sendResearch").disabled=false;$("attachResearch").disabled=false;$("messageThread").lastElementChild?.scrollIntoView({behavior:"smooth",block:"nearest"});input.focus();}
+}
+$("sendResearch").onclick=sendResearchQuestion;
+$("researchInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing&&!e.ctrlKey&&!e.metaKey){e.preventDefault();sendResearchQuestion();}});
+$("attachResearch").onclick=()=>$("conversationFile").click();
+const conversationFile=document.createElement("input");conversationFile.type="file";conversationFile.id="conversationFile";conversationFile.accept="application/pdf";conversationFile.hidden=true;document.body.append(conversationFile);
+conversationFile.onchange=async()=>{const file=conversationFile.files[0];if(!file||BUSY)return;$("conversationNotice").textContent="正在解析论文…";$("sendResearch").disabled=true;setBusy(true);let info;try{info=await upload(file);}finally{setBusy(false);}if(info){selectContextPaper(info.paper_id);$("researchScope").value=info.paper_id;$("conversationNotice").textContent="已附上论文，可以直接提问。";}else $("conversationNotice").textContent=$("upStatus").textContent;$("sendResearch").disabled=false;conversationFile.value="";};
+$("libraryAttach").onclick=()=>$("file").click();
+$("file").onchange=async e=>{if(BUSY)return;$("libraryFolder").textContent="正在导入论文…";setBusy(true);try{const info=await upload(e.target.files[0]);if(!info)$("libraryFolder").textContent=$("upStatus").textContent;}finally{setBusy(false);e.target.value="";}};
+$("backConversation").onclick=showConversation;
+$("navLibrary").onclick=()=>document.querySelector('.tab[data-tab="upload"]').click();
+
+$("moreNotes").onclick=()=>document.querySelector('.tab[data-tab="notes"]').click();
+$("moreChat").onclick=()=>document.querySelector('.tab[data-tab="chat"]').click();
+$("moreCompare").onclick=()=>document.querySelector('.tab[data-tab="ask"]').click();
+$("moreProjects").onclick=()=>{document.body.classList.toggle("projects-open");$("moreMenu").open=false;};
+document.querySelectorAll("[data-prompt]").forEach(b=>b.onclick=()=>{$("researchScope").value="";$("researchInput").value=b.dataset.prompt;$("researchInput").focus();});
+$("tryPaperQuestion").onclick=()=>$("navLibrary").click();
+function chatMessages(){return [...$("messageThread").children].map(el=>({role:el.classList.contains("user")?"user":"assistant",text:el.dataset.raw??el.textContent,attachments:el.dataset.attachments?JSON.parse(el.dataset.attachments):[],kind:el.dataset.kind||"text",payload:el.dataset.payload?JSON.parse(el.dataset.payload):null}));}
+async function saveConversation(){
+  if(!PROJECTS.active)return;
+  const messages=chatMessages(),draft=$("researchInput").value;if(!messages.length&&!draft.trim()&&!SELECTED_CONTEXT.size)return;
+  const r=await fetch('/api/chats',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_id:PROJECTS.active,id:ACTIVE_CHAT,messages,draft,scope:$("researchScope").value,attachments:[...SELECTED_CONTEXT.keys()]})});const d=await r.json();if(!r.ok)throw Error(d.error);ACTIVE_CHAT=d.id;await refreshChatList();
+}
+async function refreshChatList(){
+  if(!PROJECTS.active){CHATS=[];$("conversationList").textContent="选择文件夹后，聊天自动保存在里面。";return;}
+  const r=await fetch(`/api/chats?project_id=${encodeURIComponent(PROJECTS.active)}`);const d=await r.json();if(!r.ok)throw Error(d.error);CHATS=d.chats;
+  $("conversationList").innerHTML=CHATS.map(c=>`<button class="saved-chat ${c.id===ACTIVE_CHAT?'active':''}" data-chat-id="${c.id}" title="${esc(c.title)}">${esc(c.title)}</button>`).join('')||'<div class="detail" style="padding:10px">还没有对话</div>';
+  $("conversationList").querySelectorAll('[data-chat-id]').forEach(b=>b.onclick=()=>switchConversation(b.dataset.chatId));
+}
+function clearConversation(){ACTIVE_CHAT=null;$("messageThread").replaceChildren();$("researchInput").value='';$("researchScope").value='';SELECTED_CONTEXT.clear();paintContextSelection();document.body.classList.remove('has-conversation');$("conversationNotice").textContent='';}
+async function restoreChat(id){
+  if(!id){clearConversation();return;}
+  const r=await fetch(`/api/chats/${id}?project_id=${encodeURIComponent(PROJECTS.active)}`),d=await r.json();if(!r.ok)throw Error(d.error);
+  clearConversation();ACTIVE_CHAT=d.id;
+  for(const m of d.messages){if(m.kind==='result'&&m.payload)resultTurn(m.payload);else if(m.kind==='search'&&m.payload)searchTurn(m.payload);else{const el=addTurn(m.role,m.text);el.dataset.kind=m.kind||'text';if(m.payload)el.dataset.payload=JSON.stringify(m.payload);if(m.role==="user"&&m.attachments)addTurnAttachments(el,m.attachments);}}
+  $("researchInput").value=d.draft||'';$("researchScope").value=d.scope||'';restoreContextSelection(d);document.body.classList.toggle('has-conversation',d.messages.length>0);
+}
+async function loadConversations(){CHAT_LOADING=true;try{clearConversation();await refreshChatList();if(CHATS.length&&PROJECTS.active)await restoreChat(CHATS[0].id);await refreshChatList();}catch(e){$("conversationNotice").textContent="读取对话失败："+e.message;}finally{CHAT_LOADING=false;}}
+async function switchConversation(id){if(BUSY||CHAT_LOADING||RESEARCH_PENDING||id===ACTIVE_CHAT)return;CHAT_LOADING=true;try{await saveConversation();await restoreChat(id);await refreshChatList();showConversation();}catch(e){$("conversationNotice").textContent=e.message;}finally{CHAT_LOADING=false;}}
+$("newConversation").onclick=async()=>{if(BUSY||CHAT_LOADING||RESEARCH_PENDING)return;CHAT_LOADING=true;$("researchInput").disabled=true;try{await saveConversation();clearConversation();await refreshChatList();showConversation();}catch(e){$("conversationNotice").textContent=e.message;}finally{CHAT_LOADING=false;$("researchInput").disabled=false;}};
+$("addFolder").onclick=openProjectModal;
+const sidebarSetting=localStorage.getItem('paper-sidebar-open');document.body.classList.toggle('projects-open',sidebarSetting!=="false");
+$("sidebarToggle").onclick=()=>{const open=document.body.classList.toggle('projects-open');localStorage.setItem('paper-sidebar-open',String(open));$("sidebarToggle").setAttribute('aria-expanded',open);};
+const width=Number(localStorage.getItem('paper-sidebar-width'))||245;document.documentElement.style.setProperty('--sidebar-width',Math.min(420,Math.max(180,width))+'px');
+$("sidebarResize").onpointerdown=e=>{const handle=e.target;handle.setPointerCapture(e.pointerId);const move=ev=>{const w=Math.min(420,Math.max(180,ev.clientX));document.documentElement.style.setProperty('--sidebar-width',w+'px');localStorage.setItem('paper-sidebar-width',String(w));};const up=()=>{handle.removeEventListener('pointermove',move);handle.removeEventListener('pointerup',up);};handle.addEventListener('pointermove',move);handle.addEventListener('pointerup',up);};
+$("sidebarResize").onkeydown=e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();const w=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--sidebar-width'))+(e.key==='ArrowRight'?20:-20);document.documentElement.style.setProperty('--sidebar-width',Math.min(420,Math.max(180,w))+'px');};
+let CONTEXT_ITEMS=[], CONTEXT_PROJECT=null, CONTEXT_REQUEST=0;
+const SELECTED_CONTEXT=new Map();
+function toggleContext(open){
+  document.body.classList.toggle('context-open',open);$('navLibrary').setAttribute('aria-expanded',String(open));
+  localStorage.setItem('paper-context-open',String(open));
+  if(open&&innerWidth<=950){document.body.classList.remove('projects-open');$('sidebarToggle').setAttribute('aria-expanded','false');}
+}
+async function refreshContextFiles(){
+  const projectId=PROJECTS.active,request=++CONTEXT_REQUEST;
+  if(CONTEXT_PROJECT!==projectId){SELECTED_CONTEXT.clear();CONTEXT_ITEMS=[];CONTEXT_PROJECT=projectId;}
+  if(!projectId){$('contextFolder').textContent='先选择一个项目文件夹';CONTEXT_ITEMS=[];paintContextFiles();paintContextSelection();return;}
+  $('contextFolder').textContent=PROJECTS.projects.find(p=>p.id===projectId)?.name||'当前项目';
+  try{
+    const r=await fetch('/api/project/context?project_id='+encodeURIComponent(projectId)),d=await r.json();
+    if(request!==CONTEXT_REQUEST||PROJECTS.active!==projectId)return;
+    if(!r.ok)throw Error(d.error);
+    CONTEXT_ITEMS=d.items||[];
+    for(const key of [...SELECTED_CONTEXT.keys()]){const item=CONTEXT_ITEMS.find(i=>i.key===key);if(item)SELECTED_CONTEXT.set(key,item);else SELECTED_CONTEXT.delete(key);}
+    paintContextFiles();paintContextSelection();
+  }catch(e){if(request===CONTEXT_REQUEST)$('contextList').textContent='暂时无法读取：'+e.message;}
+}
+function paintContextFiles(){
+  const filter=$('contextFilter').value.trim().toLowerCase(),items=CONTEXT_ITEMS.filter(i=>i.title.toLowerCase().includes(filter)||i.path?.toLowerCase().includes(filter));
+  const group=(label,rows)=>`<div class="context-section">${label} · ${rows.length}</div>`+(rows.length?rows.map(i=>`<div class="context-row ${SELECTED_CONTEXT.has(i.key)?'is-selected':''}"><input type="checkbox" aria-label="选择 ${esc(i.title)}" data-context-key="${esc(i.key)}" ${SELECTED_CONTEXT.has(i.key)?'checked':''}><div><button class="context-title" data-preview-key="${esc(i.key)}" title="${esc(i.title)}">${esc(i.title)}</button><span class="context-kind">${esc(i.kind)}</span></div></div>`).join(''):`<div class="context-empty">${filter?'没有匹配的内容':'暂无'+label}</div>`);
+  $('contextList').innerHTML=group('文件',items.filter(i=>i.kind!=='笔记'))+group('笔记',items.filter(i=>i.kind==='笔记'));
+  $('contextList').querySelectorAll('[data-context-key]').forEach(box=>box.onchange=async()=>{
+    if(BUSY||CHAT_LOADING||RESEARCH_PENDING){paintContextSelection();return;}
+    const item=CONTEXT_ITEMS.find(i=>i.key===box.dataset.contextKey);
+    if(box.checked){if(SELECTED_CONTEXT.size>=8){box.checked=false;$('conversationNotice').textContent='每次最多选择 8 项。';return;}SELECTED_CONTEXT.set(item.key,item);}else SELECTED_CONTEXT.delete(item.key);
+    paintContextSelection();try{await saveConversation();}catch(e){$('conversationNotice').textContent='附件暂未保存：'+e.message;}
+  });
+  $('contextList').querySelectorAll('[data-preview-key]').forEach(button=>button.onclick=()=>previewContextFile(button.dataset.previewKey));
+}
+function paintContextSelection(){
+  $('selectedContext').innerHTML=[...SELECTED_CONTEXT.values()].map(i=>`<span class="context-chip"><span title="${esc(i.title)}">${i.kind==='笔记'?'≡':'▤'} ${esc(i.title)}</span><button data-remove-context="${esc(i.key)}" aria-label="移除 ${esc(i.title)}">×</button></span>`).join('');
+  $('selectedContext').querySelectorAll('[data-remove-context]').forEach(button=>button.onclick=async()=>{if(BUSY||RESEARCH_PENDING||CHAT_LOADING)return;SELECTED_CONTEXT.delete(button.dataset.removeContext);paintContextSelection();try{await saveConversation();}catch(e){$('conversationNotice').textContent=e.message;}});
+  $('contextList').querySelectorAll('[data-context-key]').forEach(box=>{box.checked=SELECTED_CONTEXT.has(box.dataset.contextKey);box.closest('.context-row').classList.toggle('is-selected',box.checked);});
+  $('contextCount').textContent=SELECTED_CONTEXT.size?'已选 '+SELECTED_CONTEXT.size+' 项':'勾选后加入对话';
+  $('researchInput').placeholder=SELECTED_CONTEXT.size?'围绕所选文件提问…':'问一个研究问题，或选择右侧文件…';
+}
+function selectContextPaper(pid){const item=CONTEXT_ITEMS.find(i=>i.paper_id===pid);if(item&&SELECTED_CONTEXT.size<8){SELECTED_CONTEXT.set(item.key,item);paintContextSelection();}}
+function restoreContextSelection(chat){
+  SELECTED_CONTEXT.clear();
+  let keys=chat.attachments;
+  if(!Array.isArray(keys)){
+    const scope=chat.scope||'',pid=scope.startsWith('related:')?scope.slice(8):scope;
+    keys=scope==='@compare'?CONTEXT_ITEMS.filter(i=>i.paper_id).slice(0,2).map(i=>i.key):CONTEXT_ITEMS.filter(i=>i.paper_id===pid).map(i=>i.key);
+  }
+  keys.slice(0,8).forEach(key=>{const item=CONTEXT_ITEMS.find(i=>i.key===key);if(item)SELECTED_CONTEXT.set(key,item);});
+  paintContextSelection();
+}
+function addTurnAttachments(turn,items){
+  if(!items?.length)return;
+  const snapshot=items.map(i=>({key:i.key,title:i.title,kind:i.kind}));turn.dataset.attachments=JSON.stringify(snapshot);
+  const box=document.createElement('div');box.className='turn-attachments';box.innerHTML=snapshot.map(i=>`<span>${esc(i.title)}</span>`).join('');turn.append(box);
+}
+async function previewContextFile(key){
+  if(BUSY||RESEARCH_PENDING)return;
+  const item=CONTEXT_ITEMS.find(i=>i.key===key);if(!item)return;
+  try{
+    if(item.kind==='PDF'||!item.path){
+      let pid=item.paper_id;
+      if(!pid){$('conversationNotice').textContent='正在解析文件…';setBusy(true);try{const r=await fetch('/api/project/files/open',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_id:PROJECTS.active,path:item.path})}),d=await r.json();if(!r.ok)throw Error(d.error);pid=d.paper_id;await loadMeta();}finally{setBusy(false);$('conversationNotice').textContent='';}}
+      await openReaderDocument(pid);return;
+    }
+    const r=await fetch('/api/project/content?project_id='+encodeURIComponent(PROJECTS.active)+'&key='+encodeURIComponent(key)),d=await r.json();if(!r.ok)throw Error(d.error);
+    $('previewTitle').textContent=item.title;$('previewContent').innerHTML=renderMarkdown(d.content);$('contextPreview').showModal();
+  }catch(e){$('conversationNotice').textContent=e.message;}
+}
+$('navLibrary').onclick=()=>toggleContext(!document.body.classList.contains('context-open'));
+$('closeContext').onclick=()=>toggleContext(false);
+$('refreshContext').onclick=refreshContextFiles;
+$('contextFilter').oninput=paintContextFiles;
+$('contextUpload').onclick=()=>$('conversationFile').click();
+$('clearContext').onclick=async()=>{if(BUSY||RESEARCH_PENDING||CHAT_LOADING)return;SELECTED_CONTEXT.clear();paintContextSelection();await saveConversation();};
+$('closePreview').onclick=()=>$('contextPreview').close();
+$('contextNewNote').onclick=()=>{if(BUSY||RESEARCH_PENDING)return;document.querySelector('.tab[data-tab="notes"]').click();$('noteName').value='';$('noteBody').value='';$('noteName').focus();if(innerWidth<=950)toggleContext(false);};
+$('tryPaperQuestion').onclick=()=>toggleContext(true);
+toggleContext(innerWidth>950&&localStorage.getItem('paper-context-open')!=='false');
+
+$('modelSettings').onclick=async()=>{const r=await fetch('/api/settings'),d=await r.json();$('keyState').textContent=d.configured?'已配置密钥，可在此更换。':'尚未配置密钥。';$('userApiKey').value='';$('keyStatus').textContent='';$('keySettings').showModal();};
+$('closeKeySettings').onclick=()=>$('keySettings').close();
+$('saveUserKey').onclick=async()=>{const button=$('saveUserKey');button.disabled=true;try{const r=await fetch('/api/settings',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({api_key:$('userApiKey').value})}),d=await r.json();if(!r.ok)throw Error(d.error);$('userApiKey').value='';$('keyState').textContent=d.configured?'密钥已保存在本机。':'已清除密钥。';await loadMeta();await loadTools();}catch(e){$('keyStatus').textContent=e.message;}finally{button.disabled=false;}};
+showConversation();
+(async()=>{await loadProjects();await loadMeta();await loadConversations();loadTools();loadNotes();})();
+</script>
+<script src="/vendor/english.js"></script>
+</body>
+</html>

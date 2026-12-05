@@ -1,0 +1,238 @@
+{
+  "table_id": "arxiv_2210_10362::tab_002",
+  "paper_id": "arxiv_2210_10362",
+  "display_label": "Table 3",
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      72.03,
+      383.06,
+      289.3,
+      507.66
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td colspan=\"2\">Training data used Method</td></tr><tr><td>CLIP 0</td><td>VQAv2 11.83</td></tr><tr><td rowspan=\"3\">0.5% CPL</td><td>CoCoOp 27.98 [+136.52]</td></tr><tr><td>CPL w/o. Category Information 31.68 [+167.79]</td></tr><tr><td>33.39 [+182.25]</td></tr><tr><td rowspan=\"2\">1% CPL</td><td>CoCoOp 28.51 [+141.00]</td></tr><tr><td>CPL w/o. Category Information 34.70 [+193.32] 35.66 [+201.44]</td></tr><tr><td rowspan=\"2\">CoCoOp 3%</td><td></td></tr><tr><td>30.18 [+155.11] CPL w/o. Category Information 35.41 [+199.32]</td></tr></table>",
+  "caption": "Table 3: Result comparison on the VQAv2 dataset (Goyal et al., 2017a) in terms of accuracy (%). The relative improvements over CLIP are reported in color. Incorporating category information into task-relevant prompts can further improve the performance.",
+  "caption_element_id": "arxiv_2210_10362::el_0074",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_10362::chk_0014"
+  ],
+  "num_rows": 9,
+  "num_cols": 2,
+  "header_row_count": 4,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 2,
+      "text": "Training data used Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP 0",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "VQAv2 11.83",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 3,
+      "col_span": 1,
+      "text": "0.5% CPL",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp 27.98 [+136.52]",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CPL w/o. Category Information 31.68 [+167.79]",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "33.39 [+182.25]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "0.5% CPL"
+      ],
+      "col_header_path": [
+        "Training data used Method",
+        "VQAv2 11.83",
+        "CoCoOp 27.98 [+136.52]",
+        "CPL w/o. Category Information 31.68 [+167.79]"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "1% CPL",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp 28.51 [+141.00]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1% CPL"
+      ],
+      "col_header_path": [
+        "Training data used Method",
+        "VQAv2 11.83",
+        "CoCoOp 27.98 [+136.52]",
+        "CPL w/o. Category Information 31.68 [+167.79]"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CPL w/o. Category Information 34.70 [+193.32] 35.66 [+201.44]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1% CPL"
+      ],
+      "col_header_path": [
+        "Training data used Method",
+        "VQAv2 11.83",
+        "CoCoOp 27.98 [+136.52]",
+        "CPL w/o. Category Information 31.68 [+167.79]"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "CoCoOp 3%",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r7c1",
+      "row": 7,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp 3%"
+      ],
+      "col_header_path": [
+        "Training data used Method",
+        "VQAv2 11.83",
+        "CoCoOp 27.98 [+136.52]",
+        "CPL w/o. Category Information 31.68 [+167.79]"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_002::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "30.18 [+155.11] CPL w/o. Category Information 35.41 [+199.32]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp 3%"
+      ],
+      "col_header_path": [
+        "Training data used Method",
+        "VQAv2 11.83",
+        "CoCoOp 27.98 [+136.52]",
+        "CPL w/o. Category Information 31.68 [+167.79]"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

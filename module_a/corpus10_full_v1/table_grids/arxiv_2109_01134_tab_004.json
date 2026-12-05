@@ -1,0 +1,355 @@
+{
+  "table_id": "arxiv_2109_01134::tab_004",
+  "paper_id": "arxiv_2109_01134",
+  "display_label": "Table 5",
+  "location": {
+    "pdf_page": 11,
+    "bbox": [
+      41.67,
+      362.85,
+      279.78,
+      450.41
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td></td><td>ImageNet</td><td>∆</td></tr><tr><td>Zero-shot CLIP</td><td>58.18</td><td>-</td></tr><tr><td>Linear probe</td><td>55.87</td><td>-2.31</td></tr><tr><td>Fine-tuning CLIP's image encoder</td><td>18.28</td><td>-39.90</td></tr><tr><td>Optimizing transformation layer (text)</td><td>58.86</td><td>0.68</td></tr><tr><td>Optimizing bias (text)</td><td>60.93</td><td>+2.75</td></tr><tr><td>CoOp</td><td>62.95</td><td>+4.77</td></tr></tbody></table>",
+  "caption": "Table 5 CoOp vs other fine-tuning methods on ImageNet (w/ 16 shots). ∆: difference with the zero-shot model.",
+  "caption_element_id": "arxiv_2109_01134::el_0114",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2109_01134::chk_0013"
+  ],
+  "num_rows": 7,
+  "num_cols": 3,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "∆",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Zero-shot CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Zero-shot CLIP"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Zero-shot CLIP"
+      ],
+      "col_header_path": [
+        "∆"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Linear probe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "55.87",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Linear probe"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-2.31",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Linear probe"
+      ],
+      "col_header_path": [
+        "∆"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Fine-tuning CLIP's image encoder",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "18.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fine-tuning CLIP's image encoder"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-39.90",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fine-tuning CLIP's image encoder"
+      ],
+      "col_header_path": [
+        "∆"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Optimizing transformation layer (text)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.86",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Optimizing transformation layer (text)"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.68",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Optimizing transformation layer (text)"
+      ],
+      "col_header_path": [
+        "∆"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Optimizing bias (text)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.93",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Optimizing bias (text)"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+2.75",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Optimizing bias (text)"
+      ],
+      "col_header_path": [
+        "∆"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.95",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_004::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+4.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "∆"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

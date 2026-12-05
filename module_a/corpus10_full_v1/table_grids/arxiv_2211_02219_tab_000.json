@@ -1,0 +1,86 @@
+{
+  "table_id": "arxiv_2211_02219::tab_000",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": "Table 1",
+  "location": {
+    "pdf_page": 4,
+    "bbox": [
+      323.75,
+      258.98,
+      550.19,
+      282.74
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Dataset</td><td>Caltech101 Oxford Pets Stanford Cars DTD</td></tr><tr><td>Inner product</td><td>-0.0099 -0.0124 -0.0547 -0.0559</td></tr></tbody></table>",
+  "caption": "TABLE I DISPLAY ON THE INNER PRODUCT BETWEEN TWO DOMINANT EIGENVECTORS ACROSS VARIOUS DATASETS.",
+  "caption_element_id": "arxiv_2211_02219::el_0064",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2211_02219::chk_0012"
+  ],
+  "num_rows": 2,
+  "num_cols": 2,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_000::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Dataset",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_000::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech101 Oxford Pets Stanford Cars DTD",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_000::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Inner product",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_000::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-0.0099 -0.0124 -0.0547 -0.0559",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

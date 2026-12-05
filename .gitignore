@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+.env
+.env*.tmp
+.run.lock
+data/uploads/
+.deps/
+.venv/
+data/library/
+data/projects.json
+
+# Local demo projects and migration backups
+data/projects/
+data/projects.before-consolidation.json
+data/project_migration.json
+data/research_runs/
+
+# Generated demonstrations and presentation materials
+demo/results/
+demo/Orchestration Showcase/chats/
+demo/Orchestration Showcase/project.json
+demo/课堂项目/chats/
+demo/课堂项目/project.json
+*.pptx
+*.key
+.DS_Store

@@ -1,0 +1,281 @@
+{
+  "table_id": "arxiv_2210_10362::tab_005",
+  "paper_id": "arxiv_2210_10362",
+  "display_label": "Table 6",
+  "location": {
+    "pdf_page": 13,
+    "bbox": [
+      72.62,
+      69.03,
+      245.85,
+      191.95
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Hyperparameters</td><td>Value</td></tr><tr><td>Optimizer</td><td>SGD</td></tr><tr><td>Learning rate</td><td>0.002</td></tr><tr><td>LR scheduler</td><td>Cosine annealing</td></tr><tr><td>Warmup LR</td><td>Constant 1e-5</td></tr><tr><td>Warmup epoch</td><td>1</td></tr><tr><td>Warmup type</td><td>Constant</td></tr><tr><td>CLIP vision encoder</td><td>ViT-B/16</td></tr><tr><td>Random seed</td><td>1</td></tr></tbody></table>",
+  "caption": "Table 6: Hyperparameters setting for Image Classification, Image-text Retrieval, and VQA using CPL.",
+  "caption_element_id": "arxiv_2210_10362::el_0117",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_10362::chk_0020"
+  ],
+  "num_rows": 9,
+  "num_cols": 2,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Hyperparameters",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Value",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Optimizer",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SGD",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Learning rate",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.002",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Learning rate"
+      ],
+      "col_header_path": [
+        "Value",
+        "SGD"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "LR scheduler",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Cosine annealing",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Warmup LR",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Constant 1e-5",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Warmup epoch",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Warmup epoch"
+      ],
+      "col_header_path": [
+        "Constant 1e-5"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Warmup type",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Constant",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP vision encoder",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r7c1",
+      "row": 7,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ViT-B/16",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r8c0",
+      "row": 8,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Random seed",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_005::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Random seed"
+      ],
+      "col_header_path": [
+        "ViT-B/16"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

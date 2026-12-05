@@ -1,0 +1,342 @@
+{
+  "table_id": "arxiv_2109_01134::tab_001",
+  "paper_id": "arxiv_2109_01134",
+  "display_label": "Table 2",
+  "location": {
+    "pdf_page": 9,
+    "bbox": [
+      126.79,
+      298.03,
+      449.43,
+      353.59
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Method</td><td>ResNet-50</td><td>ResNet-101</td><td>ViT-B/32</td><td>ViT-B/16</td></tr><tr><td>Prompt engineering</td><td>58.18</td><td>61.26</td><td>62.05</td><td>66.73</td></tr><tr><td>Prompt ensembling</td><td>60.41</td><td>62.54</td><td>63.71</td><td>68.74</td></tr><tr><td>CoOp</td><td>62.95</td><td>66.60</td><td>66.85</td><td>71.92</td></tr></tbody></table>",
+  "caption": "Table 2 Comparison with prompt engineering and prompt ensembling on ImageNet using different vision backbones.",
+  "caption_element_id": "arxiv_2109_01134::el_0092",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2109_01134::chk_0013"
+  ],
+  "num_rows": 4,
+  "num_cols": 5,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ResNet-50",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ResNet-101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ViT-B/32",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ViT-B/16",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Prompt engineering",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt engineering"
+      ],
+      "col_header_path": [
+        "ResNet-50"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.26",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt engineering"
+      ],
+      "col_header_path": [
+        "ResNet-101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt engineering"
+      ],
+      "col_header_path": [
+        "ViT-B/32"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt engineering"
+      ],
+      "col_header_path": [
+        "ViT-B/16"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Prompt ensembling",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.41",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt ensembling"
+      ],
+      "col_header_path": [
+        "ResNet-50"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.54",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt ensembling"
+      ],
+      "col_header_path": [
+        "ResNet-101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt ensembling"
+      ],
+      "col_header_path": [
+        "ViT-B/32"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Prompt ensembling"
+      ],
+      "col_header_path": [
+        "ViT-B/16"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.95",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ResNet-50"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.60",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ResNet-101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ViT-B/32"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_001::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.92",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "ViT-B/16"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

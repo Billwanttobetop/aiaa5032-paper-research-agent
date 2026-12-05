@@ -1,0 +1,6964 @@
+{
+  "table_id": "arxiv_2208_13474::tab_009",
+  "paper_id": "arxiv_2208_13474",
+  "display_label": "Table 10",
+  "location": {
+    "pdf_page": 12,
+    "bbox": [
+      68.54,
+      102.96,
+      523.87,
+      670.03
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Method</td><td>#Params</td><td>Train Time/min</td><td>1-shot</td><td>2-shot</td><td>4-shot</td><td>8-shot</td><td>16-shot</td><td>Avg.</td></tr><tr><td colspan=\"7\">General-10 (10 tasks, 1191 classes)</td><td></td><td></td></tr><tr><td>ZS-CLIP [2]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>58.29 ± 0.00</td></tr><tr><td>ProtoNet [76]</td><td></td><td></td><td> $1 0 . 1 4   \\pm 0 . 4 4$ </td><td> $1 4 . 2 7   \\pm 0 . 2 8$ </td><td> $1 9 . 0 6   \\pm 0 . 1 5$ </td><td>24.48±0.17</td><td>28.04± 0.19</td><td> $1 9 . 2 0   \\pm 0 . 2 5$ </td></tr><tr><td>LP-CLIP [2]</td><td></td><td></td><td> $3 7 . 3 1 \\pm 0 . 4 8$ </td><td> $4 9 . 0 5 \\pm 0 . 3 4$ </td><td>59.15± 0.76</td><td>66.53± 0.41</td><td>72.77 ± 0.07</td><td>56.96±0.41</td></tr><tr><td>CoOp-CA [5]</td><td>81,920</td><td>49.53</td><td> $5 9 . 5 1 \\pm 0 . 8 1$ </td><td> $6 1 . 8 3 \\pm 0 . 7 2$ </td><td>66.22±0.58</td><td>70.39±0.34</td><td>73.98±0.17</td><td>66.39± 0.52</td></tr><tr><td>CoOp-CS [5]</td><td>9,756,672</td><td>50.53</td><td> $4 5 . 5 0 \\pm 0 . 0 8$ </td><td>53.98±0.55</td><td>62.00 ± 0.27</td><td>68.44±0.21</td><td>73.58±0.04</td><td>60.70± 0.23</td></tr><tr><td>CoOp-MT</td><td>8,192</td><td>66.72</td><td> $5 8 . 3 5 \\pm 0 . 7 3$ </td><td>60.86±0.13</td><td>63.04±0.43</td><td>66.06±0.48</td><td>68.83±0.51</td><td>63.43 ± 0.46</td></tr><tr><td>CoCoOp [44]</td><td>1,009,280</td><td>250.57</td><td> $5 9 . 2 8 \\pm 0 . 3 1$ </td><td>62.11 ± 0.50</td><td>64.23 ± 0.56</td><td>65.30±2.22</td><td>68.75±0.20</td><td>63.93±0.76</td></tr><tr><td>ProGrad [38]</td><td>81,920</td><td>65.18</td><td> $\\underline { { 6 0 . 9 9 \\pm 0 . 3 1 } }$ </td><td>62.95±0.94</td><td>66.67± 0.78</td><td>70.77±0.40</td><td>73.69 ± 0.13</td><td>67.01 ± 0.51</td></tr><tr><td>KgCoOp [45]</td><td>20,480</td><td>41.53</td><td> $\\overline { { 6 2 . 7 3 \\pm 0 . 6 7 } }$ </td><td>63.80 ± 0.13</td><td>65.40± 0.24</td><td>68.64±0.31</td><td>70.82±0.17</td><td>66.28±0.30</td></tr><tr><td>PLOT [46]</td><td>163,840</td><td>60.36</td><td> $6 0 . 6 8 \\pm 0 . 1 4$ </td><td>63.11±0.64</td><td>67.13±0.51</td><td>70.79±0.34</td><td>74.20±0.18</td><td>67.18 ± 0.36</td></tr><tr><td>SoftCPT*</td><td>8,396,800</td><td>56.72</td><td> $5 8 . 6 6 \\pm 0 . 7 7$ </td><td>62.40± 0.77</td><td>67.79 ± 0.58</td><td>71.46± 0.21</td><td>74.22±0.10</td><td>66.91 ± 0.49</td></tr><tr><td>SoftCPT-NATS</td><td>8,421,376</td><td>59.03</td><td>59.23 ± 0.45</td><td>62.70 ± 0.21</td><td>67.67 ± 0.29</td><td>71.10 ± 0.06</td><td>74.51 ± 0.15</td><td>67.04± 0.23</td></tr><tr><td>SoftCPT-NATA</td><td>8,392,704</td><td>59.62</td><td>59.47±0.76</td><td>63.18±0.39</td><td>67.65±0.53</td><td>71.15±0.07</td><td>74.17±0.21</td><td>67.12±0.39</td></tr><tr><td colspan=\"9\">Plant-6 (6 tasks, 116 classes)</td></tr><tr><td>ZS-CLIP [2]</td><td></td><td></td><td> $2 1 . 3 3 \\pm 0 . 5 8$ </td><td>28.62± 0.60</td><td>37.42±0.62</td><td></td><td></td><td>50.96 ± 0.00</td></tr><tr><td>ProtoNet [76]</td><td></td><td></td><td>44.54±1.39</td><td>56.45±0.57</td><td>66.91 ± 0.87</td><td>44.72±0.28</td><td>49.67 ± 0.17</td><td> $3 6 . 3 5 \\pm 0 . 4 5$ </td></tr><tr><td>LP-CLIP [2]</td><td>49,152</td><td>13.98</td><td> $5 0 . 3 9 \\pm 4 . 4 5$ </td><td>56.40±1.52</td><td>62.09±2.24</td><td>74.30±0.63 68.81±2.13</td><td>80.55 ± 0.21 75.27±1.29</td><td>64.55±0.73</td></tr><tr><td>CoOp-CA [5]</td><td>950,272</td><td>12.53</td><td> $4 3 . 1 5 \\pm 1 . 8 0$ </td><td>55.78± 0.41</td><td>66.54±1.12</td><td>74.71 ±1.19</td><td></td><td>62.59±2.33</td></tr><tr><td>CoOp-CS [5]</td><td>8,192</td><td>7.85</td><td> $5 3 . 1 4 \\pm 1 . 1 1$ </td><td>59.08 ± 0.76</td><td>63.37 ± 0.85</td><td>69.95 ± 0.51</td><td>79.70±0.18 73.94 ± 0.61</td><td>63.98±0.94</td></tr><tr><td>CoOp-MT</td><td>605,568</td><td>25.42</td><td> $5 4 . 0 8 \\pm 2 . 0 4$ </td><td>57.55±0.63</td><td>60.42 ± 0.71</td><td>65.12±1.40</td><td>69.45± 1.99</td><td>63.90±0.77 61.33 ± 1.35</td></tr><tr><td>CoCoOp [44] ProGrad [38]</td><td>49,152</td><td>9.08</td><td> $5 2 . 5 6 \\pm 1 . 7 0$ </td><td>58.14±0.99</td><td>60.74±2.34</td><td>67.81±2.95</td><td>73.04±1.62</td><td>62.46±1.92</td></tr><tr><td></td><td>12,288</td><td>8.05</td><td>56.49 ± 0.56</td><td>59.13±0.84</td><td>60.25 ± 1.00</td><td>66.42±0.70</td><td>69.45±0.50</td><td></td></tr><tr><td>KgCoOp [45] PLOT [46]</td><td>196,608</td><td>8.57</td><td> $\\underline { { 5 5 . 8 2 \\pm 1 . 4 2 } }$ </td><td>59.85±0.88</td><td>64.11 ± 1.44</td><td>72.82±0.44</td><td>78.09±0.36</td><td>62.35±0.72</td></tr><tr><td>SoftCPT*</td><td>8,396,800</td><td>5.50</td><td>53.99± 1.38</td><td>58.82±4.27</td><td>66.65 ± 0.46</td><td>72.19±0.87</td><td>77.67± 0.24</td><td>66.14±0.91 65.86±1.44</td></tr><tr><td>SoftCPT-NATS</td><td>8,421,376</td><td>7.50</td><td>52.28±2.50</td><td>61.64±1.42</td><td>68.28 ± 1.07</td><td>74.34±0.26</td><td>79.11 ± 0.49</td><td></td></tr><tr><td>SoftCPT-NATA</td><td>8,392,704</td><td>5.83</td><td>54.94±2.33</td><td>61.58±1.57</td><td>68.72±1.53</td><td>74.75±0.22</td><td>78.42±0.27</td><td>67.13±1.15</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>67.68±1.18</td></tr><tr><td colspan=\"9\">RS-8 (8 tasks, 208 classes)</td></tr><tr><td>ZS-CLIP [2] ProtoNet [76]</td><td></td><td></td><td>32.75±0.49</td><td>42.26±0.32</td><td>49.68±0.22</td><td>57.32±0.68</td><td>62.24±0.23</td><td>47.91 ± 0.00 48.85± 0.39</td></tr><tr><td>LP-CLIP [2]</td><td></td><td></td><td>54.04 ± 0.77</td><td>64.92±2.19</td><td>76.14±0.89</td><td>82.52±0.73</td><td>87.39 ± 0.69</td><td>73.00 ± 1.05</td></tr><tr><td>CoOp-CA [5]</td><td>65,536</td><td>9.13</td><td>59.39±1.68</td><td>66.55±0.63</td><td>74.18±0.51</td><td>80.82±0.25</td><td>85.22±0.26</td><td>73.23±0.67</td></tr><tr><td>CoOp-CS [5]</td><td>1,703,936</td><td>9.48</td><td>52.09±2.05</td><td>65.45± 1.17</td><td>74.74±0.14</td><td>82.19±0.32</td><td>87.05 ± 0.25</td><td>72.30±0.79</td></tr><tr><td>CoOp-MT</td><td>8,192</td><td>7.27</td><td>62.44 ± 0.24</td><td>70.39 ± 0.88</td><td>74.74±1.23</td><td>79.41 ± 0.63</td><td>83.62 ± 0.39</td><td>74.12±0.67</td></tr><tr><td>CoCoOp [44]</td><td>807,424</td><td>20.35</td><td>55.41 ± 0.74</td><td>58.22±2.59</td><td>66.92±0.61</td><td>72.12±0.86</td><td>76.97 ± 0.03</td><td>65.93 ± 0.97</td></tr><tr><td>ProGrad [38]</td><td>65,536</td><td>10.77</td><td>58.62±0.76</td><td>64.70±1.47</td><td>71.38±2.12</td><td>77.79±1.22</td><td>82.86±0.29</td><td>71.07±1.17</td></tr><tr><td>KgCoOp [45]</td><td>16,384</td><td>9.45</td><td>59.95 ± 0.59</td><td>60.66±0.36</td><td>66.92±0.15</td><td>73.67 ± 0.49</td><td>78.93±0.07</td><td>68.03±0.33</td></tr><tr><td>PLOT [46]</td><td>262,144</td><td>11.15</td><td>62.56±0.43</td><td>68.16±0.38</td><td>76.27± 0.12</td><td>83.07 ± 0.27</td><td>87.02± 0.25</td><td>75.42±0.29</td></tr><tr><td>SoftCPT*</td><td>8,396,800</td><td>9.95</td><td>60.43 ± 0.38</td><td>69.33±0.80</td><td>76.45± 0.67</td><td>82.13±0.34</td><td>86.08±0.20</td><td>74.88±0.48</td></tr><tr><td>SoftCPT-NATS</td><td>8,421,376</td><td>10.10</td><td>62.26±1.28</td><td>70.52± 0.46</td><td>77.77±0.63</td><td>83.01 ± 0.62</td><td>86.99 ± 0.06</td><td>76.11 ± 0.61</td></tr><tr><td>SoftCPT-NATA</td><td>8,392,704</td><td>10.05</td><td>64.44± 0.43</td><td>72.13 ± 1.02</td><td>78.16 ± 0.28</td><td>82.97 ± 0.88</td><td>86.61 ± 0.17</td><td>76.86 ± 0.56</td></tr><tr><td colspan=\"9\">Fashion-20 (20 tasks, 78 classes)</td></tr><tr><td>ZS-CLIP [2]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>45.49 ± 0.00</td></tr><tr><td>ProtoNet [76]</td><td></td><td></td><td> $3 5 . 5 8 \\pm 0 . 2 0$ </td><td>36.71 ±1.54</td><td>40.41 ± 0.39</td><td>45.70±0.23</td><td>49.57±0.33</td><td>41.60±0.54</td></tr><tr><td>LP-CLIP [2]</td><td></td><td></td><td> $4 8 . 3 0 \\pm 2 . 4 4$ </td><td>54.50± 0.43</td><td>61.02±0.55</td><td>65.71±0.83</td><td>71.00± 0.78</td><td> $6 0 . 1 1 \\pm 1 . 0 1$ </td></tr><tr><td>CoOp-CA [5] CoOp-CS [5]</td><td>163,840 638,976</td><td>24.43 23.17</td><td> $5 0 . 5 0 \\pm 0 . 6 3$   $4 6 . 4 9 \\pm 1 . 6 3$ </td><td>55.57± 0.40 50.16±1.32</td><td>60.00 ± 0.56 57.04±0.67</td><td>64.55± 1.66 63.28±0.86</td><td>69.12±2.32 68.85±0.58</td><td>59.95 ±1.11</td></tr><tr></table>",
+  "caption": "Table 10. Comparison of state-of-the-art methods. For each dataset, parameter count and training time are computed on all its tasks. Four shots are used while measuring the training time.",
+  "caption_element_id": "arxiv_2208_13474::el_0163",
+  "footnotes": [
+    "ers. We can also observe that the performance gap between"
+  ],
+  "referring_chunk_ids": [
+    "arxiv_2208_13474::chk_0023",
+    "arxiv_2208_13474::chk_0024"
+  ],
+  "num_rows": 48,
+  "num_cols": 9,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "#Params",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Train Time/min",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1-shot",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2-shot",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c5",
+      "row": 0,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4-shot",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c6",
+      "row": 0,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8-shot",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c7",
+      "row": 0,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "16-shot",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r0c8",
+      "row": 0,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Avg.",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 7,
+      "text": "General-10 (10 tasks, 1191 classes)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r1c7",
+      "row": 1,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r1c8",
+      "row": 1,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ZS-CLIP [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c7",
+      "row": 2,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r2c8",
+      "row": 2,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.29 ± 0.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ProtoNet [76]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$1 0 . 1 4 \\pm 0 . 4 4$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$1 4 . 2 7 \\pm 0 . 2 8$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$1 9 . 0 6 \\pm 0 . 1 5$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c6",
+      "row": 3,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "24.48±0.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c7",
+      "row": 3,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "28.04± 0.19",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r3c8",
+      "row": 3,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$1 9 . 2 0 \\pm 0 . 2 5$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "LP-CLIP [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$3 7 . 3 1 \\pm 0 . 4 8$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 9 . 0 5 \\pm 0 . 3 4$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.15± 0.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c6",
+      "row": 4,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.53± 0.41",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c7",
+      "row": 4,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.77 ± 0.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r4c8",
+      "row": 4,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.96±0.41",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-CA [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81,920",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 9 . 5 1 \\pm 0 . 8 1$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 1 . 8 3 \\pm 0 . 7 2$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.22±0.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c6",
+      "row": 5,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.39±0.34",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c7",
+      "row": 5,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.98±0.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r5c8",
+      "row": 5,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.39± 0.52",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-CS [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "9,756,672",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c3",
+      "row": 6,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 5 . 5 0 \\pm 0 . 0 8$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "53.98±0.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c5",
+      "row": 6,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.00 ± 0.27",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c6",
+      "row": 6,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.44±0.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c7",
+      "row": 6,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.58±0.04",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r6c8",
+      "row": 6,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.70± 0.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-MT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c1",
+      "row": 7,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,192",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c2",
+      "row": 7,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c3",
+      "row": 7,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 8 . 3 5 \\pm 0 . 7 3$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c4",
+      "row": 7,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.86±0.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c5",
+      "row": 7,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.04±0.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c6",
+      "row": 7,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.06±0.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c7",
+      "row": 7,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.83±0.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r7c8",
+      "row": 7,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.43 ± 0.46",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c0",
+      "row": 8,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp [44]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,009,280",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c2",
+      "row": 8,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "250.57",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c3",
+      "row": 8,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 9 . 2 8 \\pm 0 . 3 1$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c4",
+      "row": 8,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.11 ± 0.50",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c5",
+      "row": 8,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.23 ± 0.56",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c6",
+      "row": 8,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.30±2.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c7",
+      "row": 8,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.75±0.20",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r8c8",
+      "row": 8,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.93±0.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c0",
+      "row": 9,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ProGrad [38]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c1",
+      "row": 9,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81,920",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c2",
+      "row": 9,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c3",
+      "row": 9,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\underline { { 6 0 . 9 9 \\pm 0 . 3 1 } }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c4",
+      "row": 9,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.95±0.94",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c5",
+      "row": 9,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.67± 0.78",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c6",
+      "row": 9,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.77±0.40",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c7",
+      "row": 9,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.69 ± 0.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r9c8",
+      "row": 9,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.01 ± 0.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c0",
+      "row": 10,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "KgCoOp [45]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c1",
+      "row": 10,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "20,480",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c2",
+      "row": 10,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c3",
+      "row": 10,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\overline { { 6 2 . 7 3 \\pm 0 . 6 7 } }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c4",
+      "row": 10,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.80 ± 0.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c5",
+      "row": 10,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.40± 0.24",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c6",
+      "row": 10,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.64±0.31",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c7",
+      "row": 10,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.82±0.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r10c8",
+      "row": 10,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.28±0.30",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c0",
+      "row": 11,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PLOT [46]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c1",
+      "row": 11,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "163,840",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c2",
+      "row": 11,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c3",
+      "row": 11,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 0 . 6 8 \\pm 0 . 1 4$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c4",
+      "row": 11,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.11±0.64",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c5",
+      "row": 11,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.13±0.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c6",
+      "row": 11,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.79±0.34",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c7",
+      "row": 11,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.20±0.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r11c8",
+      "row": 11,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.18 ± 0.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c0",
+      "row": 12,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": [
+        "*"
+      ]
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c1",
+      "row": 12,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,396,800",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c2",
+      "row": 12,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c3",
+      "row": 12,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 8 . 6 6 \\pm 0 . 7 7$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c4",
+      "row": 12,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.40± 0.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c5",
+      "row": 12,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.79 ± 0.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c6",
+      "row": 12,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.46± 0.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c7",
+      "row": 12,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.22±0.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r12c8",
+      "row": 12,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.91 ± 0.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c0",
+      "row": 13,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT-NATS",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c1",
+      "row": 13,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,421,376",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c2",
+      "row": 13,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.03",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c3",
+      "row": 13,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.23 ± 0.45",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c4",
+      "row": 13,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.70 ± 0.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c5",
+      "row": 13,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.67 ± 0.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c6",
+      "row": 13,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.10 ± 0.06",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c7",
+      "row": 13,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.51 ± 0.15",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r13c8",
+      "row": 13,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.04± 0.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c0",
+      "row": 14,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT-NATA",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c1",
+      "row": 14,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,392,704",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c2",
+      "row": 14,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.62",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c3",
+      "row": 14,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.47±0.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c4",
+      "row": 14,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.18±0.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c5",
+      "row": 14,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.65±0.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c6",
+      "row": 14,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.15±0.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c7",
+      "row": 14,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.17±0.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r14c8",
+      "row": 14,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.12±0.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r15c0",
+      "row": 15,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 9,
+      "text": "Plant-6 (6 tasks, 116 classes)",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c0",
+      "row": 16,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ZS-CLIP [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c1",
+      "row": 16,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c2",
+      "row": 16,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c3",
+      "row": 16,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$2 1 . 3 3 \\pm 0 . 5 8$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c4",
+      "row": 16,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "28.62± 0.60",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c5",
+      "row": 16,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "37.42±0.62",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c6",
+      "row": 16,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c7",
+      "row": 16,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r16c8",
+      "row": 16,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50.96 ± 0.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c0",
+      "row": 17,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ProtoNet [76]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c1",
+      "row": 17,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c2",
+      "row": 17,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c3",
+      "row": 17,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "44.54±1.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c4",
+      "row": 17,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.45±0.57",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c5",
+      "row": 17,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.91 ± 0.87",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c6",
+      "row": 17,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "44.72±0.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c7",
+      "row": 17,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49.67 ± 0.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r17c8",
+      "row": 17,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$3 6 . 3 5 \\pm 0 . 4 5$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c0",
+      "row": 18,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "LP-CLIP [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c1",
+      "row": 18,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49,152",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c2",
+      "row": 18,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "13.98",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c3",
+      "row": 18,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 0 . 3 9 \\pm 4 . 4 5$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c4",
+      "row": 18,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.40±1.52",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c5",
+      "row": 18,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.09±2.24",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c6",
+      "row": 18,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.30±0.63 68.81±2.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c7",
+      "row": 18,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.55 ± 0.21 75.27±1.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r18c8",
+      "row": 18,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.55±0.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c0",
+      "row": 19,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-CA [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c1",
+      "row": 19,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "950,272",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c2",
+      "row": 19,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "12.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c3",
+      "row": 19,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 3 . 1 5 \\pm 1 . 8 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c4",
+      "row": 19,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "55.78± 0.41",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c5",
+      "row": 19,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.54±1.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c6",
+      "row": 19,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.71 ±1.19",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c7",
+      "row": 19,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r19c8",
+      "row": 19,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.59±2.33",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c0",
+      "row": 20,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-CS [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c1",
+      "row": 20,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,192",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c2",
+      "row": 20,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "7.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c3",
+      "row": 20,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 3 . 1 4 \\pm 1 . 1 1$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c4",
+      "row": 20,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.08 ± 0.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c5",
+      "row": 20,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.37 ± 0.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c6",
+      "row": 20,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.95 ± 0.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c7",
+      "row": 20,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.70±0.18 73.94 ± 0.61",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r20c8",
+      "row": 20,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.98±0.94",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c0",
+      "row": 21,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-MT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c1",
+      "row": 21,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "605,568",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c2",
+      "row": 21,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "25.42",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c3",
+      "row": 21,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 4 . 0 8 \\pm 2 . 0 4$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c4",
+      "row": 21,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "57.55±0.63",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c5",
+      "row": 21,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.42 ± 0.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c6",
+      "row": 21,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.12±1.40",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c7",
+      "row": 21,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.45± 1.99",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r21c8",
+      "row": 21,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.90±0.77 61.33 ± 1.35",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c0",
+      "row": 22,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp [44] ProGrad [38]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c1",
+      "row": 22,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49,152",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c2",
+      "row": 22,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "9.08",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c3",
+      "row": 22,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 2 . 5 6 \\pm 1 . 7 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c4",
+      "row": 22,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.14±0.99",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c5",
+      "row": 22,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.74±2.34",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c6",
+      "row": 22,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.81±2.95",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c7",
+      "row": 22,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.04±1.62",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r22c8",
+      "row": 22,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.46±1.92",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "CoCoOp [44] ProGrad [38]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c0",
+      "row": 23,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c1",
+      "row": 23,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "12,288",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c2",
+      "row": 23,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c3",
+      "row": 23,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.49 ± 0.56",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c4",
+      "row": 23,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.13±0.84",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c5",
+      "row": 23,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.25 ± 1.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c6",
+      "row": 23,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.42±0.70",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c7",
+      "row": 23,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.45±0.50",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r23c8",
+      "row": 23,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c0",
+      "row": 24,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "KgCoOp [45] PLOT [46]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c1",
+      "row": 24,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "196,608",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c2",
+      "row": 24,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8.57",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c3",
+      "row": 24,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\underline { { 5 5 . 8 2 \\pm 1 . 4 2 } }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c4",
+      "row": 24,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.85±0.88",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c5",
+      "row": 24,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.11 ± 1.44",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c6",
+      "row": 24,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.82±0.44",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c7",
+      "row": 24,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.09±0.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r24c8",
+      "row": 24,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.35±0.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "KgCoOp [45] PLOT [46]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c0",
+      "row": 25,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": [
+        "*"
+      ]
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c1",
+      "row": 25,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,396,800",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c2",
+      "row": 25,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "5.50",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c3",
+      "row": 25,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "53.99± 1.38",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c4",
+      "row": 25,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.82±4.27",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c5",
+      "row": 25,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.65 ± 0.46",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c6",
+      "row": 25,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.19±0.87",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c7",
+      "row": 25,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.67± 0.24",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r25c8",
+      "row": 25,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.14±0.91 65.86±1.44",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c0",
+      "row": 26,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT-NATS",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c1",
+      "row": 26,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,421,376",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c2",
+      "row": 26,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "7.50",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c3",
+      "row": 26,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "52.28±2.50",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c4",
+      "row": 26,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.64±1.42",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c5",
+      "row": 26,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.28 ± 1.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c6",
+      "row": 26,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.34±0.26",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c7",
+      "row": 26,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.11 ± 0.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r26c8",
+      "row": 26,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c0",
+      "row": 27,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT-NATA",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c1",
+      "row": 27,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,392,704",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c2",
+      "row": 27,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "5.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c3",
+      "row": 27,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "54.94±2.33",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c4",
+      "row": 27,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.58±1.57",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c5",
+      "row": 27,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.72±1.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c6",
+      "row": 27,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.75±0.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c7",
+      "row": 27,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.42±0.27",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r27c8",
+      "row": 27,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.13±1.15",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c0",
+      "row": 28,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c1",
+      "row": 28,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c2",
+      "row": 28,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c3",
+      "row": 28,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c4",
+      "row": 28,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c5",
+      "row": 28,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c6",
+      "row": 28,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c7",
+      "row": 28,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r28c8",
+      "row": 28,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.68±1.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Plant-6 (6 tasks, 116 classes)"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r29c0",
+      "row": 29,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 9,
+      "text": "RS-8 (8 tasks, 208 classes)",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c0",
+      "row": 30,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ZS-CLIP [2] ProtoNet [76]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c1",
+      "row": 30,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c2",
+      "row": 30,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c3",
+      "row": 30,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "32.75±0.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c4",
+      "row": 30,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "42.26±0.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c5",
+      "row": 30,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49.68±0.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c6",
+      "row": 30,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "57.32±0.68",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c7",
+      "row": 30,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.24±0.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r30c8",
+      "row": 30,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "47.91 ± 0.00 48.85± 0.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ZS-CLIP [2] ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c0",
+      "row": 31,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "LP-CLIP [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c1",
+      "row": 31,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c2",
+      "row": 31,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c3",
+      "row": 31,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "54.04 ± 0.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c4",
+      "row": 31,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.92±2.19",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c5",
+      "row": 31,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.14±0.89",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c6",
+      "row": 31,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.52±0.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c7",
+      "row": 31,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "87.39 ± 0.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r31c8",
+      "row": 31,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.00 ± 1.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c0",
+      "row": 32,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-CA [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c1",
+      "row": 32,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65,536",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c2",
+      "row": 32,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "9.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c3",
+      "row": 32,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.39±1.68",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c4",
+      "row": 32,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.55±0.63",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c5",
+      "row": 32,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.18±0.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c6",
+      "row": 32,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.82±0.25",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c7",
+      "row": 32,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "85.22±0.26",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r32c8",
+      "row": 32,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.23±0.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CA [5]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c0",
+      "row": 33,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-CS [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c1",
+      "row": 33,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,703,936",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c2",
+      "row": 33,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "9.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c3",
+      "row": 33,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "52.09±2.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c4",
+      "row": 33,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.45± 1.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c5",
+      "row": 33,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.74±0.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c6",
+      "row": 33,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.19±0.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c7",
+      "row": 33,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "87.05 ± 0.25",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r33c8",
+      "row": 33,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.30±0.79",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c0",
+      "row": 34,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-MT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c1",
+      "row": 34,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,192",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c2",
+      "row": 34,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "7.27",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c3",
+      "row": 34,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.44 ± 0.24",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c4",
+      "row": 34,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.39 ± 0.88",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c5",
+      "row": 34,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.74±1.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c6",
+      "row": 34,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.41 ± 0.63",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c7",
+      "row": 34,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "83.62 ± 0.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r34c8",
+      "row": 34,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.12±0.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoOp-MT"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c0",
+      "row": 35,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp [44]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c1",
+      "row": 35,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "807,424",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c2",
+      "row": 35,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "20.35",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c3",
+      "row": 35,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "55.41 ± 0.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c4",
+      "row": 35,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.22±2.59",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c5",
+      "row": 35,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.92±0.61",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c6",
+      "row": 35,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.12±0.86",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c7",
+      "row": 35,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.97 ± 0.03",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r35c8",
+      "row": 35,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.93 ± 0.97",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "CoCoOp [44]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c0",
+      "row": 36,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ProGrad [38]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c1",
+      "row": 36,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65,536",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c2",
+      "row": 36,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c3",
+      "row": 36,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.62±0.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c4",
+      "row": 36,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.70±1.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c5",
+      "row": 36,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.38±2.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c6",
+      "row": 36,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.79±1.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c7",
+      "row": 36,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.86±0.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r36c8",
+      "row": 36,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.07±1.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "ProGrad [38]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c0",
+      "row": 37,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "KgCoOp [45]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c1",
+      "row": 37,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "16,384",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c2",
+      "row": 37,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "9.45",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c3",
+      "row": 37,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.95 ± 0.59",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c4",
+      "row": 37,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.66±0.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c5",
+      "row": 37,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.92±0.15",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c6",
+      "row": 37,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.67 ± 0.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c7",
+      "row": 37,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.93±0.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r37c8",
+      "row": 37,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.03±0.33",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "KgCoOp [45]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c0",
+      "row": 38,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PLOT [46]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c1",
+      "row": 38,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "262,144",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c2",
+      "row": 38,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "11.15",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c3",
+      "row": 38,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.56±0.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c4",
+      "row": 38,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.16±0.38",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c5",
+      "row": 38,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.27± 0.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c6",
+      "row": 38,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "83.07 ± 0.27",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c7",
+      "row": 38,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "87.02± 0.25",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r38c8",
+      "row": 38,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.42±0.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "PLOT [46]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c0",
+      "row": 39,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": [
+        "*"
+      ]
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c1",
+      "row": 39,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,396,800",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c2",
+      "row": 39,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "9.95",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c3",
+      "row": 39,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.43 ± 0.38",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c4",
+      "row": 39,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.33±0.80",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c5",
+      "row": 39,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.45± 0.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c6",
+      "row": 39,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.13±0.34",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c7",
+      "row": 39,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "86.08±0.20",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r39c8",
+      "row": 39,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.88±0.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c0",
+      "row": 40,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT-NATS",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c1",
+      "row": 40,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,421,376",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c2",
+      "row": 40,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c3",
+      "row": 40,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.26±1.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c4",
+      "row": 40,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.52± 0.46",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c5",
+      "row": 40,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.77±0.63",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c6",
+      "row": 40,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "83.01 ± 0.62",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c7",
+      "row": 40,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "86.99 ± 0.06",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r40c8",
+      "row": 40,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.11 ± 0.61",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATS"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c0",
+      "row": 41,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SoftCPT-NATA",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c1",
+      "row": 41,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,392,704",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c2",
+      "row": 41,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c3",
+      "row": 41,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.44± 0.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c4",
+      "row": 41,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.13 ± 1.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c5",
+      "row": 41,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.16 ± 0.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c6",
+      "row": 41,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.97 ± 0.88",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c7",
+      "row": 41,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "86.61 ± 0.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r41c8",
+      "row": 41,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.86 ± 0.56",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "RS-8 (8 tasks, 208 classes)",
+        "SoftCPT-NATA"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r42c0",
+      "row": 42,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 9,
+      "text": "Fashion-20 (20 tasks, 78 classes)",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c0",
+      "row": 43,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ZS-CLIP [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c1",
+      "row": 43,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c2",
+      "row": 43,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c3",
+      "row": 43,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c4",
+      "row": 43,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c5",
+      "row": 43,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c6",
+      "row": 43,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c7",
+      "row": 43,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r43c8",
+      "row": 43,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "45.49 ± 0.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ZS-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c0",
+      "row": 44,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ProtoNet [76]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c1",
+      "row": 44,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c2",
+      "row": 44,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c3",
+      "row": 44,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$3 5 . 5 8 \\pm 0 . 2 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c4",
+      "row": 44,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "36.71 ±1.54",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c5",
+      "row": 44,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "40.41 ± 0.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c6",
+      "row": 44,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "45.70±0.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c7",
+      "row": 44,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49.57±0.33",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r44c8",
+      "row": 44,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41.60±0.54",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "ProtoNet [76]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c0",
+      "row": 45,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "LP-CLIP [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c1",
+      "row": 45,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c2",
+      "row": 45,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c3",
+      "row": 45,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 8 . 3 0 \\pm 2 . 4 4$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c4",
+      "row": 45,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "54.50± 0.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c5",
+      "row": 45,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.02±0.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c6",
+      "row": 45,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.71±0.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c7",
+      "row": 45,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.00± 0.78",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r45c8",
+      "row": 45,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 0 . 1 1 \\pm 1 . 0 1$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "LP-CLIP [2]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c0",
+      "row": 46,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp-CA [5] CoOp-CS [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c1",
+      "row": 46,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "163,840 638,976",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "#Params",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c2",
+      "row": 46,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "24.43 23.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Train Time/min",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c3",
+      "row": 46,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 0 . 5 0 \\pm 0 . 6 3$ $4 6 . 4 9 \\pm 1 . 6 3$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "1-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c4",
+      "row": 46,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "55.57± 0.40 50.16±1.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "2-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c5",
+      "row": 46,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.00 ± 0.56 57.04±0.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "4-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c6",
+      "row": 46,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.55± 1.66 63.28±0.86",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "8-shot",
+        "General-10 (10 tasks, 1191 classes)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c7",
+      "row": 46,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.12±2.32 68.85±0.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "16-shot"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2208_13474::tab_009::r46c8",
+      "row": 46,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.95 ±1.11",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Fashion-20 (20 tasks, 78 classes)",
+        "CoOp-CA [5] CoOp-CS [5]"
+      ],
+      "col_header_path": [
+        "Avg."
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

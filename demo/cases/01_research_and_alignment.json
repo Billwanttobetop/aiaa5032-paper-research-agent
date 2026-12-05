@@ -1,0 +1,885 @@
+{
+  "record_type": "historical live demonstration, never replayed as a new answer",
+  "recorded_at": "2026-12-05T14:45:17.356725+00:00",
+  "request": {
+    "attachments": [],
+    "question": "Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence."
+  },
+  "summary": {
+    "name": "01_research_and_alignment",
+    "run_id": "11464d009c01",
+    "status": "partial",
+    "stop": "budget",
+    "step_count": 36,
+    "modules": [
+      "D",
+      "辅助",
+      "A",
+      "B",
+      "C"
+    ],
+    "seconds": 28.87,
+    "searches": 4,
+    "comparison_rounds": 2,
+    "C_calls": 2,
+    "B_calls": 4,
+    "labels": [],
+    "coverage": {
+      "complete_papers": 0,
+      "target": 3,
+      "reviewed_papers": 4,
+      "needs_more": true,
+      "review_rounds": 2,
+      "model_calls": 2
+    },
+    "same_run": true
+  },
+  "trace": [
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "启动任务与调度工具",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.start",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "question": "Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+        "paper_ids": []
+      },
+      "outputs": {
+        "purpose": "启动编排，依次调用实际需要的模块"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断调研深度",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.decide_depth",
+      "status": "ok",
+      "detail": "",
+      "ms": 604.907,
+      "inputs": {
+        "query": "Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence."
+      },
+      "outputs": {
+        "depth": "deep",
+        "reason": "需要领域综述与多篇方法对比，覆盖研究问题、方法路线及证据来源，需多角度检索。",
+        "search_query": "prompt learning vision-language models survey",
+        "sub_queries": [
+          "CoOp CoCoOp prompt learning comparison",
+          "ProGrad prompt learning method",
+          "MaPLe multimodal prompt learning benchmark"
+        ],
+        "decision_source": "model"
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "模型生成",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.generate",
+      "status": "ok",
+      "detail": "",
+      "ms": 604.624,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": " learning vision-language models survey\", \"sub_queries\": [\"CoOp CoCoOp prompt learning comparison\", \"ProGrad prompt learning method\", \"MaPLe multimodal prompt learning benchmark\"]}",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 82,
+          "total_tokens": 271,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 189
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 548.864,
+      "inputs": {
+        "query": "prompt learning vision-language models survey",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 9,
+        "collected": 9
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 284.799,
+      "inputs": {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1566253525006955"
+      },
+      "outputs": {
+        "characters": 16000,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.122,
+      "inputs": {
+        "paper_id": "research-daa3982e33f8d1aa"
+      },
+      "outputs": {
+        "title": "A comprehensive survey of Vision–Language Models: Pretrained models, fine-tuning, prompt engineering, adapters, and benchmark datasets",
+        "evidence_count": 4,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 14425.786,
+      "inputs": {
+        "url": "http://mp.weixin.qq.com/s?__biz=MzUxOTcyNjQzNA==&mid=2247538642&idx=1&sn=7ce47500039bbc53e9c910e00ab4924c"
+      },
+      "outputs": {
+        "characters": 65,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "1 条原文记录",
+      "ms": 0.117,
+      "inputs": {
+        "paper_id": "research-107cc562dca441ef"
+      },
+      "outputs": {
+        "title": "【FITEE专题导读】复旦大学雷一鸣、单洪明等：计算机视觉中的提示学习综述",
+        "evidence_count": 1,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.138,
+      "inputs": {
+        "paper_id": "research-daa3982e33f8d1aa"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-daa3982e33f8d1aa::text_1",
+          "research-daa3982e33f8d1aa::text_2",
+          "research-daa3982e33f8d1aa::text_3",
+          "research-daa3982e33f8d1aa::text_4"
+        ]
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "1 条原文记录",
+      "ms": 0.128,
+      "inputs": {
+        "paper_id": "research-107cc562dca441ef"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-107cc562dca441ef::text_1"
+        ]
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "4 hits · tfidf_sourceaware · 新增 4",
+      "ms": 14.632,
+      "inputs": {
+        "question": "Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+        "paper_ids": [
+          "research-daa3982e33f8d1aa",
+          "research-107cc562dca441ef"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "research-daa3982e33f8d1aa::text_3",
+          "research-daa3982e33f8d1aa::text_1",
+          "research-daa3982e33f8d1aa::text_2",
+          "research-daa3982e33f8d1aa::text_4"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [
+          "research-107cc562dca441ef"
+        ],
+        "excluded_by_budget": [],
+        "new_evidence": 4
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 1594.383,
+      "inputs": {
+        "question": {
+          "text": "Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "research-daa3982e33f8d1aa",
+          "research-107cc562dca441ef"
+        ],
+        "evidence_ids": [
+          "research-daa3982e33f8d1aa::text_3",
+          "research-daa3982e33f8d1aa::text_1",
+          "research-daa3982e33f8d1aa::text_2",
+          "research-daa3982e33f8d1aa::text_4"
+        ],
+        "row_ids": []
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 1593.654,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 0 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 3664,
+          "completion_tokens": 23,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.252,
+      "inputs": {
+        "query": "Find evidence for research-107cc562dca441ef addressing: Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+        "paper_ids": [
+          "research-107cc562dca441ef"
+        ]
+      },
+      "outputs": {
+        "reason": "当前证据仍缺少回答或核验条件，按待查项补检",
+        "remaining_searches": 2
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "0 hits · tfidf_sourceaware · 新增 0",
+      "ms": 3.626,
+      "inputs": {
+        "question": "Find evidence for research-107cc562dca441ef addressing: Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+        "paper_ids": [
+          "research-107cc562dca441ef"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [
+          "research-107cc562dca441ef"
+        ],
+        "excluded_by_budget": [],
+        "new_evidence": 0
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "D.check_coverage",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.check_coverage",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.316,
+      "inputs": {
+        "reviewed": 2,
+        "comparison_status": "partial"
+      },
+      "outputs": {
+        "complete_papers": 0,
+        "target": 3,
+        "reviewed_papers": 2,
+        "needs_more": true,
+        "review_rounds": 1,
+        "model_calls": 1,
+        "reason": "C found missing problem/method evidence; expand within the remaining budget"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "开启相关检索分支",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.branch",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.3,
+      "inputs": {
+        "query": "CoOp CoCoOp prompt learning comparison"
+      },
+      "outputs": {
+        "reason": "按调研计划扩展一个相关角度",
+        "remaining_queries": 2
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 383.92,
+      "inputs": {
+        "query": "CoOp CoCoOp prompt learning comparison",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 10,
+        "collected": 19
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 7330.899,
+      "inputs": {
+        "url": "https://link.springer.com/chapter/10.1007/978-981-95-2577-5_36"
+      },
+      "outputs": {
+        "characters": 12078,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.74,
+      "inputs": {
+        "paper_id": "research-27da4de5ff0292cb"
+      },
+      "outputs": {
+        "title": "A Comprehensive Review of Prompt Tuning in Vision-Language Models",
+        "evidence_count": 4,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "error",
+      "detail": "0 条原文记录",
+      "ms": 172.8,
+      "inputs": {
+        "url": "https://www.cqvip.com/authorservice/00854JP1MNCG3J51M9BO5JP1MPDO7?type=1"
+      },
+      "outputs": {},
+      "error": "DeepSeek 检索返回 HTTP 404：{\"error\":{\"message\":\"failed to fetch URL (request_id: 2507af7b-86ea-4647-907c-2d8657ff77bb)\",\"type\":\"not_found_error\",\"p"
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "1 条原文记录",
+      "ms": 0.641,
+      "inputs": {
+        "paper_id": "research-b73c2b3f304c16a8"
+      },
+      "outputs": {
+        "title": "A comprehensive survey of Vision-Language Models: Pretrained models, fine-tuning, prompt engineering, adapters, and benchmark datasets-学者服务",
+        "evidence_count": 1,
+        "scope": "search_excerpt",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.483,
+      "inputs": {
+        "paper_id": "research-daa3982e33f8d1aa"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-daa3982e33f8d1aa::text_1",
+          "research-daa3982e33f8d1aa::text_2",
+          "research-daa3982e33f8d1aa::text_3",
+          "research-daa3982e33f8d1aa::text_4"
+        ]
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "1 条原文记录",
+      "ms": 0.479,
+      "inputs": {
+        "paper_id": "research-107cc562dca441ef"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-107cc562dca441ef::text_1"
+        ]
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.426,
+      "inputs": {
+        "paper_id": "research-27da4de5ff0292cb"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-27da4de5ff0292cb::text_1",
+          "research-27da4de5ff0292cb::text_2",
+          "research-27da4de5ff0292cb::text_3",
+          "research-27da4de5ff0292cb::text_4"
+        ]
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 5",
+      "ms": 7.774,
+      "inputs": {
+        "question": "Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+        "paper_ids": [
+          "research-daa3982e33f8d1aa",
+          "research-107cc562dca441ef",
+          "research-27da4de5ff0292cb"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "research-daa3982e33f8d1aa::text_3",
+          "research-27da4de5ff0292cb::text_1",
+          "research-daa3982e33f8d1aa::text_1",
+          "research-daa3982e33f8d1aa::text_2",
+          "research-27da4de5ff0292cb::text_2"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [
+          "research-107cc562dca441ef"
+        ],
+        "excluded_by_budget": [],
+        "new_evidence": 5
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 2534.511,
+      "inputs": {
+        "question": {
+          "text": "Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "research-daa3982e33f8d1aa",
+          "research-107cc562dca441ef",
+          "research-27da4de5ff0292cb"
+        ],
+        "evidence_ids": [
+          "research-daa3982e33f8d1aa::text_3",
+          "research-27da4de5ff0292cb::text_1",
+          "research-daa3982e33f8d1aa::text_1",
+          "research-daa3982e33f8d1aa::text_2",
+          "research-27da4de5ff0292cb::text_2"
+        ],
+        "row_ids": []
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 2533.353,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 0 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 5308,
+          "completion_tokens": 23,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.401,
+      "inputs": {
+        "query": "Find evidence for research-107cc562dca441ef addressing: Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+        "paper_ids": [
+          "research-107cc562dca441ef"
+        ]
+      },
+      "outputs": {
+        "reason": "当前证据仍缺少回答或核验条件，按待查项补检",
+        "remaining_searches": 2
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "0 hits · tfidf_sourceaware · 新增 0",
+      "ms": 2.044,
+      "inputs": {
+        "question": "Find evidence for research-107cc562dca441ef addressing: Survey CoOp, CoCoOp, ProGrad and MaPLe prompt learning. Compare the research problems and methods using source evidence.",
+        "paper_ids": [
+          "research-107cc562dca441ef"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [
+          "research-107cc562dca441ef"
+        ],
+        "excluded_by_budget": [],
+        "new_evidence": 0
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "D.check_coverage",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.check_coverage",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.413,
+      "inputs": {
+        "reviewed": 4,
+        "comparison_status": "partial"
+      },
+      "outputs": {
+        "complete_papers": 0,
+        "target": 3,
+        "reviewed_papers": 4,
+        "needs_more": true,
+        "review_rounds": 2,
+        "model_calls": 2,
+        "reason": "C found missing problem/method evidence; expand within the remaining budget"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "开启相关检索分支",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.branch",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.403,
+      "inputs": {
+        "query": "ProGrad prompt learning method"
+      },
+      "outputs": {
+        "reason": "按调研计划扩展一个相关角度",
+        "remaining_queries": 1
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 411.095,
+      "inputs": {
+        "query": "ProGrad prompt learning method",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 9,
+        "pool": 9,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 9,
+        "collected": 28
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "开启相关检索分支",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.branch",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.466,
+      "inputs": {
+        "query": "MaPLe multimodal prompt learning benchmark"
+      },
+      "outputs": {
+        "reason": "按调研计划扩展一个相关角度",
+        "remaining_queries": 0
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 532.311,
+      "inputs": {
+        "query": "MaPLe multimodal prompt learning benchmark",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 9,
+        "collected": 37
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "整理答案并决定停止",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.finish",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "tool_steps": 34
+      },
+      "outputs": {
+        "stop_reason": "budget",
+        "budget": {
+          "searches": 4,
+          "rounds": 2
+        },
+        "elapsed_seconds": 28.87
+      }
+    }
+  ],
+  "comparison": null,
+  "coverage": {
+    "complete_papers": 0,
+    "target": 3,
+    "reviewed_papers": 4,
+    "needs_more": true,
+    "review_rounds": 2,
+    "model_calls": 2
+  }
+}

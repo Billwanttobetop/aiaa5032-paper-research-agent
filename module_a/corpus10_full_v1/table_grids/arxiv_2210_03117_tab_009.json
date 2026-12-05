@@ -1,0 +1,138 @@
+{
+  "table_id": "arxiv_2210_03117::tab_009",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 10",
+  "location": {
+    "pdf_page": 12,
+    "bbox": [
+      335.38,
+      137.02,
+      517.75,
+      206.71
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Method</td><td>Base Novel HM</td></tr><tr><td>1: I-V-L + Progressive prompting 2: MaPLe + Progressive prompting 81.45 75.04 78.11</td><td>81.2074.92 77.93</td></tr><tr><td> $\\mathrm { M a P L e + I - V - L }$  prompting 3:</td><td>82.27 74.0577.94</td></tr><tr><td>4: MaPLe</td><td>82.28 75.14 78.55</td></tr></table>",
+  "caption": "Table 10. Analysis on alternative design choices for V-L prompting. Overall, MaPLe proves to be the best variant among alternate prompting-related design choices.",
+  "caption_element_id": "arxiv_2210_03117::el_0128",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0020"
+  ],
+  "num_rows": 4,
+  "num_cols": 2,
+  "header_row_count": 3,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base Novel HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1: I-V-L + Progressive prompting 2: MaPLe + Progressive prompting 81.45 75.04 78.11",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81.2074.92 77.93",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathrm { M a P L e + I - V - L }$ prompting 3:",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.27 74.0577.94",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4: MaPLe",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_009::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.28 75.14 78.55",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

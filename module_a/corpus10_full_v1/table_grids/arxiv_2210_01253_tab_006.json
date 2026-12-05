@@ -1,0 +1,1678 @@
+{
+  "table_id": "arxiv_2210_01253::tab_006",
+  "paper_id": "arxiv_2210_01253",
+  "display_label": "Table A3",
+  "location": {
+    "pdf_page": 19,
+    "bbox": [
+      126.68,
+      147.31,
+      484.09,
+      395.21
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td colspan=\"4\">Base</td><td colspan=\"4\"></td><td colspan=\"4\">H</td><td colspan=\"4\">New</td></tr><tr><td>CoCoOp</td><td>75.7</td><td>New 64.6</td><td>H 70.2</td><td></td><td>CoCoOp</td><td>Base 68.3</td><td>New 63.1</td><td>65.7</td><td></td><td>CoCoOp</td><td>Base 95.0</td><td>90.0</td><td>92.5</td><td>H</td></tr><tr><td>CoPLOT</td><td>75.9</td><td>67.6</td><td>71.8</td><td></td><td>CoPLOT</td><td>68.2</td><td></td><td>63.1</td><td>65.7</td><td>CoPLOT</td><td>95.4</td><td>90.9</td><td></td><td>93.2</td></tr><tr><td colspan=\"4\">(d) OxfordPets.</td><td></td><td colspan=\"4\">(e) StanfordCars.</td><td></td><td colspan=\"4\">(f) Flowers102.</td><td></td></tr><tr><td></td><td colspan=\"3\">Base New</td><td>H</td><td colspan=\"4\">Base New</td><td>H</td><td colspan=\"4\">Base New</td><td>H</td></tr><tr><td colspan=\"4\">94.6 CoCoOp 92.3</td><td>93.5</td><td colspan=\"4\">61.8 CoCoOp</td><td>63.6</td><td colspan=\"4\">67.5 CoCoOp 91.2</td><td>79.4</td></tr><tr><td colspan=\"4\">95.9 CoPLOT 92.1</td><td>94</td><td colspan=\"4\">66.5 CoPLOT 63.2</td><td>64.9</td><td colspan=\"4\">69.2 CoPLOT 89.6</td><td>79.4</td></tr><tr><td colspan=\"4\">(g) Food101.</td><td colspan=\"6\">(h) FGVCAircraft.</td><td colspan=\"4\">(i) SUN397.</td><td colspan=\"2\"></td></tr><tr><td colspan=\"4\">New Base</td><td>H</td><td colspan=\"4\">New Base</td><td>H</td><td colspan=\"4\">New Base</td><td>H</td></tr><tr><td colspan=\"4\">85.0 CoCoOp 86 85.2</td><td>85.5</td><td colspan=\"4\">CoCoOp 25.5</td><td>25.6</td><td colspan=\"4\">CoCoOp 75.1 73.6</td><td>74.4</td></tr><tr><td colspan=\"4\">CoPLOT 85.0</td><td>85.1</td><td colspan=\"4\">25.7 CoPLOT 25.6</td><td>26.6 26.1</td><td colspan=\"4\">73.2 CoPLOT 75.2</td><td></td></tr><tr><td colspan=\"4\">(j) DTD.</td><td colspan=\"4\"></td><td colspan=\"4\">(k) EuroSAT.</td><td colspan=\"4\">(1) UCF101.</td></tr><tr><td>H New</td><td colspan=\"4\">Base</td><td colspan=\"4\"></td><td colspan=\"4\">H</td><td></td><td>H New</td><td></td></tr><tr><td>CoCoOp</td><td colspan=\"4\"></td><td></td><td colspan=\"4\">Base New 33.5</td><td></td><td colspan=\"4\">Base</td><td></td></tr><tr><td>CoPLOT</td><td colspan=\"4\">73.1 50.0 51.4 72.6</td><td>CoCoOp CoPLOT</td><td colspan=\"4\">88.9 55.3 91.0</td><td>61.2 73.2</td><td>CoCoOp CoPLOT 77.4</td><td>76.5</td><td>61.6</td><td>66.2</td><td>69.1 71.8</td></tr></table>",
+  "caption": "Table A3: Comparison of CoCoOp Zhou et al. (2022) and CoPLOT(ours) in the base-to-new generalization setting. All methods are implemented with RN50 backbone and evaluated with 16 shots. We report the performance of the base classes, new classes, and the mean of them. We show that PLOT can be applied to CoCoOp Zhou et al. (2022) and achieve improvement. (a) Average . (b) ImageNet. (c) Caltech101.",
+  "caption_element_id": "arxiv_2210_01253::el_0137",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_01253::chk_0025"
+  ],
+  "num_rows": 15,
+  "num_cols": 16,
+  "header_row_count": 1,
+  "stub_col_count": 2,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r0c8",
+      "row": 0,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r0c12",
+      "row": 0,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "New 64.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H 70.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c6",
+      "row": 1,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base 68.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c7",
+      "row": 1,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "New 63.1",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c8",
+      "row": 1,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "New 63.1"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c9",
+      "row": 1,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "New 63.1"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c10",
+      "row": 1,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "New 63.1"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c11",
+      "row": 1,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base 95.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "New 63.1"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c12",
+      "row": 1,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "New 63.1"
+      ],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c13",
+      "row": 1,
+      "col": 13,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "92.5",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "New 63.1"
+      ],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r1c14",
+      "row": 1,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "New 63.1"
+      ],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoPLOT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.9",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.8",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoPLOT",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c7",
+      "row": 2,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c8",
+      "row": 2,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c9",
+      "row": 2,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c10",
+      "row": 2,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoPLOT",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c11",
+      "row": 2,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c12",
+      "row": 2,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.9",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c13",
+      "row": 2,
+      "col": 13,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r2c14",
+      "row": 2,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(d) OxfordPets.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(e) StanfordCars.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r3c9",
+      "row": 3,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r3c10",
+      "row": 3,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(f) Flowers102.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r3c14",
+      "row": 3,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 3,
+      "text": "Base New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "Base New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r4c9",
+      "row": 4,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r4c10",
+      "row": 4,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "Base New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r4c14",
+      "row": 4,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "94.6 CoCoOp 92.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(d) OxfordPets.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.5",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "94.6 CoCoOp 92.3"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "61.8 CoCoOp",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "94.6 CoCoOp 92.3"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars.",
+        "Base New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r5c9",
+      "row": 5,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "61.8 CoCoOp"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r5c10",
+      "row": 5,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "67.5 CoCoOp 91.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "61.8 CoCoOp"
+      ],
+      "col_header_path": [
+        "(f) Flowers102.",
+        "Base New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r5c14",
+      "row": 5,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "61.8 CoCoOp"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "95.9 CoPLOT 92.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(d) OxfordPets.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "95.9 CoPLOT 92.1"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r6c5",
+      "row": 6,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "66.5 CoPLOT 63.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "95.9 CoPLOT 92.1"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars.",
+        "Base New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r6c9",
+      "row": 6,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.9",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "66.5 CoPLOT 63.2"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r6c10",
+      "row": 6,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "69.2 CoPLOT 89.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "66.5 CoPLOT 63.2"
+      ],
+      "col_header_path": [
+        "(f) Flowers102.",
+        "Base New"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r6c14",
+      "row": 6,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "66.5 CoPLOT 63.2"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(g) Food101.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r7c4",
+      "row": 7,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 6,
+      "text": "(h) FGVCAircraft.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r7c10",
+      "row": 7,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(i) SUN397.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r7c14",
+      "row": 7,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 2,
+      "text": "",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r8c0",
+      "row": 8,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "New Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r8c4",
+      "row": 8,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r8c5",
+      "row": 8,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "New Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r8c9",
+      "row": 8,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r8c10",
+      "row": 8,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "New Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r8c14",
+      "row": 8,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r9c0",
+      "row": 9,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "85.0 CoCoOp 86 85.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(g) Food101.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r9c4",
+      "row": 9,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "85.5",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "85.0 CoCoOp 86 85.2"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r9c5",
+      "row": 9,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "CoCoOp 25.5",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "85.0 CoCoOp 86 85.2"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "New Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r9c9",
+      "row": 9,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "25.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp 25.5"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r9c10",
+      "row": 9,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "CoCoOp 75.1 73.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp 25.5"
+      ],
+      "col_header_path": [
+        "(i) SUN397.",
+        "New Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r9c14",
+      "row": 9,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp 25.5"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r10c0",
+      "row": 10,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "CoPLOT 85.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(g) Food101.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r10c4",
+      "row": 10,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "85.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT 85.0"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r10c5",
+      "row": 10,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "25.7 CoPLOT 25.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT 85.0"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "New Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r10c9",
+      "row": 10,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "26.6 26.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "25.7 CoPLOT 25.6"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r10c10",
+      "row": 10,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "73.2 CoPLOT 75.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "25.7 CoPLOT 25.6"
+      ],
+      "col_header_path": [
+        "(i) SUN397.",
+        "New Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r10c14",
+      "row": 10,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "25.7 CoPLOT 25.6"
+      ],
+      "col_header_path": [
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r11c0",
+      "row": 11,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(j) DTD.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r11c4",
+      "row": 11,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r11c8",
+      "row": 11,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(k) EuroSAT.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r11c12",
+      "row": 11,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(1) UCF101.",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r12c0",
+      "row": 12,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r12c1",
+      "row": 12,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r12c5",
+      "row": 12,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r12c9",
+      "row": 12,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "H",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r12c13",
+      "row": 12,
+      "col": 13,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r12c14",
+      "row": 12,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "H New",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r12c15",
+      "row": 12,
+      "col": 15,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r13c0",
+      "row": 13,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r13c1",
+      "row": 13,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r13c5",
+      "row": 13,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r13c6",
+      "row": 13,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "Base New 33.5",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r13c10",
+      "row": 13,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r13c11",
+      "row": 13,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r13c15",
+      "row": 13,
+      "col": 15,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c0",
+      "row": 14,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoPLOT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c1",
+      "row": 14,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "73.1 50.0 51.4 72.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [
+        "(j) DTD.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c5",
+      "row": 14,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp CoPLOT",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "New Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c6",
+      "row": 14,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "88.9 55.3 91.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoPLOT"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft.",
+        "Base New 33.5"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c10",
+      "row": 14,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.2 73.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "88.9 55.3 91.0"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT.",
+        "H"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c11",
+      "row": 14,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp CoPLOT 77.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "88.9 55.3 91.0"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c12",
+      "row": 14,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.5",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "88.9 55.3 91.0"
+      ],
+      "col_header_path": [
+        "(1) UCF101.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c13",
+      "row": 14,
+      "col": 13,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "88.9 55.3 91.0"
+      ],
+      "col_header_path": [
+        "(1) UCF101.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c14",
+      "row": 14,
+      "col": 14,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "88.9 55.3 91.0"
+      ],
+      "col_header_path": [
+        "(1) UCF101.",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_006::r14c15",
+      "row": 14,
+      "col": 15,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.1 71.8",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "88.9 55.3 91.0"
+      ],
+      "col_header_path": [
+        "(1) UCF101.",
+        "New"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

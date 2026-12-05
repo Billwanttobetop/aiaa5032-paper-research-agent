@@ -1,0 +1,4678 @@
+{
+  "table_id": "arxiv_2210_03117::tab_002",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 3",
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      57.53,
+      80.78,
+      537.34,
+      479.16
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td></tr><tr><td>CLIP</td><td>69.34</td><td>74.22</td><td>71.70</td><td>CLIP</td><td>72.43</td><td>68.14</td><td>70.22</td><td>CLIP</td><td>96.84</td><td>94.00</td><td>95.40</td></tr><tr><td>CoOp</td><td>82.69</td><td>63.22</td><td>71.66</td><td>CoOp</td><td>76.47</td><td>67.88</td><td>71.92</td><td>CoOp</td><td>98.00</td><td>89.81</td><td>93.73</td></tr><tr><td>Co-CoOp</td><td>80.47</td><td>71.69</td><td>75.83</td><td>Co-CoOp</td><td>75.98</td><td>70.43</td><td>73.10</td><td>Co-CoOp</td><td>97.96</td><td>93.81</td><td>95.84</td></tr><tr><td>MaPLe</td><td>82.28</td><td>75.14</td><td>78.55</td><td>MaPLe</td><td>76.66</td><td>70.54</td><td>73.47</td><td>MaPLe</td><td>97.74</td><td>94.36</td><td>96.02</td></tr><tr><td></td><td>+1.81</td><td>+3.45</td><td>+2.72</td><td></td><td>+0.68</td><td>+0.11</td><td>+0.37</td><td></td><td>-0.22</td><td>+0.55</td><td>+0.18</td></tr><tr><td colspan=\"4\">(d) OxfordPets</td><td colspan=\"4\">(e) StanfordCars</td><td colspan=\"4\">(f) Flowers102</td></tr><tr><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td></tr><tr><td>CLIP</td><td>91.17</td><td>97.26</td><td>94.12</td><td>CLIP</td><td>63.37</td><td>74.89</td><td>68.65</td><td>CLIP</td><td>72.08</td><td>77.80</td><td>74.83</td></tr><tr><td>CoOp</td><td>93.67</td><td>95.29</td><td>94.47</td><td>CoOp</td><td>78.12</td><td>60.40</td><td>68.13</td><td>CoOp</td><td>97.60</td><td>59.67</td><td>74.06</td></tr><tr><td>Co-CoOp</td><td>95.20</td><td>97.69</td><td>96.43</td><td>Co-CoOp</td><td>70.49</td><td>73.59</td><td>72.01</td><td>Co-CoOp</td><td>94.87</td><td>71.75</td><td>81.71</td></tr><tr><td>MaPLe</td><td>95.43</td><td>97.76</td><td>96.58</td><td>MaPLe</td><td>72.94</td><td>74.00</td><td>73.47</td><td>MaPLe</td><td>95.92</td><td>72.46</td><td>82.56</td></tr><tr><td></td><td>+0.23</td><td>+0.07</td><td>+0.15</td><td></td><td>+2.45</td><td>+0.41</td><td>+1.46</td><td></td><td>+1.05</td><td>+0.71</td><td>+0.85</td></tr><tr><td colspan=\"4\">(g) Food101</td><td colspan=\"4\">(h) FGVCAircraft</td><td colspan=\"4\">(i) SUN397</td></tr><tr><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td></tr><tr><td>CLIP</td><td>90.10</td><td>91.22</td><td>90.66</td><td>CLIP</td><td>27.19</td><td>36.29</td><td>31.09</td><td>CLIP</td><td>69.36</td><td>75.35</td><td>72.23</td></tr><tr><td>CoOp</td><td>88.33</td><td>82.26</td><td>85.19</td><td>CoOp</td><td>40.44</td><td>22.30</td><td>28.75</td><td>CoOp</td><td>80.60</td><td>65.89</td><td>72.51</td></tr><tr><td>Co-CoOp</td><td>90.70</td><td>91.29</td><td>90.99</td><td>Co-CoOp</td><td>33.41</td><td>23.71</td><td>27.74</td><td>Co-CoOp</td><td>79.74</td><td>76.86</td><td>78.27</td></tr><tr><td>MaPLe</td><td>90.71</td><td>92.05</td><td>91.38</td><td>MaPLe</td><td>37.44</td><td>35.61</td><td>36.50</td><td>MaPLe</td><td>80.82</td><td>78.70</td><td>79.75</td></tr><tr><td></td><td>+0.01</td><td>+0.76</td><td>+0.39</td><td></td><td>+4.03</td><td>+11.90</td><td>+8.76</td><td></td><td>+1.08</td><td>+1.84</td><td>+1.48</td></tr><tr><td colspan=\"4\">(j) DTD</td><td colspan=\"4\">(k) EuroSAT</td><td colspan=\"4\">(1) UCF101</td></tr><tr><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td><td></td><td>Base</td><td>Novel</td><td>HM</td></tr><tr><td>CLIP</td><td>53.24</td><td>59.90</td><td>56.37</td><td>CLIP</td><td>56.48</td><td>64.05</td><td>60.03</td><td>CLIP</td><td>70.53</td><td>77.50</td><td>73.85</td></tr><tr><td>CoOp</td><td>79.44</td><td>41.18</td><td>54.24</td><td>CoOp</td><td>92.19</td><td>54.74</td><td>68.69</td><td>CoOp</td><td>84.69</td><td>56.05</td><td>67.46</td></tr><tr><td>Co-CoOp</td><td>77.01</td><td>56.00</td><td>64.85</td><td>Co-CoOp</td><td>87.49</td><td>60.04</td><td>71.21</td><td>Co-CoOp</td><td>82.33</td><td>73.45</td><td>77.64</td></tr><tr><td>MaPLe</td><td>80.36</td><td>59.18</td><td>68.16</td><td>MaPLe</td><td>94.07</td><td>73.23</td><td>82.35</td><td>MaPLe</td><td>83.00</td><td>78.66</td><td>80.77</td></tr><tr><td></td><td>+3.35</td><td>+3.18</td><td>+3.31</td><td></td><td>+6.58</td><td>+13.19</td><td>+11.14</td><td></td><td>+0.67</td><td>+5.21</td><td>+3.13</td></tr></table>",
+  "caption": "(c) Caltech101 (a) Average over 11 datasets Table 3. Comparison with state-of-the-art methods on base-to-novel generalization. MaPLe learns multi-modal prompts and demonstrates strong generalization results over existing methods on 11 recognition datasets. Absolute gains over Co-CoOp are indicated in blue.",
+  "caption_element_id": "arxiv_2210_03117::el_0086",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0013"
+  ],
+  "num_rows": 27,
+  "num_cols": 12,
+  "header_row_count": 1,
+  "stub_col_count": 3,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c5",
+      "row": 0,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c6",
+      "row": 0,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c7",
+      "row": 0,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c8",
+      "row": 0,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c9",
+      "row": 0,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c10",
+      "row": 0,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r0c11",
+      "row": 0,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.34",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.70",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c6",
+      "row": 1,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c7",
+      "row": 1,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c8",
+      "row": 1,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c9",
+      "row": 1,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "96.84",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c10",
+      "row": 1,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r1c11",
+      "row": 1,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.40",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.66",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.88",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c7",
+      "row": 2,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.92",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c8",
+      "row": 2,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c9",
+      "row": 2,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "98.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c10",
+      "row": 2,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "89.81",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r2c11",
+      "row": 2,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.98",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c6",
+      "row": 3,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c7",
+      "row": 3,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c8",
+      "row": 3,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c9",
+      "row": 3,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.96",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c10",
+      "row": 3,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.81",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r3c11",
+      "row": 3,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.84",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.66",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c6",
+      "row": 4,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.54",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c7",
+      "row": 4,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c8",
+      "row": 4,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c9",
+      "row": 4,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c10",
+      "row": 4,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r4c11",
+      "row": 4,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "96.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+1.81",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+3.45",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+2.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.68",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c6",
+      "row": 5,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.11",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c7",
+      "row": 5,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.37",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c8",
+      "row": 5,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c9",
+      "row": 5,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-0.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c10",
+      "row": 5,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r5c11",
+      "row": 5,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(d) OxfordPets",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(e) StanfordCars",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r6c8",
+      "row": 6,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(f) Flowers102",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c1",
+      "row": 7,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c2",
+      "row": 7,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c3",
+      "row": 7,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c4",
+      "row": 7,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c5",
+      "row": 7,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c6",
+      "row": 7,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c7",
+      "row": 7,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c8",
+      "row": 7,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c9",
+      "row": 7,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c10",
+      "row": 7,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r7c11",
+      "row": 7,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c0",
+      "row": 8,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "91.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c2",
+      "row": 8,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.26",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c3",
+      "row": 8,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c4",
+      "row": 8,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c5",
+      "row": 8,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.37",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c6",
+      "row": 8,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.89",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c7",
+      "row": 8,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.65",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c8",
+      "row": 8,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c9",
+      "row": 8,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.08",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c10",
+      "row": 8,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.80",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r8c11",
+      "row": 8,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c0",
+      "row": 9,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c1",
+      "row": 9,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c2",
+      "row": 9,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c3",
+      "row": 9,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c4",
+      "row": 9,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c5",
+      "row": 9,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c6",
+      "row": 9,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.40",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c7",
+      "row": 9,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c8",
+      "row": 9,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c9",
+      "row": 9,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.60",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c10",
+      "row": 9,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r9c11",
+      "row": 9,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.06",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c0",
+      "row": 10,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c1",
+      "row": 10,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.20",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c2",
+      "row": 10,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c3",
+      "row": 10,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "96.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c4",
+      "row": 10,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c5",
+      "row": 10,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c6",
+      "row": 10,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.59",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c7",
+      "row": 10,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c8",
+      "row": 10,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c9",
+      "row": 10,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.87",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c10",
+      "row": 10,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.75",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r10c11",
+      "row": 10,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c0",
+      "row": 11,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c1",
+      "row": 11,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c2",
+      "row": 11,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c3",
+      "row": 11,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "96.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c4",
+      "row": 11,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c5",
+      "row": 11,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.94",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c6",
+      "row": 11,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c7",
+      "row": 11,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c8",
+      "row": 11,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c9",
+      "row": 11,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.92",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c10",
+      "row": 11,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.46",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r11c11",
+      "row": 11,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.56",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(f) Flowers102",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c0",
+      "row": 12,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c1",
+      "row": 12,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c2",
+      "row": 12,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c3",
+      "row": 12,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.15",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(d) OxfordPets",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c4",
+      "row": 12,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c5",
+      "row": 12,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+2.45",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c6",
+      "row": 12,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.41",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c7",
+      "row": 12,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+1.46",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(e) StanfordCars",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c8",
+      "row": 12,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c9",
+      "row": 12,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+1.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c10",
+      "row": 12,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(f) Flowers102",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r12c11",
+      "row": 12,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(f) Flowers102",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r13c0",
+      "row": 13,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(g) Food101",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r13c4",
+      "row": 13,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(h) FGVCAircraft",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r13c8",
+      "row": 13,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(i) SUN397",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c0",
+      "row": 14,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c1",
+      "row": 14,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c2",
+      "row": 14,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c3",
+      "row": 14,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c4",
+      "row": 14,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c5",
+      "row": 14,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c6",
+      "row": 14,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c7",
+      "row": 14,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c8",
+      "row": 14,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c9",
+      "row": 14,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c10",
+      "row": 14,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r14c11",
+      "row": 14,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c0",
+      "row": 15,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c1",
+      "row": 15,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c2",
+      "row": 15,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "91.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c3",
+      "row": 15,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.66",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c4",
+      "row": 15,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c5",
+      "row": 15,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "27.19",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c6",
+      "row": 15,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "36.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c7",
+      "row": 15,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "31.09",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c8",
+      "row": 15,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c9",
+      "row": 15,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c10",
+      "row": 15,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.35",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r15c11",
+      "row": 15,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c0",
+      "row": 16,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c1",
+      "row": 16,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.33",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c2",
+      "row": 16,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.26",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c3",
+      "row": 16,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "85.19",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c4",
+      "row": 16,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c5",
+      "row": 16,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "40.44",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c6",
+      "row": 16,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "22.30",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c7",
+      "row": 16,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "28.75",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c8",
+      "row": 16,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c9",
+      "row": 16,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.60",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c10",
+      "row": 16,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.89",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r16c11",
+      "row": 16,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c0",
+      "row": 17,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c1",
+      "row": 17,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.70",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c2",
+      "row": 17,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "91.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c3",
+      "row": 17,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.99",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c4",
+      "row": 17,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c5",
+      "row": 17,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "33.41",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c6",
+      "row": 17,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "23.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c7",
+      "row": 17,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "27.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c8",
+      "row": 17,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c9",
+      "row": 17,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c10",
+      "row": 17,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.86",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r17c11",
+      "row": 17,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.27",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c0",
+      "row": 18,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c1",
+      "row": 18,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c2",
+      "row": 18,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "92.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c3",
+      "row": 18,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "91.38",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(g) Food101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c4",
+      "row": 18,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c5",
+      "row": 18,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "37.44",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c6",
+      "row": 18,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "35.61",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c7",
+      "row": 18,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "36.50",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c8",
+      "row": 18,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c9",
+      "row": 18,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.82",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c10",
+      "row": 18,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.70",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r18c11",
+      "row": 18,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.75",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(i) SUN397",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c0",
+      "row": 19,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c1",
+      "row": 19,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(g) Food101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c2",
+      "row": 19,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(g) Food101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c3",
+      "row": 19,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(g) Food101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c4",
+      "row": 19,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c5",
+      "row": 19,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+4.03",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c6",
+      "row": 19,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+11.90",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c7",
+      "row": 19,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+8.76",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(h) FGVCAircraft",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c8",
+      "row": 19,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c9",
+      "row": 19,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+1.08",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(i) SUN397",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c10",
+      "row": 19,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+1.84",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(i) SUN397",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r19c11",
+      "row": 19,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+1.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(i) SUN397",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r20c0",
+      "row": 20,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(j) DTD",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r20c4",
+      "row": 20,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(k) EuroSAT",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r20c8",
+      "row": 20,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "(1) UCF101",
+      "role": "section_banner",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c0",
+      "row": 21,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c1",
+      "row": 21,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c2",
+      "row": 21,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c3",
+      "row": 21,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c4",
+      "row": 21,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c5",
+      "row": 21,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c6",
+      "row": 21,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c7",
+      "row": 21,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c8",
+      "row": 21,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c9",
+      "row": 21,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c10",
+      "row": 21,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r21c11",
+      "row": 21,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c0",
+      "row": 22,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c1",
+      "row": 22,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "53.24",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c2",
+      "row": 22,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.90",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c3",
+      "row": 22,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.37",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c4",
+      "row": 22,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c5",
+      "row": 22,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c6",
+      "row": 22,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c7",
+      "row": 22,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.03",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c8",
+      "row": 22,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c9",
+      "row": 22,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c10",
+      "row": 22,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.50",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r22c11",
+      "row": 22,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c0",
+      "row": 23,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c1",
+      "row": 23,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.44",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c2",
+      "row": 23,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c3",
+      "row": 23,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "54.24",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c4",
+      "row": 23,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c5",
+      "row": 23,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "92.19",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c6",
+      "row": 23,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "54.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c7",
+      "row": 23,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c8",
+      "row": 23,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c9",
+      "row": 23,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "84.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c10",
+      "row": 23,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r23c11",
+      "row": 23,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.46",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c0",
+      "row": 24,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c1",
+      "row": 24,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c2",
+      "row": 24,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c3",
+      "row": 24,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c4",
+      "row": 24,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c5",
+      "row": 24,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "87.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c6",
+      "row": 24,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.04",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c7",
+      "row": 24,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c8",
+      "row": 24,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c9",
+      "row": 24,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.33",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c10",
+      "row": 24,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.45",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r24c11",
+      "row": 24,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.64",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c0",
+      "row": 25,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c1",
+      "row": 25,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c2",
+      "row": 25,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "59.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c3",
+      "row": 25,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.16",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(j) DTD",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c4",
+      "row": 25,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c5",
+      "row": 25,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c6",
+      "row": 25,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c7",
+      "row": 25,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.35",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c8",
+      "row": 25,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c9",
+      "row": 25,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "83.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c10",
+      "row": 25,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.66",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r25c11",
+      "row": 25,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "(1) UCF101",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c0",
+      "row": 26,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c1",
+      "row": 26,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+3.35",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(j) DTD",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c2",
+      "row": 26,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+3.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(j) DTD",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c3",
+      "row": 26,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+3.31",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(j) DTD",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c4",
+      "row": 26,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c5",
+      "row": 26,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+6.58",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c6",
+      "row": 26,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+13.19",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c7",
+      "row": 26,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+11.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(k) EuroSAT",
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c8",
+      "row": 26,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c9",
+      "row": 26,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+0.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(1) UCF101",
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c10",
+      "row": 26,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+5.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(1) UCF101",
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_002::r26c11",
+      "row": 26,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "+3.13",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [
+        "(1) UCF101",
+        "HM"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

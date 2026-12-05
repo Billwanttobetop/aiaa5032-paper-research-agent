@@ -1,0 +1,322 @@
+{
+  "table_id": "arxiv_2211_02219::tab_004",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": "Table 5",
+  "location": {
+    "pdf_page": 9,
+    "bbox": [
+      55.69,
+      582.12,
+      288.25,
+      631.22
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Model</td><td>RPL</td><td>SubPT</td><td>shots</td><td>AP<sub>novel</sub></td></tr><tr><td>Baseline (manual prompt)</td><td></td><td></td><td>0</td><td>7.4</td></tr><tr><td>PromptDet R 50 FPN 1x</td><td>X</td><td></td><td>1</td><td>6.4</td></tr><tr><td>PromptDet R 50 FPN 1x</td><td>X</td><td>X</td><td>1</td><td>9.7 (+3.3)</td></tr></tbody></table>",
+  "caption": "TABLE V PERFORMANCE ON OPEN-VOCABULARY OBJECT DETECTION. BEST RESULTS ARE HIGHLIGHTED.",
+  "caption_element_id": "arxiv_2211_02219::el_0123",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2211_02219::chk_0021"
+  ],
+  "num_rows": 4,
+  "num_cols": 5,
+  "header_row_count": 1,
+  "stub_col_count": 3,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Model",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "RPL",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SubPT",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "shots",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "AP novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Baseline (manual prompt)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Baseline (manual prompt)"
+      ],
+      "col_header_path": [
+        "shots"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "7.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Baseline (manual prompt)"
+      ],
+      "col_header_path": [
+        "AP novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PromptDet R 50 FPN 1x",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "X",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PromptDet R 50 FPN 1x",
+        "X"
+      ],
+      "col_header_path": [
+        "shots"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "6.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PromptDet R 50 FPN 1x",
+        "X"
+      ],
+      "col_header_path": [
+        "AP novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PromptDet R 50 FPN 1x",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "X",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "X",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PromptDet R 50 FPN 1x",
+        "X"
+      ],
+      "col_header_path": [
+        "shots"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_004::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "9.7 (+3.3)",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "PromptDet R 50 FPN 1x",
+        "X"
+      ],
+      "col_header_path": [
+        "AP novel"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

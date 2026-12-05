@@ -1,0 +1,975 @@
+{
+  "table_id": "arxiv_2210_10362::tab_000",
+  "paper_id": "arxiv_2210_10362",
+  "display_label": "Table 1",
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      72.62,
+      69.88,
+      525.03,
+      150.7
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Classes Method</td><td></td><td>SUN397</td><td>Caltech101</td><td>ImageNet</td><td>OxfordPets</td><td>StanfordCars</td><td>Flowers102</td><td>Food101</td><td>Average</td></tr><tr><td rowspan=\"3\">Seen</td><td>CLIP</td><td>69.40</td><td>96.51</td><td>72.46</td><td>91.33</td><td>74.85</td><td>72.17</td><td>90.12</td><td>80.98</td></tr><tr><td>CoCoOp</td><td>79.08 [+13.95]</td><td>97.66 [+1.19]</td><td>76.01 [+4.90]</td><td>95.18 [+4.22]</td><td>70.91 [-5.26]</td><td>94.65 [+31.15]</td><td>90.67 [+0.61]</td><td>86.31 [+6.58]</td></tr><tr><td>CPL (ours)</td><td>81.05 [+16.79]</td><td>97.70 [+1.23]</td><td>78.81 [+8.76]</td><td>96.69 [+5.87]</td><td>75.51 [+0.88]</td><td>93.91 [+30.12]</td><td>93.01 [+3.21]</td><td>88.10 [+8.79]</td></tr><tr><td rowspan=\"2\">Unseen</td><td>CLIP CoCoOp</td><td>75.40 76.83 [+1.90]</td><td>94.10 93.92 [-0.19]</td><td>68.09 70.44 [+3.45]</td><td>97.04 97.78 [+0.76]</td><td>74.95 73.09 [-2.48]</td><td>77.87 69.24 [-11.08]</td><td>91.30 91.53 [+0.25]</td><td>82.68</td></tr><tr><td>CPL (ours)</td><td>80.19 [+6.35]</td><td>94.94 [+0.89]</td><td>73.17 [+7.46]</td><td>98.81 [+1.82]</td><td>78.90 [+5.27]</td><td>72.30 [-7.15]</td><td>93.44 [+2.34]</td><td>81.83 [-1.02] 84.54 [+2.25]</td></tr></table>",
+  "caption": "Table 1: Result comparison between CPL and CoCoOp (Zhou et al., 2022) on seen and unseen classes across seven image classification datasets in terms of accuracy (%) under the few-shot setting. The relative difference (%) compared with CLIP is reported in color.",
+  "caption_element_id": "arxiv_2210_10362::el_0072",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_10362::chk_0014"
+  ],
+  "num_rows": 6,
+  "num_cols": 10,
+  "header_row_count": 1,
+  "stub_col_count": 2,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Classes Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SUN397",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c5",
+      "row": 0,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "OxfordPets",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c6",
+      "row": 0,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "StanfordCars",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c7",
+      "row": 0,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Flowers102",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c8",
+      "row": 0,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Food101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r0c9",
+      "row": 0,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Average",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 3,
+      "col_span": 1,
+      "text": "Seen",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "69.40",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "96.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.46",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "91.33",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c6",
+      "row": 1,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c7",
+      "row": 1,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.17",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c8",
+      "row": 1,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r1c9",
+      "row": 1,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.98",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.08 [+13.95]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.66 [+1.19]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.01 [+4.90]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "95.18 [+4.22]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.91 [-5.26]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c7",
+      "row": 2,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.65 [+31.15]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c8",
+      "row": 2,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.67 [+0.61]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r2c9",
+      "row": 2,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "86.31 [+6.58]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CPL (ours)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81.05 [+16.79]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.70 [+1.23]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.81 [+8.76]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "96.69 [+5.87]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c6",
+      "row": 3,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.51 [+0.88]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c7",
+      "row": 3,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.91 [+30.12]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c8",
+      "row": 3,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.01 [+3.21]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r3c9",
+      "row": 3,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.10 [+8.79]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Seen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "Unseen",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP CoCoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.40 76.83 [+1.90]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.10 93.92 [-0.19]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.09 70.44 [+3.45]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "97.04 97.78 [+0.76]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c6",
+      "row": 4,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.95 73.09 [-2.48]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c7",
+      "row": 4,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.87 69.24 [-11.08]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c8",
+      "row": 4,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "91.30 91.53 [+0.25]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r4c9",
+      "row": 4,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.68",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CLIP CoCoOp"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CPL (ours)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.19 [+6.35]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.94 [+0.89]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.17 [+7.46]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "98.81 [+1.82]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c6",
+      "row": 5,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.90 [+5.27]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c7",
+      "row": 5,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.30 [-7.15]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c8",
+      "row": 5,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.44 [+2.34]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_000::r5c9",
+      "row": 5,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81.83 [-1.02] 84.54 [+2.25]",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Unseen",
+        "CPL (ours)"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

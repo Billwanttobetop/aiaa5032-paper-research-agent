@@ -1,0 +1,651 @@
+{
+  "table_id": "arxiv_2205_14865::tab_004",
+  "paper_id": "arxiv_2205_14865",
+  "display_label": null,
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      321.91,
+      356.4,
+      533.05,
+      449.06
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td rowspan=\"2\"></td><td>Source</td><td colspan=\"4\">Target</td></tr><tr><td>ImageNet</td><td>-V2</td><td>-Sketch</td><td>-A</td><td>-R</td></tr><tr><td>CLIP</td><td>62.00</td><td>54.75</td><td>40.82</td><td>29.59</td><td>66.01</td></tr><tr><td>LP</td><td>46.77</td><td>39.12</td><td>20.32</td><td>16.32</td><td>39.48</td></tr><tr><td>CoOp</td><td>64.74</td><td>56.59</td><td>40.03</td><td>31.10</td><td>64.54</td></tr><tr><td>CoCoOp</td><td>64.63</td><td>56.59</td><td>40.74</td><td>30.27</td><td>64.12</td></tr><tr><td>ProGrad</td><td>65.36</td><td>57.42</td><td>41.73</td><td>31.89</td><td>66.53</td></tr></table>",
+  "caption": "(d) ViT-B/16",
+  "caption_element_id": "arxiv_2205_14865::el_0084",
+  "footnotes": [],
+  "referring_chunk_ids": [],
+  "num_rows": 7,
+  "num_cols": 6,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Source",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 4,
+      "text": "Target",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-V2",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-Sketch",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-A",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "-R",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "62.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "54.75",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "40.82",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "29.59",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "LP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "46.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "39.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "20.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "16.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "39.48",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "LP"
+      ],
+      "col_header_path": [
+        "Target",
+        "-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.59",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "40.03",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "31.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.54",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoCoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.63",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "56.59",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "40.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "30.27",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoCoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ProGrad",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "57.42",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "Target",
+        "-V2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r6c3",
+      "row": 6,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "Target",
+        "-Sketch"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "31.89",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "Target",
+        "-A"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_14865::tab_004::r6c5",
+      "row": 6,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ProGrad"
+      ],
+      "col_header_path": [
+        "Target",
+        "-R"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

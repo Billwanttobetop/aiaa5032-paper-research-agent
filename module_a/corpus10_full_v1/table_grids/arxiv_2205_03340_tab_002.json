@@ -1,0 +1,1069 @@
+{
+  "table_id": "arxiv_2205_03340::tab_002",
+  "paper_id": "arxiv_2205_03340",
+  "display_label": "Table 3",
+  "location": {
+    "pdf_page": 12,
+    "bbox": [
+      116.89,
+      121.18,
+      477.97,
+      280.37
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Dataset</td><td>Classes</td><td>Train Size</td><td>Test Size</td><td>Accuracy metric</td></tr><tr><td>ImageNet [7]</td><td>1000</td><td>1,281,167</td><td>50,000</td><td>accuracy</td></tr><tr><td>CIFAR-10 [21]</td><td>10</td><td>50,000</td><td>10,000</td><td>accuracy</td></tr><tr><td>CIFAR-100 [21]</td><td>100</td><td>50,000</td><td>10,000</td><td>accuracy</td></tr><tr><td>STL-10 [6]</td><td>10</td><td>1,000</td><td>8,000</td><td>accuracy</td></tr><tr><td>Food-101 [2]</td><td>101</td><td>75,750</td><td>25,250</td><td>accuracy</td></tr><tr><td>Stanford Cars [20]</td><td>196</td><td>8,144</td><td>8,041</td><td>accuracy</td></tr><tr><td>FGVC Aircraft [27]</td><td>100</td><td>6,667</td><td>3,333</td><td>mean per-class</td></tr><tr><td>Oxford-IIIT Pets [29]</td><td>37</td><td>3,680</td><td>3,669</td><td>mean per-class</td></tr><tr><td>Caltech-101 [23]</td><td>102</td><td>3,060</td><td>6,086</td><td>mean per-class</td></tr><tr><td>Oxford 102 Flowers [28]</td><td>102</td><td>2,040</td><td>6,149</td><td>mean per-class</td></tr><tr><td>EuroSAT [15]</td><td>10</td><td>10,000</td><td>5,000</td><td>accuracy</td></tr><tr><td>Describable Textures (DTD) [5]</td><td>47</td><td>3,760</td><td>1,880</td><td>accuracy</td></tr></table>",
+  "caption": "Table 3. Datasets in our experiments.",
+  "caption_element_id": "arxiv_2205_03340::el_0127",
+  "footnotes": [],
+  "referring_chunk_ids": [],
+  "num_rows": 13,
+  "num_cols": 5,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Dataset",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Classes",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Train Size",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Test Size",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Accuracy metric",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet [7]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet [7]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,281,167",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet [7]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet [7]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet [7]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CIFAR-10 [21]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-10 [21]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-10 [21]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-10 [21]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-10 [21]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CIFAR-100 [21]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "100",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-100 [21]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-100 [21]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-100 [21]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CIFAR-100 [21]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "STL-10 [6]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "STL-10 [6]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "STL-10 [6]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "STL-10 [6]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "STL-10 [6]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Food-101 [2]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "101",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food-101 [2]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75,750",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food-101 [2]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "25,250",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food-101 [2]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food-101 [2]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Stanford Cars [20]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "196",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Stanford Cars [20]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,144",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Stanford Cars [20]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r6c3",
+      "row": 6,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,041",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Stanford Cars [20]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Stanford Cars [20]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "FGVC Aircraft [27]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r7c1",
+      "row": 7,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "100",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVC Aircraft [27]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r7c2",
+      "row": 7,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "6,667",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVC Aircraft [27]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r7c3",
+      "row": 7,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,333",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVC Aircraft [27]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r7c4",
+      "row": 7,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mean per-class",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVC Aircraft [27]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r8c0",
+      "row": 8,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Oxford-IIIT Pets [29]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "37",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford-IIIT Pets [29]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r8c2",
+      "row": 8,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,680",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford-IIIT Pets [29]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r8c3",
+      "row": 8,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,669",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford-IIIT Pets [29]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r8c4",
+      "row": 8,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mean per-class",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford-IIIT Pets [29]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r9c0",
+      "row": 9,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech-101 [23]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r9c1",
+      "row": 9,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "102",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech-101 [23]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r9c2",
+      "row": 9,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,060",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech-101 [23]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r9c3",
+      "row": 9,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "6,086",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech-101 [23]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r9c4",
+      "row": 9,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mean per-class",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech-101 [23]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r10c0",
+      "row": 10,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Oxford 102 Flowers [28]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r10c1",
+      "row": 10,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "102",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford 102 Flowers [28]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r10c2",
+      "row": 10,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2,040",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford 102 Flowers [28]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r10c3",
+      "row": 10,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "6,149",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford 102 Flowers [28]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r10c4",
+      "row": 10,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mean per-class",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Oxford 102 Flowers [28]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r11c0",
+      "row": 11,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "EuroSAT [15]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r11c1",
+      "row": 11,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT [15]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r11c2",
+      "row": 11,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT [15]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r11c3",
+      "row": 11,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "5,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT [15]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r11c4",
+      "row": 11,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT [15]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r12c0",
+      "row": 12,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Describable Textures (DTD) [5]",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r12c1",
+      "row": 12,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Describable Textures (DTD) [5]"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r12c2",
+      "row": 12,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,760",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Describable Textures (DTD) [5]"
+      ],
+      "col_header_path": [
+        "Train Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r12c3",
+      "row": 12,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,880",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Describable Textures (DTD) [5]"
+      ],
+      "col_header_path": [
+        "Test Size"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_002::r12c4",
+      "row": 12,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "accuracy",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Describable Textures (DTD) [5]"
+      ],
+      "col_header_path": [
+        "Accuracy metric"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

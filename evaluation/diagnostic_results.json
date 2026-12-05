@@ -1,0 +1,5876 @@
+{
+  "dataset": "constructed diagnostics",
+  "count": 20,
+  "passed": 20,
+  "cases": [
+    {
+      "id": "D01",
+      "name": "lower MSE",
+      "expected": {
+        "name": "lower MSE",
+        "label": "matched",
+        "absolute": "-0.05",
+        "relative": "-10",
+        "unit": "score"
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "-0.05",
+              "relative_percent": "-10",
+              "unit": "score",
+              "interpretation": "improved",
+              "normalized_baseline": "0.5",
+              "normalized_candidate": "0.45"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change -0.05 score, relative change -10%.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 1.369
+      }
+    },
+    {
+      "id": "D02",
+      "name": "negative reference uses absolute denominator",
+      "expected": {
+        "name": "negative reference uses absolute denominator",
+        "label": "matched",
+        "absolute": "2",
+        "relative": "50",
+        "unit": "score",
+        "values": [
+          "-4",
+          "-2"
+        ],
+        "shared": {
+          "metric": "Log score",
+          "metric_definition": "mean log probability"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Log score",
+                  "metric_definition": "mean log probability",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "higher",
+                "value": "-4",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Log score",
+                  "metric_definition": "mean log probability",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "higher",
+                "value": "-2",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "Log score",
+                "candidate": "Log score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean log probability",
+                "candidate": "mean log probability",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "higher",
+                "candidate": "higher",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "-4",
+                "candidate": "-2",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "2",
+              "relative_percent": "50",
+              "unit": "score",
+              "interpretation": "improved",
+              "normalized_baseline": "-4",
+              "normalized_candidate": "-2"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change 2 score, relative change 50%.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Log score; metric_definition=mean log probability; aggregation=macro; horizon=24 steps; input_features=all channels. Value -4 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Log score; metric_definition=mean log probability; aggregation=macro; horizon=24 steps; input_features=all channels. Value -2 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.085
+      }
+    },
+    {
+      "id": "D03",
+      "name": "equal results",
+      "expected": {
+        "name": "equal results",
+        "label": "matched",
+        "absolute": "0",
+        "relative": "0",
+        "unit": "score",
+        "values": [
+          "0.8",
+          "0.8"
+        ]
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.8",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.8",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.8",
+                "candidate": "0.8",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "0",
+              "relative_percent": "0",
+              "unit": "score",
+              "interpretation": "unchanged",
+              "normalized_baseline": "0.8",
+              "normalized_candidate": "0.8"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change 0 score, relative change 0%.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.8 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.8 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.067
+      }
+    },
+    {
+      "id": "D04",
+      "name": "zero reference",
+      "expected": {
+        "name": "zero reference",
+        "label": "matched",
+        "absolute": "0.4",
+        "relative": null,
+        "unit": "score",
+        "values": [
+          "0",
+          "0.4"
+        ]
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.4",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0",
+                "candidate": "0.4",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "0.4",
+              "relative_percent": null,
+              "unit": "score",
+              "interpretation": "worsened",
+              "normalized_baseline": "0",
+              "normalized_candidate": "0.4"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change 0.4 score, relative change undefined for zero reference.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.4 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.063
+      }
+    },
+    {
+      "id": "D05",
+      "name": "accuracy ratio to percent",
+      "expected": {
+        "name": "accuracy ratio to percent",
+        "label": "matched",
+        "absolute": "5",
+        "relative": "6.25",
+        "unit": "percentage points",
+        "values": [
+          "0.8",
+          "85"
+        ],
+        "units": [
+          "ratio",
+          "percent"
+        ],
+        "shared": {
+          "metric": "Accuracy",
+          "metric_definition": "fraction of correctly classified cases"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Accuracy",
+                  "metric_definition": "fraction of correctly classified cases",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "higher",
+                "value": "0.8",
+                "unit": "ratio",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Accuracy",
+                  "metric_definition": "fraction of correctly classified cases",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "higher",
+                "value": "85",
+                "unit": "percent",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "Accuracy",
+                "candidate": "Accuracy",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "fraction of correctly classified cases",
+                "candidate": "fraction of correctly classified cases",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "higher",
+                "candidate": "higher",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "ratio",
+                "candidate": "percent",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.8",
+                "candidate": "85",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "5",
+              "relative_percent": "6.25",
+              "unit": "percentage points",
+              "interpretation": "improved",
+              "normalized_baseline": "80",
+              "normalized_candidate": "85"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change 5 percentage points, relative change 6.25%.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Accuracy; metric_definition=fraction of correctly classified cases; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.8 ratio."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Accuracy; metric_definition=fraction of correctly classified cases; aggregation=macro; horizon=24 steps; input_features=all channels. Value 85 percent."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.066
+      }
+    },
+    {
+      "id": "D06",
+      "name": "accuracy percent to ratio",
+      "expected": {
+        "name": "accuracy percent to ratio",
+        "label": "matched",
+        "absolute": "-4",
+        "relative": "-5",
+        "unit": "percentage points",
+        "values": [
+          "80",
+          "0.76"
+        ],
+        "units": [
+          "percent",
+          "ratio"
+        ],
+        "shared": {
+          "metric": "Accuracy",
+          "metric_definition": "fraction of correctly classified cases"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Accuracy",
+                  "metric_definition": "fraction of correctly classified cases",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "higher",
+                "value": "80",
+                "unit": "percent",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Accuracy",
+                  "metric_definition": "fraction of correctly classified cases",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "higher",
+                "value": "0.76",
+                "unit": "ratio",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "Accuracy",
+                "candidate": "Accuracy",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "fraction of correctly classified cases",
+                "candidate": "fraction of correctly classified cases",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "higher",
+                "candidate": "higher",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "percent",
+                "candidate": "ratio",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "80",
+                "candidate": "0.76",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "-4",
+              "relative_percent": "-5",
+              "unit": "percentage points",
+              "interpretation": "worsened",
+              "normalized_baseline": "80",
+              "normalized_candidate": "76"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change -4 percentage points, relative change -5%.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Accuracy; metric_definition=fraction of correctly classified cases; aggregation=macro; horizon=24 steps; input_features=all channels. Value 80 percent."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Accuracy; metric_definition=fraction of correctly classified cases; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.76 ratio."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.066
+      }
+    },
+    {
+      "id": "D07",
+      "name": "milliseconds to seconds",
+      "expected": {
+        "name": "milliseconds to seconds",
+        "label": "matched",
+        "absolute": "-0.05",
+        "relative": "-20",
+        "unit": "s",
+        "values": [
+          "250",
+          "0.20"
+        ],
+        "units": [
+          "ms",
+          "s"
+        ],
+        "shared": {
+          "metric": "Latency",
+          "metric_definition": "mean inference wall time per sample"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Latency",
+                  "metric_definition": "mean inference wall time per sample",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "250",
+                "unit": "ms",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Latency",
+                  "metric_definition": "mean inference wall time per sample",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.20",
+                "unit": "s",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "Latency",
+                "candidate": "Latency",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean inference wall time per sample",
+                "candidate": "mean inference wall time per sample",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "ms",
+                "candidate": "s",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "250",
+                "candidate": "0.20",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "-0.05",
+              "relative_percent": "-20",
+              "unit": "s",
+              "interpretation": "improved",
+              "normalized_baseline": "0.25",
+              "normalized_candidate": "0.2"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change -0.05 s, relative change -20%.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Latency; metric_definition=mean inference wall time per sample; aggregation=macro; horizon=24 steps; input_features=all channels. Value 250 ms."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Latency; metric_definition=mean inference wall time per sample; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.20 s."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.063
+      }
+    },
+    {
+      "id": "D08",
+      "name": "seconds to milliseconds",
+      "expected": {
+        "name": "seconds to milliseconds",
+        "label": "matched",
+        "absolute": "0.05",
+        "relative": "25",
+        "unit": "s",
+        "values": [
+          "0.20",
+          "250"
+        ],
+        "units": [
+          "s",
+          "ms"
+        ],
+        "shared": {
+          "metric": "Latency",
+          "metric_definition": "mean inference wall time per sample"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "matched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Latency",
+                  "metric_definition": "mean inference wall time per sample",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.20",
+                "unit": "s",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Latency",
+                  "metric_definition": "mean inference wall time per sample",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "250",
+                "unit": "ms",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "Latency",
+                "candidate": "Latency",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean inference wall time per sample",
+                "candidate": "mean inference wall time per sample",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "s",
+                "candidate": "ms",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.20",
+                "candidate": "250",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [],
+            "difference": {
+              "absolute": "0.05",
+              "relative_percent": "25",
+              "unit": "s",
+              "interpretation": "worsened",
+              "normalized_baseline": "0.2",
+              "normalized_candidate": "0.25"
+            },
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: change 0.05 s, relative change 25%.",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Latency; metric_definition=mean inference wall time per sample; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.20 s."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Latency; metric_definition=mean inference wall time per sample; aggregation=macro; horizon=24 steps; input_features=all channels. Value 250 ms."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.062
+      }
+    },
+    {
+      "id": "D09",
+      "name": "different dataset",
+      "expected": {
+        "name": "different dataset",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "dataset": "Alternate series"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Alternate series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "inconsistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Alternate series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "dataset: inconsistent (Diagnostic series / Alternate series)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (dataset: inconsistent (Diagnostic series / Alternate series)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Alternate series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.054
+      }
+    },
+    {
+      "id": "D10",
+      "name": "different dataset release",
+      "expected": {
+        "name": "different dataset release",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "dataset_version": "v2"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v2",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "inconsistent",
+                "baseline": "v1",
+                "candidate": "v2",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "dataset_version: inconsistent (v1 / v2)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (dataset_version: inconsistent (v1 / v2)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v2; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.057
+      }
+    },
+    {
+      "id": "D11",
+      "name": "different split",
+      "expected": {
+        "name": "different split",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "split": "validation"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "validation",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "inconsistent",
+                "baseline": "test",
+                "candidate": "validation",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "split: inconsistent (test / validation)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (split: inconsistent (test / validation)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=validation; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.052
+      }
+    },
+    {
+      "id": "D12",
+      "name": "different metric definition",
+      "expected": {
+        "name": "different metric definition",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "metric_definition": "root mean squared error"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "root mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "inconsistent",
+                "baseline": "mean squared error",
+                "candidate": "root mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "metric_definition: inconsistent (mean squared error / root mean squared error)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (metric_definition: inconsistent (mean squared error / root mean squared error)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=root mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.054
+      }
+    },
+    {
+      "id": "D13",
+      "name": "different aggregation",
+      "expected": {
+        "name": "different aggregation",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "aggregation": "micro"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "micro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "inconsistent",
+                "baseline": "macro",
+                "candidate": "micro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "aggregation: inconsistent (macro / micro)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (aggregation: inconsistent (macro / micro)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=micro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.051
+      }
+    },
+    {
+      "id": "D14",
+      "name": "different forecast horizon",
+      "expected": {
+        "name": "different forecast horizon",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "horizon": "48 steps"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "48 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "inconsistent",
+                "baseline": "24 steps",
+                "candidate": "48 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "horizon: inconsistent (24 steps / 48 steps)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (horizon: inconsistent (24 steps / 48 steps)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=48 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.055
+      }
+    },
+    {
+      "id": "D15",
+      "name": "different input features",
+      "expected": {
+        "name": "different input features",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "input_features": "target channel only"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "target channel only"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "inconsistent",
+                "baseline": "all channels",
+                "candidate": "target channel only",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "input_features: inconsistent (all channels / target channel only)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (input_features: inconsistent (all channels / target channel only)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=target channel only. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.055
+      }
+    },
+    {
+      "id": "D16",
+      "name": "missing dataset version",
+      "expected": {
+        "name": "missing dataset version",
+        "label": "unknown",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "dataset_version": null
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "partial",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "unknown",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": null,
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "unknown",
+                "baseline": "v1",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "dataset_version: unknown (v1 / None)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: unknown (dataset_version: unknown (v1 / None)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [
+          "Find dataset_version for P2-result with source evidence."
+        ],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=None; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.053
+      }
+    },
+    {
+      "id": "D17",
+      "name": "conflicting split in upstream result row",
+      "expected": {
+        "name": "conflicting split in upstream result row",
+        "label": "unknown",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "split": {
+            "status": "conflict",
+            "value": "test"
+          }
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "partial",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "unknown",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": {
+                    "status": "conflict",
+                    "value": "test"
+                  },
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "unknown",
+                "baseline": "test",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "split: unknown (test / None)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: unknown (split: unknown (test / None)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [
+          "Find split for P2-result with source evidence."
+        ],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split={'status': 'conflict', 'value': 'test'}; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.054
+      }
+    },
+    {
+      "id": "D18",
+      "name": "known mismatch takes priority over missing split",
+      "expected": {
+        "name": "known mismatch takes priority over missing split",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "candidate": {
+          "dataset": "Alternate series",
+          "split": null
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Alternate series",
+                  "dataset_version": "v1",
+                  "split": null,
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "inconsistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Alternate series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "unknown",
+                "baseline": "test",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "MSE",
+                "candidate": "MSE",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean squared error",
+                "candidate": "mean squared error",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "consistent",
+                "baseline": "score",
+                "candidate": "score",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "dataset: inconsistent (Diagnostic series / Alternate series)",
+              "split: unknown (test / None)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (dataset: inconsistent (Diagnostic series / Alternate series)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Alternate series; dataset_version=v1; split=None; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.054
+      }
+    },
+    {
+      "id": "D19",
+      "name": "unavailable citations for candidate row",
+      "expected": {
+        "name": "unavailable citations for candidate row",
+        "label": "unknown",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "drop_candidate_source": true
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "partial",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "unknown",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "score",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "MSE",
+                  "metric_definition": "mean squared error",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "score",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "unknown",
+                "baseline": "Diagnostic series",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "dataset_version": {
+                "status": "unknown",
+                "baseline": "v1",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "split": {
+                "status": "unknown",
+                "baseline": "test",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "task": {
+                "status": "unknown",
+                "baseline": "forecasting",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "metric": {
+                "status": "unknown",
+                "baseline": "MSE",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "metric_definition": {
+                "status": "unknown",
+                "baseline": "mean squared error",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "aggregation": {
+                "status": "unknown",
+                "baseline": "macro",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "horizon": {
+                "status": "unknown",
+                "baseline": "24 steps",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "input_features": {
+                "status": "unknown",
+                "baseline": "all channels",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "direction": {
+                "status": "unknown",
+                "baseline": "lower",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "unit": {
+                "status": "unknown",
+                "baseline": "score",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              },
+              "value": {
+                "status": "unknown",
+                "baseline": "0.50",
+                "candidate": null,
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [],
+                "unresolved_rows": [
+                  "P2-result"
+                ]
+              }
+            },
+            "reasons": [
+              "dataset: unknown (Diagnostic series / None)",
+              "dataset_version: unknown (v1 / None)",
+              "split: unknown (test / None)",
+              "task: unknown (forecasting / None)",
+              "metric: unknown (MSE / None)",
+              "metric_definition: unknown (mean squared error / None)",
+              "aggregation: unknown (macro / None)",
+              "horizon: unknown (24 steps / None)",
+              "input_features: unknown (all channels / None)",
+              "direction: unknown (lower / None)",
+              "unit: unknown (score / None)",
+              "value: unknown (0.50 / None)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: unknown (dataset: unknown (Diagnostic series / None); dataset_version: unknown (v1 / None); split: unknown (test / None); task: unknown (forecasting / None); metric: unknown (MSE / None); metric_definition: unknown (mean squared error / None); aggregation: unknown (macro / None); horizon: unknown (24 steps / None); input_features: unknown (all channels / None); direction: unknown (lower / None); unit: unknown (score / None); value: unknown (0.50 / None)).",
+            "evidence_ids": [
+              "P1-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [
+          "P2-result.dataset: missing or inconsistent source reference",
+          "P2-result.dataset_version: missing or inconsistent source reference",
+          "P2-result.split: missing or inconsistent source reference",
+          "P2-result.task: missing or inconsistent source reference",
+          "P2-result.metric: missing or inconsistent source reference",
+          "P2-result.metric_definition: missing or inconsistent source reference",
+          "P2-result.aggregation: missing or inconsistent source reference",
+          "P2-result.horizon: missing or inconsistent source reference",
+          "P2-result.input_features: missing or inconsistent source reference",
+          "P2-result.unit: missing or inconsistent source reference",
+          "P2-result.value: missing or inconsistent source reference",
+          "P2-result.direction: missing or inconsistent source reference"
+        ],
+        "follow_up_questions": [
+          "Find dataset for P2-result with source evidence.",
+          "Find dataset_version for P2-result with source evidence.",
+          "Find split for P2-result with source evidence.",
+          "Find task for P2-result with source evidence.",
+          "Find metric for P2-result with source evidence.",
+          "Find metric_definition for P2-result with source evidence.",
+          "Find aggregation for P2-result with source evidence.",
+          "Find horizon for P2-result with source evidence.",
+          "Find input_features for P2-result with source evidence.",
+          "Find direction for P2-result with source evidence.",
+          "Find unit for P2-result with source evidence.",
+          "Find value for P2-result with source evidence."
+        ],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=MSE; metric_definition=mean squared error; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 score."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.056
+      }
+    },
+    {
+      "id": "D20",
+      "name": "incompatible unit dimensions",
+      "expected": {
+        "name": "incompatible unit dimensions",
+        "label": "mismatched",
+        "absolute": null,
+        "relative": null,
+        "unit": null,
+        "units": [
+          "s",
+          "percent"
+        ],
+        "shared": {
+          "metric": "Latency",
+          "metric_definition": "mean inference wall time per sample"
+        }
+      },
+      "errors": [],
+      "passed": true,
+      "output": {
+        "status": "ok",
+        "condition": "full",
+        "method_table": [],
+        "result_table": [
+          {
+            "baseline": "P1-result",
+            "candidate": "P2-result",
+            "label": "mismatched",
+            "original": [
+              {
+                "row_id": "P1-result",
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "method": "P1-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Latency",
+                  "metric_definition": "mean inference wall time per sample",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.50",
+                "unit": "s",
+                "evidence_ids": [
+                  "P1-table"
+                ]
+              },
+              {
+                "row_id": "P2-result",
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "method": "P2-model",
+                "settings": {
+                  "dataset": "Diagnostic series",
+                  "dataset_version": "v1",
+                  "split": "test",
+                  "task": "forecasting",
+                  "metric": "Latency",
+                  "metric_definition": "mean inference wall time per sample",
+                  "aggregation": "macro",
+                  "horizon": "24 steps",
+                  "input_features": "all channels"
+                },
+                "direction": "lower",
+                "value": "0.45",
+                "unit": "percent",
+                "evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            ],
+            "checks": {
+              "dataset": {
+                "status": "consistent",
+                "baseline": "Diagnostic series",
+                "candidate": "Diagnostic series",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "dataset_version": {
+                "status": "consistent",
+                "baseline": "v1",
+                "candidate": "v1",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "split": {
+                "status": "consistent",
+                "baseline": "test",
+                "candidate": "test",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "task": {
+                "status": "consistent",
+                "baseline": "forecasting",
+                "candidate": "forecasting",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric": {
+                "status": "consistent",
+                "baseline": "Latency",
+                "candidate": "Latency",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "metric_definition": {
+                "status": "consistent",
+                "baseline": "mean inference wall time per sample",
+                "candidate": "mean inference wall time per sample",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "aggregation": {
+                "status": "consistent",
+                "baseline": "macro",
+                "candidate": "macro",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "horizon": {
+                "status": "consistent",
+                "baseline": "24 steps",
+                "candidate": "24 steps",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "input_features": {
+                "status": "consistent",
+                "baseline": "all channels",
+                "candidate": "all channels",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "direction": {
+                "status": "consistent",
+                "baseline": "lower",
+                "candidate": "lower",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "unit": {
+                "status": "inconsistent",
+                "baseline": "s",
+                "candidate": "percent",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              },
+              "value": {
+                "status": "consistent",
+                "baseline": "0.50",
+                "candidate": "0.45",
+                "baseline_evidence_ids": [
+                  "P1-table"
+                ],
+                "candidate_evidence_ids": [
+                  "P2-table"
+                ]
+              }
+            },
+            "reasons": [
+              "unit: inconsistent (s / percent)"
+            ],
+            "difference": null,
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "P2-result vs P1-result: mismatched (unit: inconsistent (s / percent)).",
+            "evidence_ids": [
+              "P1-table",
+              "P2-table"
+            ],
+            "kind": "result",
+            "evidence_chunk_ids": [],
+            "source_refs": [
+              {
+                "paper_id": "P1",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P1-table",
+                "page": 1
+              },
+              {
+                "paper_id": "P2",
+                "source_version": "fixture-v1",
+                "type": "table",
+                "evidence_id": "P2-table",
+                "page": 1
+              }
+            ]
+          }
+        ],
+        "issues": [],
+        "follow_up_questions": [],
+        "sources": [
+          {
+            "evidence_id": "P1-table",
+            "paper_id": "P1",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P1-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Latency; metric_definition=mean inference wall time per sample; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.50 s."
+          },
+          {
+            "evidence_id": "P2-table",
+            "paper_id": "P2",
+            "source_version": "fixture-v1",
+            "page": 1,
+            "type": "table",
+            "text": "P2-model: dataset=Diagnostic series; dataset_version=v1; split=test; task=forecasting; metric=Latency; metric_definition=mean inference wall time per sample; aggregation=macro; horizon=24 steps; input_features=all channels. Value 0.45 percent."
+          }
+        ],
+        "usage": {
+          "model_calls": 0,
+          "calls": []
+        },
+        "elapsed_ms": 0.054
+      }
+    }
+  ]
+}

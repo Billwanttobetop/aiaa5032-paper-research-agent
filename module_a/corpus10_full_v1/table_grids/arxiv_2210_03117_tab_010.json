@@ -1,0 +1,293 @@
+{
+  "table_id": "arxiv_2210_03117::tab_010",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": null,
+  "location": {
+    "pdf_page": 13,
+    "bbox": [
+      88.74,
+      71.28,
+      255.82,
+      114.05
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td colspan=\"3\">distance ↑  $l _ { 2 }$ </td><td colspan=\"2\">Cosine similarity ↓</td></tr><tr><td>Method DTD</td><td>UCF</td><td>EuroSAT</td><td>DTD UCF</td><td>EuroSAT</td></tr><tr><td>CoOp 0.87</td><td>0.85</td><td>0.57</td><td>0.62 0.63</td><td>0.83</td></tr><tr><td>0.93 MaPLe</td><td>0.87</td><td>0.78</td><td>0.57 0.62</td><td>0.69</td></tr></table>",
+  "caption": null,
+  "caption_element_id": null,
+  "footnotes": [],
+  "referring_chunk_ids": [],
+  "num_rows": 4,
+  "num_cols": 5,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 3,
+      "text": "distance ↑ $l _ { 2 }$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 2,
+      "text": "Cosine similarity ↓",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method DTD",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "UCF",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "EuroSAT",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "DTD UCF",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "EuroSAT",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp 0.87",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp 0.87"
+      ],
+      "col_header_path": [
+        "distance ↑ $l _ { 2 }$",
+        "UCF"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.57",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp 0.87"
+      ],
+      "col_header_path": [
+        "distance ↑ $l _ { 2 }$",
+        "EuroSAT"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.62 0.63",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp 0.87"
+      ],
+      "col_header_path": [
+        "Cosine similarity ↓",
+        "DTD UCF"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp 0.87"
+      ],
+      "col_header_path": [
+        "Cosine similarity ↓",
+        "EuroSAT"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.93 MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.87",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "0.93 MaPLe"
+      ],
+      "col_header_path": [
+        "distance ↑ $l _ { 2 }$",
+        "UCF"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.78",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "0.93 MaPLe"
+      ],
+      "col_header_path": [
+        "distance ↑ $l _ { 2 }$",
+        "EuroSAT"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.57 0.62",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "0.93 MaPLe"
+      ],
+      "col_header_path": [
+        "Cosine similarity ↓",
+        "DTD UCF"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_010::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "0.93 MaPLe"
+      ],
+      "col_header_path": [
+        "Cosine similarity ↓",
+        "EuroSAT"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

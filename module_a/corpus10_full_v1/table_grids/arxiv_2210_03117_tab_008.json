@@ -1,0 +1,214 @@
+{
+  "table_id": "arxiv_2210_03117::tab_008",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 9",
+  "location": {
+    "pdf_page": 12,
+    "bbox": [
+      356.18,
+      71.28,
+      496.94,
+      112.46
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Prompt Proj.</td><td>Base</td><td>Novel</td><td>HM</td></tr><tr><td> $\\tilde { P } \\rightarrow P$ </td><td>81.37</td><td>73.25</td><td>77.10</td></tr><tr><td> $P \\to \\tilde { P }$ </td><td>82.28</td><td>75.14</td><td>78.55</td></tr></table>",
+  "caption": "Table 9. Projecting from $P \\operatorname { t o } \\tilde { P }$ provides the best results.",
+  "caption_element_id": "arxiv_2210_03117::el_0127",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0020"
+  ],
+  "num_rows": 3,
+  "num_cols": 4,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Prompt Proj.",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\tilde { P } \\rightarrow P$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81.37",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\tilde { P } \\rightarrow P$"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.25",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\tilde { P } \\rightarrow P$"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\tilde { P } \\rightarrow P$"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$P \\to \\tilde { P }$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$P \\to \\tilde { P }$"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$P \\to \\tilde { P }$"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_008::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$P \\to \\tilde { P }$"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

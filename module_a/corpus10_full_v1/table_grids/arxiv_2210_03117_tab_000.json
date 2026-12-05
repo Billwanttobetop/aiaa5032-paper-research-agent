@@ -1,0 +1,504 @@
+{
+  "table_id": "arxiv_2210_03117::tab_000",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 1",
+  "location": {
+    "pdf_page": 6,
+    "bbox": [
+      50.18,
+      71.28,
+      285.19,
+      140.18
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Method</td><td>Base Acc.</td><td>Novel Acc.</td><td>HM</td><td>GFLOPS</td></tr><tr><td>1: MaPLe shallow (J = 1)</td><td>80.10</td><td>73.52</td><td>76.67</td><td>167.1</td></tr><tr><td>2: Deep vision prompting</td><td>80.24</td><td>73.43</td><td>76.68</td><td>18.0</td></tr><tr><td>3: Deep language prompting</td><td>81.72</td><td>73.81</td><td>77.56</td><td>166.8</td></tr><tr><td>4: Independent V-L prompting</td><td>82.15</td><td>74.07</td><td>77.90</td><td>167.0</td></tr><tr><td>5: MaPLe (Ours)</td><td>82.28</td><td>75.14</td><td>78.55</td><td>167.0</td></tr></tbody></table>",
+  "caption": "Table 1. Comparison of MaPLe with different prompting designs in base-to-novel generalization. Results are averaged over 11 datasets. HM refers to harmonic mean.",
+  "caption_element_id": "arxiv_2210_03117::el_0072",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0012"
+  ],
+  "num_rows": 6,
+  "num_cols": 5,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base Acc.",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel Acc.",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "GFLOPS",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1: MaPLe shallow (J = 1)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1: MaPLe shallow (J = 1)"
+      ],
+      "col_header_path": [
+        "Base Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.52",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1: MaPLe shallow (J = 1)"
+      ],
+      "col_header_path": [
+        "Novel Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1: MaPLe shallow (J = 1)"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "167.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1: MaPLe shallow (J = 1)"
+      ],
+      "col_header_path": [
+        "GFLOPS"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2: Deep vision prompting",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.24",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2: Deep vision prompting"
+      ],
+      "col_header_path": [
+        "Base Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2: Deep vision prompting"
+      ],
+      "col_header_path": [
+        "Novel Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.68",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2: Deep vision prompting"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "18.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2: Deep vision prompting"
+      ],
+      "col_header_path": [
+        "GFLOPS"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3: Deep language prompting",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "3: Deep language prompting"
+      ],
+      "col_header_path": [
+        "Base Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.81",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "3: Deep language prompting"
+      ],
+      "col_header_path": [
+        "Novel Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.56",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "3: Deep language prompting"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "166.8",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "3: Deep language prompting"
+      ],
+      "col_header_path": [
+        "GFLOPS"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4: Independent V-L prompting",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.15",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4: Independent V-L prompting"
+      ],
+      "col_header_path": [
+        "Base Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4: Independent V-L prompting"
+      ],
+      "col_header_path": [
+        "Novel Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.90",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4: Independent V-L prompting"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "167.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4: Independent V-L prompting"
+      ],
+      "col_header_path": [
+        "GFLOPS"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "5: MaPLe (Ours)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "5: MaPLe (Ours)"
+      ],
+      "col_header_path": [
+        "Base Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "5: MaPLe (Ours)"
+      ],
+      "col_header_path": [
+        "Novel Acc."
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "5: MaPLe (Ours)"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_000::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "167.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "5: MaPLe (Ours)"
+      ],
+      "col_header_path": [
+        "GFLOPS"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

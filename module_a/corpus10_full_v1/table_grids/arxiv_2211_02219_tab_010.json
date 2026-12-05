@@ -1,0 +1,406 @@
+{
+  "table_id": "arxiv_2211_02219::tab_010",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": "Table 11",
+  "location": {
+    "pdf_page": 11,
+    "bbox": [
+      54.47,
+      87.91,
+      290.7,
+      292.25
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Dataset</td><td>Method</td><td># Token</td><td>Base Novel HM</td></tr><tr><td rowspan=\"3\">Caltech101</td><td>CoOp</td><td>41660</td><td>93.78 86.17 89.8194.00 87.37 90.5693.22 87.08 90.05</td></tr><tr><td>CoOp + SubPT</td><td>41660</td><td>94.34 89.34 91.7794.35 89.27 91.7494.25 89.85 92.00</td></tr><tr><td>CoOp + SubPT + NFL</td><td>41660</td><td>94.79 91.48 93.1194.77 92.10 93.4294.77 91.34 93.02</td></tr><tr><td rowspan=\"3\">Food 101</td><td>CoOp</td><td>41660</td><td>76.82 75.42 76.1178.59 77.86 78.2274.77 75.05 74.91</td></tr><tr><td>CoOp + SubPT</td><td>41660</td><td>79.69 79.44 79.5680.76 80.85 80.8079.20 80.43 79.81</td></tr><tr><td>CoOp + SubPT + NFL</td><td>41660</td><td>79.47 83.47 81.4282.20 84.14 83.1680.33 83.16 81.72</td></tr></tbody></table>",
+  "caption": "TABLE XI ABLATION STUDY ON TOKEN NUMBER IN TERMS OF BASE-TO-NOVEL GENERALIZATION. TABLE XII",
+  "caption_element_id": "arxiv_2211_02219::el_0146",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2211_02219::chk_0024"
+  ],
+  "num_rows": 7,
+  "num_cols": 4,
+  "header_row_count": 1,
+  "stub_col_count": 2,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Dataset",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "# Token",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base Novel HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 3,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41660",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101",
+        "CoOp"
+      ],
+      "col_header_path": [
+        "# Token"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.78 86.17 89.8194.00 87.37 90.5693.22 87.08 90.05",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101",
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Base Novel HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp + SubPT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41660",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101",
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "# Token"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.34 89.34 91.7794.35 89.27 91.7494.25 89.85 92.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101",
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "Base Novel HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp + SubPT + NFL",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41660",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101",
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "# Token"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.79 91.48 93.1194.77 92.10 93.4294.77 91.34 93.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101",
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "Base Novel HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 3,
+      "col_span": 1,
+      "text": "Food 101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41660",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101",
+        "CoOp"
+      ],
+      "col_header_path": [
+        "# Token"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.82 75.42 76.1178.59 77.86 78.2274.77 75.05 74.91",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101",
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Base Novel HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp + SubPT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41660",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101",
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "# Token"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.69 79.44 79.5680.76 80.85 80.8079.20 80.43 79.81",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101",
+        "CoOp + SubPT"
+      ],
+      "col_header_path": [
+        "Base Novel HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp + SubPT + NFL",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41660",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101",
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "# Token"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_010::r6c3",
+      "row": 6,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.47 83.47 81.4282.20 84.14 83.1680.33 83.16 81.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101",
+        "CoOp + SubPT + NFL"
+      ],
+      "col_header_path": [
+        "Base Novel HM"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

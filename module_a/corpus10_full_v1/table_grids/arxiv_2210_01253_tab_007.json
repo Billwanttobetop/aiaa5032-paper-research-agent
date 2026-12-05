@@ -1,0 +1,308 @@
+{
+  "table_id": "arxiv_2210_01253::tab_007",
+  "paper_id": "arxiv_2210_01253",
+  "display_label": "Table A4",
+  "location": {
+    "pdf_page": 19,
+    "bbox": [
+      131.58,
+      431.64,
+      479.2,
+      472.03
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Settings</td><td>CoOp</td><td>PLOT (N=1)</td><td>PLOT (N=2)</td><td>PLOT (N=4)</td><td>PLOT (N=8)</td></tr><tr><td>Training Time (s)</td><td>1.127</td><td>1.135</td><td>1.148</td><td>1.182</td><td>1.267</td></tr><tr><td>Inference Time (images/s)</td><td>719.1</td><td>714.4</td><td>690.7</td><td>653.0</td><td>519.8</td></tr></table>",
+  "caption": "Table A4: The training and inference time comparison.",
+  "caption_element_id": "arxiv_2210_01253::el_0138",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_01253::chk_0027"
+  ],
+  "num_rows": 3,
+  "num_cols": 6,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Settings",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PLOT (N=1)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PLOT (N=2)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PLOT (N=4)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r0c5",
+      "row": 0,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "PLOT (N=8)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Training Time (s)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1.127",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Training Time (s)"
+      ],
+      "col_header_path": [
+        "CoOp"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1.135",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Training Time (s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=1)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1.148",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Training Time (s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=2)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1.182",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Training Time (s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=4)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1.267",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Training Time (s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=8)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Inference Time (images/s)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "719.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Inference Time (images/s)"
+      ],
+      "col_header_path": [
+        "CoOp"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "714.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Inference Time (images/s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=1)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "690.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Inference Time (images/s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=2)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "653.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Inference Time (images/s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=4)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_007::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "519.8",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Inference Time (images/s)"
+      ],
+      "col_header_path": [
+        "PLOT (N=8)"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

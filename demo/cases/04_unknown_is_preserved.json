@@ -1,0 +1,336 @@
+{
+  "record_type": "historical live demonstration, never replayed as a new answer",
+  "recorded_at": "2026-12-05T14:45:17.356725+00:00",
+  "request": {
+    "question": {
+      "text": "Can CoOp Table 1 values 58.18 and 55.87 be directly compared?",
+      "kind": "result",
+      "pairs": [
+        [
+          "arxiv_2109_01134::tab_000::T1::res_0000",
+          "arxiv_2109_01134::tab_000::T1::res_0005"
+        ]
+      ]
+    },
+    "paper_ids": [
+      "arxiv_2109_01134"
+    ]
+  },
+  "summary": {
+    "name": "04_unknown_is_preserved",
+    "run_id": "2cc41092e4c4",
+    "status": "partial",
+    "stop": "no_progress",
+    "step_count": 10,
+    "modules": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "seconds": 0.063,
+    "searches": 3,
+    "comparison_rounds": 2,
+    "C_calls": 2,
+    "B_calls": 3,
+    "labels": [
+      "unknown"
+    ],
+    "coverage": null,
+    "same_run": true
+  },
+  "trace": [
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "启动任务与调度工具",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.start",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "question": {
+          "text": "Can CoOp Table 1 values 58.18 and 55.87 be directly compared?",
+          "kind": "result",
+          "pairs": [
+            [
+              "arxiv_2109_01134::tab_000::T1::res_0000",
+              "arxiv_2109_01134::tab_000::T1::res_0005"
+            ]
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ]
+      },
+      "outputs": {
+        "purpose": "启动编排，依次调用实际需要的模块"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "380 条原文记录",
+      "ms": 3.435,
+      "inputs": {
+        "paper_id": "arxiv_2109_01134"
+      },
+      "outputs": {
+        "row_count": 238,
+        "evidence_count": 380,
+        "source_version": "sha256:12970ca0d5d19aef15bcdd327a7af279c74ed07d4b924e44e6c01640c3dcb05c"
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 5",
+      "ms": 43.225,
+      "inputs": {
+        "question": "Can CoOp Table 1 values 58.18 and 55.87 be directly compared?",
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0005",
+          "arxiv_2109_01134::tab_004::T1::ev_cell_0001",
+          "arxiv_2109_01134::tab_004::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_001::T1::ev_cell_0000"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 5
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 0.118,
+      "inputs": {
+        "question": {
+          "text": "Can CoOp Table 1 values 58.18 and 55.87 be directly compared?",
+          "kind": "result",
+          "pairs": [
+            [
+              "arxiv_2109_01134::tab_000::T1::res_0000",
+              "arxiv_2109_01134::tab_000::T1::res_0005"
+            ]
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ],
+        "evidence_ids": [
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0005",
+          "arxiv_2109_01134::tab_004::T1::ev_cell_0001",
+          "arxiv_2109_01134::tab_004::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_001::T1::ev_cell_0000"
+        ],
+        "available_rows": 238
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": [
+          "arxiv_2109_01134::tab_000::T1::res_0000",
+          "arxiv_2109_01134::tab_000::T1::res_0005"
+        ]
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.031,
+      "inputs": {
+        "query": "Find dataset for arxiv_2109_01134::tab_000::T1::res_0000 and arxiv_2109_01134::tab_000::T1::res_0005 with source evidence.",
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ]
+      },
+      "outputs": {
+        "reason": "当前证据仍缺少回答或核验条件，按待查项补检",
+        "remaining_searches": 2
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 3",
+      "ms": 7.638,
+      "inputs": {
+        "question": "Find dataset for arxiv_2109_01134::tab_000::T1::res_0000 and arxiv_2109_01134::tab_000::T1::res_0005 with source evidence.",
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0010",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0015",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0005",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0060"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 3
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 0.108,
+      "inputs": {
+        "question": {
+          "text": "Can CoOp Table 1 values 58.18 and 55.87 be directly compared?",
+          "kind": "result",
+          "pairs": [
+            [
+              "arxiv_2109_01134::tab_000::T1::res_0000",
+              "arxiv_2109_01134::tab_000::T1::res_0005"
+            ]
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ],
+        "evidence_ids": [
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0005",
+          "arxiv_2109_01134::tab_004::T1::ev_cell_0001",
+          "arxiv_2109_01134::tab_004::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_001::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0010",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0015",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0060"
+        ],
+        "available_rows": 238
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": [
+          "arxiv_2109_01134::tab_000::T1::res_0000",
+          "arxiv_2109_01134::tab_000::T1::res_0005"
+        ]
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.047,
+      "inputs": {
+        "query": "Find dataset for arxiv_2109_01134::tab_000::T1::res_0000 and arxiv_2109_01134::tab_000::T1::res_0005 with source evidence.",
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ]
+      },
+      "outputs": {
+        "reason": "当前证据仍缺少回答或核验条件，按待查项补检",
+        "remaining_searches": 1
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 0",
+      "ms": 7.467,
+      "inputs": {
+        "question": "Find dataset for arxiv_2109_01134::tab_000::T1::res_0000 and arxiv_2109_01134::tab_000::T1::res_0005 with source evidence.",
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0000",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0010",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0015",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0005",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0060"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 0
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "整理答案并决定停止",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.finish",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "tool_steps": 8
+      },
+      "outputs": {
+        "stop_reason": "no_progress",
+        "budget": {
+          "searches": 3,
+          "rounds": 2
+        },
+        "elapsed_seconds": 0.063
+      }
+    }
+  ],
+  "comparison": null,
+  "coverage": null
+}

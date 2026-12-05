@@ -1,0 +1,331 @@
+{
+  "table_id": "arxiv_2211_02219::tab_008",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": "Table 9",
+  "location": {
+    "pdf_page": 10,
+    "bbox": [
+      341.5,
+      80.78,
+      533.66,
+      125.93
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td rowspan=\"2\">CoOp + NFL</td><td colspan=\"5\">number of novel category names in NFL</td></tr><tr><td>1</td><td>10</td><td>100</td><td>200</td><td>500</td></tr><tr><td>Caltech101</td><td>88.32</td><td>88.82</td><td>88.80</td><td>88.56</td><td>88.69</td></tr><tr><td>Food101</td><td>74.91</td><td>75.85</td><td>76.02</td><td>75.99</td><td>76.09</td></tr></table>",
+  "caption": "TABLE IX ABLATION STUDY ON THE NUMBER OF NOVEL CATEGORY NAMES IN NFL.",
+  "caption_element_id": "arxiv_2211_02219::el_0137",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2211_02219::chk_0023"
+  ],
+  "num_rows": 4,
+  "num_cols": 6,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "CoOp + NFL",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 5,
+      "text": "number of novel category names in NFL",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "100",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "200",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "500",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "1"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.82",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "10"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.80",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "100"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.56",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "200"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "88.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "500"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Food101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.91",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "1"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.85",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "10"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "100"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.99",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "200"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_008::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.09",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "number of novel category names in NFL",
+        "500"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

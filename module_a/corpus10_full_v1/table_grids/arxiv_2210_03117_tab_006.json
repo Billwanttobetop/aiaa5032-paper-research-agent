@@ -1,0 +1,278 @@
+{
+  "table_id": "arxiv_2210_03117::tab_006",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 7",
+  "location": {
+    "pdf_page": 11,
+    "bbox": [
+      309.06,
+      344.52,
+      543.46,
+      396.0
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Method Pro</td><td>mpt Depth (K)</td><td>V-tokens (P˜)</td><td>T-tokens (P)</td></tr><tr><td>Language prompting</td><td>12</td><td>0</td><td>4</td></tr><tr><td>Vision prompting</td><td>12</td><td>4</td><td>0</td></tr><tr><td>I-V-L prompting</td><td>12</td><td>2</td><td>2</td></tr></tbody></table>",
+  "caption": "Table 7. Hyper-parameter settings for deep prompting variants. I-V-L refers to independent V-L prompting. Here K represents the depth of prompts. Number of prompt tokens in vision and language branches are denoted as P˜ and P respectively.",
+  "caption_element_id": "arxiv_2210_03117::el_0117",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0019"
+  ],
+  "num_rows": 4,
+  "num_cols": 4,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method Pro",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "mpt Depth (K)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "V-tokens (P˜)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "T-tokens (P)",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Language prompting",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Language prompting"
+      ],
+      "col_header_path": [
+        "mpt Depth (K)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Language prompting"
+      ],
+      "col_header_path": [
+        "V-tokens (P˜)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Language prompting"
+      ],
+      "col_header_path": [
+        "T-tokens (P)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Vision prompting",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Vision prompting"
+      ],
+      "col_header_path": [
+        "mpt Depth (K)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Vision prompting"
+      ],
+      "col_header_path": [
+        "V-tokens (P˜)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Vision prompting"
+      ],
+      "col_header_path": [
+        "T-tokens (P)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "I-V-L prompting",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "12",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "I-V-L prompting"
+      ],
+      "col_header_path": [
+        "mpt Depth (K)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "I-V-L prompting"
+      ],
+      "col_header_path": [
+        "V-tokens (P˜)"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_006::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "I-V-L prompting"
+      ],
+      "col_header_path": [
+        "T-tokens (P)"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

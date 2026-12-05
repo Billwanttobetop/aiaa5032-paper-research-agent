@@ -1,0 +1,440 @@
+{
+  "table_id": "arxiv_2210_03117::tab_004",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 5",
+  "location": {
+    "pdf_page": 8,
+    "bbox": [
+      47.74,
+      71.28,
+      289.48,
+      153.65
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td rowspan=\"2\"></td><td rowspan=\"2\">Source</td><td colspan=\"3\">Target</td></tr><tr><td></td><td>ImageNet ImageNetV2 ImageNet-S ImageNet-A ImageNet-R</td><td></td></tr><tr><td>CLIP</td><td>66.73</td><td>60.83</td><td>46.15 47.77</td><td>73.96</td></tr><tr><td>CoOp</td><td>71.51</td><td>64.20</td><td>47.99 49.71</td><td>75.21</td></tr><tr><td> $\\mathrm { C o - C o O p }$ </td><td>71.02</td><td>64.07</td><td>48.75 50.63</td><td>76.18</td></tr><tr><td>MaPLe</td><td>70.72</td><td>64.07</td><td>49.15 50.90</td><td>76.98</td></tr></table>",
+  "caption": "Table 5. Comparison of MaPLe with existing approaches in domain generalization setting. MaPLe shows consistant improvements on all target datasets.",
+  "caption_element_id": "arxiv_2210_03117::el_0091",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0014"
+  ],
+  "num_rows": 6,
+  "num_cols": 5,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "Source",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 3,
+      "text": "Target",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet ImageNetV2 ImageNet-S ImageNet-A ImageNet-R",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Source"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "60.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "46.15 47.77",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Target",
+        "ImageNet ImageNetV2 ImageNet-S ImageNet-A ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.96",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CLIP"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Source"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.20",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "47.99 49.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "ImageNet ImageNetV2 ImageNet-S ImageNet-A ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathrm { C o - C o O p }$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\mathrm { C o - C o O p }$"
+      ],
+      "col_header_path": [
+        "Source"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\mathrm { C o - C o O p }$"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "48.75 50.63",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\mathrm { C o - C o O p }$"
+      ],
+      "col_header_path": [
+        "Target",
+        "ImageNet ImageNetV2 ImageNet-S ImageNet-A ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.18",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\mathrm { C o - C o O p }$"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Source"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.07",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "49.15 50.90",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "ImageNet ImageNetV2 ImageNet-S ImageNet-A ImageNet-R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_004::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.98",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

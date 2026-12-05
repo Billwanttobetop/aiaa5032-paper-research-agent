@@ -1,0 +1,539 @@
+{
+  "table_id": "arxiv_2210_03794::tab_003",
+  "paper_id": "arxiv_2210_03794",
+  "display_label": "Table 2",
+  "location": {
+    "pdf_page": 20,
+    "bbox": [
+      58.0,
+      217.42,
+      341.48,
+      307.61
+    ],
+    "page_width": 408.468,
+    "page_height": 617.684,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td colspan=5>Average Performance - Challenging †</td></tr><tr><td></td><td>CoOp</td><td>CLIP-Adapter</td><td>Tip-Adapter-F</td><td>SVL-Adapter</td></tr><tr><td>1-shot</td><td>28.5</td><td>27.8</td><td>34.7</td><td>35.6</td></tr><tr><td>2-shot</td><td>31.2</td><td>33.0</td><td>35.3</td><td>41.1</td></tr><tr><td>4-shot</td><td>32.7</td><td>35.9</td><td>37.5</td><td>46.7</td></tr><tr><td>8-shot</td><td>40.8</td><td>39.4</td><td>42.1</td><td>53.6</td></tr><tr><td>16-shot</td><td>46.3</td><td>44.8</td><td>48.3</td><td>57.6</td></tr></table>",
+  "caption": "Table 2: Top-1 Accuracy from Fig. 3 of the main paper, but in tabular format. (Top) Averaged across all 16 datasets with the corresponding zero-shot results for CLIP and our zero-shot SVL-Adapter\\* being 46.5% and 52.5% respectively. (Middle) Averaged across the “Standard\" datasets with the corresponding zero-shot results for CLIP and our zero-shot SVL-Adapter\\* being 58.4% and 63.1% respectively. (Bottom) Averaged across the “Challenging' datasets with the corresponding zero-shot results for CLIP and our zero-shot SVL-Adapter\\* being 26.7% and 34.8% respectively.",
+  "caption_element_id": "arxiv_2210_03794::el_0118",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03794::chk_0024"
+  ],
+  "num_rows": 7,
+  "num_cols": 5,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 5,
+      "text": "Average Performance - Challenging",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": [
+        "†"
+      ]
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CLIP-Adapter",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Tip-Adapter-F",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SVL-Adapter",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1-shot",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "28.5",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CoOp"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "27.8",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CLIP-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "34.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "Tip-Adapter-F"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "35.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "1-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "SVL-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2-shot",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "31.2",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CoOp"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "33.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CLIP-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "35.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "Tip-Adapter-F"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "2-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "SVL-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4-shot",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "32.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CoOp"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "35.9",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CLIP-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "37.5",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "Tip-Adapter-F"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "46.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "4-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "SVL-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8-shot",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "40.8",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "8-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CoOp"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "39.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "8-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CLIP-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "42.1",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "8-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "Tip-Adapter-F"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "53.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "8-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "SVL-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "16-shot",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "46.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "16-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CoOp"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "44.8",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "16-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "CLIP-Adapter"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r6c3",
+      "row": 6,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "48.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "16-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "Tip-Adapter-F"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03794::tab_003::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "57.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "16-shot"
+      ],
+      "col_header_path": [
+        "Average Performance - Challenging",
+        "SVL-Adapter"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

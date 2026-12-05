@@ -1,0 +1,4 @@
+# CPython 3.10–3.13; numerical stack has wheels for both team CI targets.
+scikit-learn==1.6.1
+numpy==2.2.6
+scipy==1.15.3

@@ -1,0 +1,109 @@
+{
+  "description": "Constructed interface fixture. Aster and Birch are fictional forecasting papers. All numbers, passages and page locations are demo data.",
+  "cards": [
+    {
+      "paper_id": "aster", "source_version": "demo-v1", "title": "Aster forecasting example",
+      "fields": {
+        "method": {"value": "linear projection", "evidence_ids": ["aster-method"]}
+      }
+    },
+    {
+      "paper_id": "birch", "source_version": "demo-v1", "title": "Birch forecasting example",
+      "fields": {
+        "method": {"value": "causal convolution", "evidence_ids": ["birch-method"]}
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "aster-method", "paper_id": "aster", "source_version": "demo-v1",
+      "page": 1, "type": "text", "location": "Methods, paragraph 1",
+      "chunk_id": "aster-method", "page_char_start": 0, "page_char_end": 63,
+      "text": "Aster uses a linear projection to forecast future temperatures."
+    },
+    {
+      "evidence_id": "birch-method", "paper_id": "birch", "source_version": "demo-v1",
+      "page": 1, "type": "text", "location": "Methods, paragraph 1",
+      "chunk_id": "birch-method", "page_char_start": 0, "page_char_end": 64,
+      "text": "Birch uses a causal convolution to forecast future temperatures."
+    },
+    {
+      "evidence_id": "aster-table", "paper_id": "aster", "source_version": "demo-v1",
+      "page": 2, "type": "table", "location": "Table 1, test column",
+      "column_header_path": ["WeatherDemo test", "MSE"], "row_headers": ["Aster, horizon 96"],
+      "text": "Aster on WeatherDemo v1, test split, univariate forecasting. At horizon 96, mean squared error (MSE) is 0.50. We average squared errors across all test targets. Lower is better."
+    },
+    {
+      "evidence_id": "birch-table", "paper_id": "birch", "source_version": "demo-v1",
+      "page": 2, "type": "table", "location": "Table 1, test column",
+      "column_header_path": ["WeatherDemo test", "MSE"], "row_headers": ["Birch, horizon 96", "Birch, horizon 192"],
+      "text": "Birch on WeatherDemo v1, test split, univariate forecasting. At horizon 96, mean squared error (MSE) is 0.45. At horizon 192 it is 0.56. We average squared errors across all test targets. Lower is better."
+    }
+  ],
+  "rows": [
+    {
+      "row_id": "aster-96", "paper_id": "aster", "source_version": "demo-v1", "method": "Aster",
+      "value": "0.50", "unit": "score", "direction": "lower", "evidence_ids": ["aster-table"],
+      "settings": {
+        "dataset": "WeatherDemo", "dataset_version": "v1", "split": "test",
+        "task": "forecasting", "metric": "MSE", "metric_definition": "mean squared error",
+        "aggregation": "all test targets", "horizon": 96, "input_features": "univariate"
+      }
+    },
+    {
+      "row_id": "birch-96", "paper_id": "birch", "source_version": "demo-v1", "method": "Birch",
+      "value": "0.45", "unit": "score", "direction": "lower", "evidence_ids": ["birch-table"],
+      "settings": {
+        "dataset": "WeatherDemo", "dataset_version": "v1", "split": "test",
+        "task": "forecasting", "metric": "MSE", "metric_definition": "mean squared error",
+        "aggregation": "all test targets", "horizon": 96, "input_features": "univariate"
+      }
+    },
+    {
+      "row_id": "birch-192", "paper_id": "birch", "source_version": "demo-v1", "method": "Birch",
+      "value": "0.56", "unit": "score", "direction": "lower", "evidence_ids": ["birch-table"],
+      "settings": {
+        "dataset": "WeatherDemo", "dataset_version": "v1", "split": "test",
+        "task": "forecasting", "metric": "MSE", "metric_definition": "mean squared error",
+        "aggregation": "all test targets", "horizon": 192, "input_features": "univariate"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "matched", "paper_ids": ["aster", "birch"],
+      "question": {
+        "text": "How does Birch's 96-step MSE compare with Aster's on the same split?",
+        "kind": "result", "pairs": [["aster-96", "birch-96"]],
+        "required_settings": ["horizon", "input_features"]
+      },
+      "hits": [
+        {"evidence_id": "aster-table", "score": 1.0},
+        {"evidence_id": "birch-table", "score": 1.0}
+      ]
+    },
+    {
+      "id": "mismatch", "paper_ids": ["aster", "birch"],
+      "question": {
+        "text": "Can we rank Aster at 96 steps against Birch at 192 steps?",
+        "kind": "result", "pairs": [["aster-96", "birch-192"]],
+        "required_settings": ["horizon", "input_features"]
+      },
+      "hits": [
+        {"evidence_id": "aster-table", "score": 1.0},
+        {"evidence_id": "birch-table", "score": 1.0}
+      ]
+    },
+    {
+      "id": "methods", "paper_ids": ["aster", "birch"],
+      "question": {
+        "text": "Which forecasting method does each paper use?",
+        "kind": "method", "fields": ["method"]
+      },
+      "hits": [
+        {"evidence_id": "aster-method", "score": 1.0},
+        {"evidence_id": "birch-method", "score": 1.0}
+      ]
+    }
+  ]
+}

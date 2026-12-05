@@ -1,0 +1,406 @@
+{
+  "table_id": "arxiv_2210_03117::tab_012",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 13",
+  "location": {
+    "pdf_page": 13,
+    "bbox": [
+      82.62,
+      574.2,
+      253.37,
+      651.02
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Method</td><td>Base</td><td>Novel</td><td>HM</td></tr><tr><td>Co-CoOp</td><td>80.47</td><td>71.69</td><td>75.83</td></tr><tr><td>Heavier Co-CoOp</td><td>80.14</td><td>72.02</td><td>75.86</td></tr><tr><td>MaPLe shallow (J = 1)</td><td>80.10</td><td>73.52</td><td>76.67</td></tr><tr><td>MaPLe† (J = 9)</td><td>82.29</td><td>74.34</td><td>78.11</td></tr><tr><td>MaPLe (J = 9)</td><td>82.28</td><td>75.14</td><td>78.55</td></tr></tbody></table>",
+  "caption": "Table 13. Comparison of MaPLe with a heavier Co-CoOp model. We retrain a heavier version of Co-CoOp which is comparable with MaPLe in terms of total parameter count. MaPLe† is a MaPLe version which utilizes a common V-L coupling function for all layers.",
+  "caption_element_id": "arxiv_2210_03117::el_0136",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0022"
+  ],
+  "num_rows": 6,
+  "num_cols": 4,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Novel",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.83",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Heavier Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Heavier Co-CoOp"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Heavier Co-CoOp"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.86",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Heavier Co-CoOp"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe shallow (J = 1)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe shallow (J = 1)"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "73.52",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe shallow (J = 1)"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.67",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe shallow (J = 1)"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe† (J = 9)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.29",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe† (J = 9)"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.34",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe† (J = 9)"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.11",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe† (J = 9)"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe (J = 9)",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "82.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe (J = 9)"
+      ],
+      "col_header_path": [
+        "Base"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe (J = 9)"
+      ],
+      "col_header_path": [
+        "Novel"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_012::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe (J = 9)"
+      ],
+      "col_header_path": [
+        "HM"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

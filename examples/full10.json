@@ -1,0 +1,55 @@
+{
+  "provider": "module_a_full10",
+  "description": "Offline integration cases for the bundled Module A corpus. Each hit is a manually chosen source ID for testing the handoff; score is null because no retrieval model ranked the passages.",
+  "cases": [
+    {
+      "id": "methods",
+      "paper_ids": ["arxiv_2109_01134", "arxiv_2205_14865"],
+      "question": {"text": "CoOp 与 ProGrad 如何训练提示？", "kind": "method", "fields": ["method"]},
+      "hits": [
+        {"evidence_id": "arxiv_2109_01134::ev_card_method_00", "score": null},
+        {"evidence_id": "arxiv_2109_01134::ev_card_method_01", "score": null},
+        {"evidence_id": "arxiv_2205_14865::ev_card_method_00", "score": null}
+      ]
+    },
+    {
+      "id": "base-new",
+      "paper_ids": ["arxiv_2205_14865"],
+      "question": {
+        "text": "ProGrad 表中 CLIP 的 Base 和 New 准确率能直接排名吗？",
+        "kind": "result",
+        "pairs": [["arxiv_2205_14865::tab_001::T1::res_0000", "arxiv_2205_14865::tab_001::T1::res_0001"]]
+      },
+      "hits": [
+        {"evidence_id": "arxiv_2205_14865::tab_001::T1::ev_cell_0000", "score": null},
+        {"evidence_id": "arxiv_2205_14865::tab_001::T1::ev_cell_0001", "score": null},
+        {"evidence_id": "arxiv_2205_14865::tab_001::T1::ev_caption", "score": null},
+        {"evidence_id": "arxiv_2205_14865::tab_001::T1::ev_shared_b0_q2", "score": null}
+      ]
+    },
+    {
+      "id": "needs-review",
+      "paper_ids": ["arxiv_2109_01134"],
+      "question": {
+        "text": "CoOp 表 1 中 58.18 和 55.87 是否能直接比较？",
+        "kind": "result",
+        "pairs": [["arxiv_2109_01134::tab_000::T1::res_0000", "arxiv_2109_01134::tab_000::T1::res_0005"]]
+      },
+      "hits": [
+        {"evidence_id": "arxiv_2109_01134::tab_000::T1::ev_cell_0000", "score": null},
+        {"evidence_id": "arxiv_2109_01134::tab_000::T1::ev_cell_0005", "score": null},
+        {"evidence_id": "arxiv_2109_01134::tab_000::T1::ev_caption", "score": null},
+        {"evidence_id": "arxiv_2109_01134::tab_000::T1::ev_shared_q2", "score": null},
+        {"evidence_id": "arxiv_2109_01134::tab_000::T1::ev_shared_q4", "score": null}
+      ]
+    },
+    {
+      "id": "caption",
+      "paper_ids": ["arxiv_2109_01134"],
+      "question": {"text": "CoOp 图 1 的图注说了什么？", "kind": "lookup"},
+      "hits": [
+        {"evidence_id": "arxiv_2109_01134::fig_000::ev_caption", "score": null}
+      ]
+    }
+  ]
+}

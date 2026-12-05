@@ -1,0 +1,659 @@
+{
+  "description": "Source-linked pilot. Table and figure cells were transcribed from two published PDFs; B hit order is fixed for replay.",
+  "purpose": "Development pilot with fixed A/B records and source-linked reference answers.",
+  "groups": [
+    {
+      "id": "ece",
+      "split": "dev",
+      "task": "result",
+      "question": {
+        "text": "For CIFAR-10 ResNet 110 in Table 1, how did temperature scaling change ECE?",
+        "kind": "result",
+        "pairs": [
+          [
+            "uncalibrated",
+            "temperature"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "title": "On Calibration of Modern Neural Networks",
+          "url": "https://proceedings.mlr.press/v70/guo17a.html",
+          "fields": {
+            "method": {
+              "value": "uses a single scalar parameter T > 0 for all classes",
+              "evidence_ids": [
+                "guo2017-method"
+              ]
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "guo-table",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "page": 6,
+          "type": "table",
+          "location": "Table 1, CIFAR-10 / ResNet 110 row, uncalibrated and Temp. Scaling columns",
+          "text": "CIFAR-10 | ResNet 110 | Uncalibrated 4.6% | Temp. Scaling 0.83%. ECE (%), M = 15 bins.",
+          "cells": {
+            "uncalibrated": "4.6",
+            "temperature": "0.83"
+          },
+          "transcription": "Selected table cells with headers and caption, not contiguous prose.",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "guo-split",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "page": 7,
+          "type": "text",
+          "location": "Section 5, Datasets, item 4",
+          "text": "45,000/5,000/10,000 images for train/validation/test.",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "guo-ece",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "page": 3,
+          "type": "text",
+          "location": "Section 2, equation 3 (transcription)",
+          "text": "ECE is a bin-size-weighted mean of the absolute difference between accuracy and confidence within each bin.",
+          "transcription": "Paraphrase of the formula.",
+          "score": 1.0
+        }
+      ],
+      "rows": [
+        {
+          "row_id": "uncalibrated",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "method": "Uncalibrated ResNet 110",
+          "value": "4.6",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "CIFAR-10",
+            "dataset_version": "Krizhevsky 2009 CIFAR-10",
+            "split": "test, 10000 images",
+            "task": "image classification calibration",
+            "metric": "ECE",
+            "metric_definition": "expected calibration error in 15 bins",
+            "aggregation": "bin-size-weighted absolute calibration gap",
+            "backbone": "ResNet 110"
+          },
+          "evidence_ids": [
+            "guo-table",
+            "guo-split",
+            "guo-ece"
+          ]
+        },
+        {
+          "row_id": "temperature",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "method": "Temperature-scaled ResNet 110",
+          "value": "0.83",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "CIFAR-10",
+            "dataset_version": "Krizhevsky 2009 CIFAR-10",
+            "split": "test, 10000 images",
+            "task": "image classification calibration",
+            "metric": "ECE",
+            "metric_definition": "expected calibration error in 15 bins",
+            "aggregation": "bin-size-weighted absolute calibration gap",
+            "backbone": "ResNet 110"
+          },
+          "evidence_ids": [
+            "guo-table",
+            "guo-split",
+            "guo-ece"
+          ]
+        }
+      ],
+      "gold": {
+        "items": [
+          {
+            "id": "delta",
+            "description": "ECE falls by 3.77 percentage points, approximately 81.96% relative to the uncalibrated result.",
+            "evidence_ids": [
+              "guo-table"
+            ]
+          }
+        ],
+        "pairs": [
+          {
+            "baseline": "uncalibrated",
+            "candidate": "temperature",
+            "label": "matched",
+            "absolute": "-3.77",
+            "relative_percent": "-81.96",
+            "unit": "percentage points",
+            "places": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "footnote",
+      "split": "dev",
+      "task": "result",
+      "question": {
+        "text": "Can Figure 4’s 7.82% single-crop and starred 4.82% ensemble top-5 errors be ranked under the same evaluation settings?",
+        "kind": "result",
+        "pairs": [
+          [
+            "bn-single",
+            "bn-ensemble"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "url": "https://proceedings.mlr.press/v37/ioffe15.html",
+          "fields": {
+            "method": {
+              "value": "performing the normalization for each training mini-batch",
+              "evidence_ids": [
+                "ioffe2015-method"
+              ]
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "bn-figure",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "page": 8,
+          "type": "figure",
+          "location": "Figure 4, single-crop and ensemble rows, Top-5 error column and starred footnote",
+          "text": "BN-Inception single crop | 7.82%. BN-Inception ensemble | 4.82%*. Single-crop score is on the validation set, starred ensemble score is on the test server.",
+          "cells": {
+            "bn-single": "7.82",
+            "bn-ensemble": "4.82"
+          },
+          "transcription": "Selected printed values plus paraphrase of figure footnote.",
+          "score": 1.0
+        }
+      ],
+      "rows": [
+        {
+          "row_id": "bn-single",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "method": "BN-Inception single crop",
+          "value": "7.82",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "ImageNet",
+            "dataset_version": null,
+            "task": "image classification",
+            "metric": "top-5 error",
+            "metric_definition": "true class absent from top five predictions",
+            "aggregation": "fraction of images",
+            "resolution": "224",
+            "split": "validation",
+            "crops": "1",
+            "models": "1"
+          },
+          "evidence_ids": [
+            "bn-figure"
+          ]
+        },
+        {
+          "row_id": "bn-ensemble",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "method": "BN-Inception ensemble",
+          "value": "4.82",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "ImageNet",
+            "dataset_version": null,
+            "task": "image classification",
+            "metric": "top-5 error",
+            "metric_definition": "true class absent from top five predictions",
+            "aggregation": "fraction of images",
+            "resolution": "224",
+            "split": "test server",
+            "crops": "144",
+            "models": "6"
+          },
+          "evidence_ids": [
+            "bn-figure"
+          ]
+        }
+      ],
+      "gold": {
+        "items": [
+          {
+            "id": "split",
+            "description": "Single-crop validation and starred ensemble test-server results use different splits.",
+            "evidence_ids": [
+              "bn-figure"
+            ]
+          }
+        ],
+        "pairs": [
+          {
+            "baseline": "bn-single",
+            "candidate": "bn-ensemble",
+            "label": "mismatched"
+          }
+        ]
+      }
+    },
+    {
+      "id": "methods",
+      "split": "dev",
+      "task": "method",
+      "question": {
+        "text": "How do temperature scaling and batch normalization operate?",
+        "kind": "method",
+        "fields": [
+          "method"
+        ]
+      },
+      "cards": [
+        {
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "title": "On Calibration of Modern Neural Networks",
+          "url": "https://proceedings.mlr.press/v70/guo17a.html",
+          "fields": {
+            "method": {
+              "value": "uses a single scalar parameter T > 0 for all classes",
+              "evidence_ids": [
+                "guo2017-method"
+              ]
+            }
+          }
+        },
+        {
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "url": "https://proceedings.mlr.press/v37/ioffe15.html",
+          "fields": {
+            "method": {
+              "value": "performing the normalization for each training mini-batch",
+              "evidence_ids": [
+                "ioffe2015-method"
+              ]
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "guo2017-method",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "page": 6,
+          "type": "text",
+          "location": "Section 4, Temperature scaling",
+          "text": "Temperature scaling, the simplest extension of Platt scaling, uses a single scalar parameter T > 0 for all classes.",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "ioffe2015-method",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "page": 1,
+          "type": "text",
+          "location": "Abstract",
+          "text": "Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch.",
+          "score": 1.0
+        }
+      ],
+      "rows": [
+        {
+          "row_id": "uncalibrated",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "method": "Uncalibrated ResNet 110",
+          "value": "4.6",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "CIFAR-10",
+            "dataset_version": "Krizhevsky 2009 CIFAR-10",
+            "split": "test, 10000 images",
+            "task": "image classification calibration",
+            "metric": "ECE",
+            "metric_definition": "expected calibration error in 15 bins",
+            "aggregation": "bin-size-weighted absolute calibration gap",
+            "backbone": "ResNet 110"
+          },
+          "evidence_ids": [
+            "guo-table",
+            "guo-split",
+            "guo-ece"
+          ]
+        },
+        {
+          "row_id": "temperature",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "method": "Temperature-scaled ResNet 110",
+          "value": "0.83",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "CIFAR-10",
+            "dataset_version": "Krizhevsky 2009 CIFAR-10",
+            "split": "test, 10000 images",
+            "task": "image classification calibration",
+            "metric": "ECE",
+            "metric_definition": "expected calibration error in 15 bins",
+            "aggregation": "bin-size-weighted absolute calibration gap",
+            "backbone": "ResNet 110"
+          },
+          "evidence_ids": [
+            "guo-table",
+            "guo-split",
+            "guo-ece"
+          ]
+        },
+        {
+          "row_id": "bn-single",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "method": "BN-Inception single crop",
+          "value": "7.82",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "ImageNet",
+            "dataset_version": null,
+            "task": "image classification",
+            "metric": "top-5 error",
+            "metric_definition": "true class absent from top five predictions",
+            "aggregation": "fraction of images",
+            "resolution": "224",
+            "split": "validation",
+            "crops": "1",
+            "models": "1"
+          },
+          "evidence_ids": [
+            "bn-figure"
+          ]
+        },
+        {
+          "row_id": "bn-ensemble",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "method": "BN-Inception ensemble",
+          "value": "4.82",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "ImageNet",
+            "dataset_version": null,
+            "task": "image classification",
+            "metric": "top-5 error",
+            "metric_definition": "true class absent from top five predictions",
+            "aggregation": "fraction of images",
+            "resolution": "224",
+            "split": "test server",
+            "crops": "144",
+            "models": "6"
+          },
+          "evidence_ids": [
+            "bn-figure"
+          ]
+        }
+      ],
+      "gold": {
+        "items": [
+          {
+            "id": "guo",
+            "description": "Temperature scaling uses one shared scalar for all classes.",
+            "evidence_ids": [
+              "guo2017-method"
+            ]
+          },
+          {
+            "id": "bn",
+            "description": "Batch normalization computes normalization statistics on training mini-batches.",
+            "evidence_ids": [
+              "ioffe2015-method"
+            ]
+          }
+        ],
+        "pairs": []
+      }
+    },
+    {
+      "id": "cross",
+      "split": "dev",
+      "task": "result",
+      "question": {
+        "text": "Can the calibrated CIFAR-10 result be ranked against the single-crop ImageNet result?",
+        "kind": "result",
+        "pairs": [
+          [
+            "temperature",
+            "bn-single"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "title": "On Calibration of Modern Neural Networks",
+          "url": "https://proceedings.mlr.press/v70/guo17a.html",
+          "fields": {
+            "method": {
+              "value": "uses a single scalar parameter T > 0 for all classes",
+              "evidence_ids": [
+                "guo2017-method"
+              ]
+            }
+          }
+        },
+        {
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "url": "https://proceedings.mlr.press/v37/ioffe15.html",
+          "fields": {
+            "method": {
+              "value": "performing the normalization for each training mini-batch",
+              "evidence_ids": [
+                "ioffe2015-method"
+              ]
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "guo-table",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "page": 6,
+          "type": "table",
+          "location": "Table 1, CIFAR-10 / ResNet 110 row, uncalibrated and Temp. Scaling columns",
+          "text": "CIFAR-10 | ResNet 110 | Uncalibrated 4.6% | Temp. Scaling 0.83%. ECE (%), M = 15 bins.",
+          "cells": {
+            "uncalibrated": "4.6",
+            "temperature": "0.83"
+          },
+          "transcription": "Selected table cells with headers and caption, not contiguous prose.",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "guo-split",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "page": 7,
+          "type": "text",
+          "location": "Section 5, Datasets, item 4",
+          "text": "45,000/5,000/10,000 images for train/validation/test.",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "guo-ece",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "page": 3,
+          "type": "text",
+          "location": "Section 2, equation 3 (transcription)",
+          "text": "ECE is a bin-size-weighted mean of the absolute difference between accuracy and confidence within each bin.",
+          "transcription": "Paraphrase of the formula.",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "bn-figure",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "page": 8,
+          "type": "figure",
+          "location": "Figure 4, single-crop and ensemble rows, Top-5 error column and starred footnote",
+          "text": "BN-Inception single crop | 7.82%. BN-Inception ensemble | 4.82%*. Single-crop score is on the validation set, starred ensemble score is on the test server.",
+          "cells": {
+            "bn-single": "7.82",
+            "bn-ensemble": "4.82"
+          },
+          "transcription": "Selected printed values plus paraphrase of figure footnote.",
+          "score": 1.0
+        }
+      ],
+      "rows": [
+        {
+          "row_id": "uncalibrated",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "method": "Uncalibrated ResNet 110",
+          "value": "4.6",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "CIFAR-10",
+            "dataset_version": "Krizhevsky 2009 CIFAR-10",
+            "split": "test, 10000 images",
+            "task": "image classification calibration",
+            "metric": "ECE",
+            "metric_definition": "expected calibration error in 15 bins",
+            "aggregation": "bin-size-weighted absolute calibration gap",
+            "backbone": "ResNet 110"
+          },
+          "evidence_ids": [
+            "guo-table",
+            "guo-split",
+            "guo-ece"
+          ]
+        },
+        {
+          "row_id": "temperature",
+          "paper_id": "guo2017",
+          "source_version": "sha256:df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+          "method": "Temperature-scaled ResNet 110",
+          "value": "0.83",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "CIFAR-10",
+            "dataset_version": "Krizhevsky 2009 CIFAR-10",
+            "split": "test, 10000 images",
+            "task": "image classification calibration",
+            "metric": "ECE",
+            "metric_definition": "expected calibration error in 15 bins",
+            "aggregation": "bin-size-weighted absolute calibration gap",
+            "backbone": "ResNet 110"
+          },
+          "evidence_ids": [
+            "guo-table",
+            "guo-split",
+            "guo-ece"
+          ]
+        },
+        {
+          "row_id": "bn-single",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "method": "BN-Inception single crop",
+          "value": "7.82",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "ImageNet",
+            "dataset_version": null,
+            "task": "image classification",
+            "metric": "top-5 error",
+            "metric_definition": "true class absent from top five predictions",
+            "aggregation": "fraction of images",
+            "resolution": "224",
+            "split": "validation",
+            "crops": "1",
+            "models": "1"
+          },
+          "evidence_ids": [
+            "bn-figure"
+          ]
+        },
+        {
+          "row_id": "bn-ensemble",
+          "paper_id": "ioffe2015",
+          "source_version": "sha256:f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+          "method": "BN-Inception ensemble",
+          "value": "4.82",
+          "unit": "percent",
+          "direction": "lower",
+          "settings": {
+            "dataset": "ImageNet",
+            "dataset_version": null,
+            "task": "image classification",
+            "metric": "top-5 error",
+            "metric_definition": "true class absent from top five predictions",
+            "aggregation": "fraction of images",
+            "resolution": "224",
+            "split": "test server",
+            "crops": "144",
+            "models": "6"
+          },
+          "evidence_ids": [
+            "bn-figure"
+          ]
+        }
+      ],
+      "gold": {
+        "items": [
+          {
+            "id": "metric",
+            "description": "The classification error and ECE are different metrics on different datasets.",
+            "evidence_ids": [
+              "guo-table",
+              "bn-figure"
+            ]
+          }
+        ],
+        "pairs": [
+          {
+            "baseline": "temperature",
+            "candidate": "bn-single",
+            "label": "mismatched"
+          }
+        ]
+      }
+    }
+  ]
+}

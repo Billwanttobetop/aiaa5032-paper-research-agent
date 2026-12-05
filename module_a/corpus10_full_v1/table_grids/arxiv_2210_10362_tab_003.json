@@ -1,0 +1,214 @@
+{
+  "table_id": "arxiv_2210_10362::tab_003",
+  "paper_id": "arxiv_2210_10362",
+  "display_label": "Table 4",
+  "location": {
+    "pdf_page": 9,
+    "bbox": [
+      71.43,
+      69.88,
+      286.92,
+      112.81
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Method</td><td>ImageNet</td><td>MSCOCO</td><td>VQAv2</td></tr><tr><td>Random sampling</td><td>75.28</td><td>57.78</td><td>33.01</td></tr><tr><td>BERTScore sampling</td><td>76.02</td><td>58.43</td><td>35.66</td></tr></tbody></table>",
+  "caption": "Table 4: Random sampling vs. BERTScore sampling for CPL over three tasks. On ImageNet, we measure the average accuracy across seen and unseen classes. On MSCOCO and VQAv2, we both use 1% instances for few-shot learning.",
+  "caption_element_id": "arxiv_2210_10362::el_0093",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_10362::chk_0015"
+  ],
+  "num_rows": 3,
+  "num_cols": 4,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MSCOCO",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "VQAv2",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Random sampling",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "75.28",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Random sampling"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "57.78",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Random sampling"
+      ],
+      "col_header_path": [
+        "MSCOCO"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "33.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Random sampling"
+      ],
+      "col_header_path": [
+        "VQAv2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "BERTScore sampling",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "BERTScore sampling"
+      ],
+      "col_header_path": [
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "58.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "BERTScore sampling"
+      ],
+      "col_header_path": [
+        "MSCOCO"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_10362::tab_003::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "35.66",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "BERTScore sampling"
+      ],
+      "col_header_path": [
+        "VQAv2"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

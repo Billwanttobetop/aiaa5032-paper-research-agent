@@ -1,0 +1,151 @@
+{
+  "table_id": "arxiv_2211_02219::tab_012",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": "Table XIII",
+  "location": {
+    "pdf_page": 11,
+    "bbox": [
+      314.57,
+      87.91,
+      559.37,
+      235.22
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Dataset</td><td>Method</td><td>Base Novel HM</td></tr><tr><td>Caltech101</td><td>CoOp CoOp + SubPT CoOp + SubPT + NFL (base) CoOp + SubPT + NFL (novel) CoOp + SubPT + NFL (whole) ProGrad [10]</td><td>94.00 87.37 90.5694.35 89.27 91.7495.09 89.12 92.0194.77 92.10 93.4294.88 90.36 92.5694.45 87.99 91.11</td></tr><tr><td>Food 101</td><td>CoOp CoOp + SubPT CoOp + SubPT + NFL (base) CoOp + SubPT + NFL (novel) CoOp + SubPT + NFL (whole) ProGrad [10]</td><td>78.59 77.86 78.2280.76 80.85 80.8082.35 82.15 82.2582.20 84.14 83.1682.22 83.56 82.8881.50 83.23 82.36</td></tr></tbody></table>",
+  "caption": "TABLE XIII ABLATION STUDY ON SPECIFIED CATEGORIES IN NFL. COLORED ROWS REFER TO THE DEFAULT SETTING IN MAIN EXPERIMENTS.",
+  "caption_element_id": "arxiv_2211_02219::el_0152",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2211_02219::chk_0025"
+  ],
+  "num_rows": 3,
+  "num_cols": 3,
+  "header_row_count": 3,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Dataset",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Base Novel HM",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp CoOp + SubPT CoOp + SubPT + NFL (base) CoOp + SubPT + NFL (novel) CoOp + SubPT + NFL (whole) ProGrad [10]",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.00 87.37 90.5694.35 89.27 91.7495.09 89.12 92.0194.77 92.10 93.4294.88 90.36 92.5694.45 87.99 91.11",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Food 101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp CoOp + SubPT CoOp + SubPT + NFL (base) CoOp + SubPT + NFL (novel) CoOp + SubPT + NFL (whole) ProGrad [10]",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_012::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.59 77.86 78.2280.76 80.85 80.8082.35 82.15 82.2582.20 84.14 83.1682.22 83.56 82.8881.50 83.23 82.36",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

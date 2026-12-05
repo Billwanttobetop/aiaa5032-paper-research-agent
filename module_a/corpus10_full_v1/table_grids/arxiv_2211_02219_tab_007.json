@@ -1,0 +1,378 @@
+{
+  "table_id": "arxiv_2211_02219::tab_007",
+  "paper_id": "arxiv_2211_02219",
+  "display_label": null,
+  "location": {
+    "pdf_page": 10,
+    "bbox": [
+      59.98,
+      282.74,
+      288.25,
+      328.68
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td rowspan=\"2\">CoOp + SubPT</td><td colspan=\"6\">subspace rank r</td></tr><tr><td>5</td><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td></tr><tr><td>Caltech101</td><td>90.22</td><td>90.39</td><td>90.26</td><td>90.39</td><td>90.55</td><td>90.51</td></tr><tr><td>Food 101</td><td>77.62</td><td>77.69</td><td>77.93</td><td>78.04</td><td>78.02</td><td>78.00</td></tr></table>",
+  "caption": "ABLATION STUDY ON THE SUBSPACE RANK r IN SubPT. BEST RESULTS ARE HIGHLIGHTED.",
+  "caption_element_id": "arxiv_2211_02219::el_0130",
+  "footnotes": [],
+  "referring_chunk_ids": [],
+  "num_rows": 4,
+  "num_cols": 7,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "CoOp + SubPT",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 6,
+      "text": "subspace rank r",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "5",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "15",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "20",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "25",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r1c6",
+      "row": 1,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "30",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.22",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "5"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "10"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.26",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "15"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "20"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "25"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "30"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Food 101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.62",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "5"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "10"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "77.93",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "15"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.04",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "20"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "25"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2211_02219::tab_007::r3c6",
+      "row": 3,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.00",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food 101"
+      ],
+      "col_header_path": [
+        "subspace rank r",
+        "30"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

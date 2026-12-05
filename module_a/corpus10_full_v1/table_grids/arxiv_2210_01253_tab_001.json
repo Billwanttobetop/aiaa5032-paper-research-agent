@@ -1,0 +1,1422 @@
+{
+  "table_id": "arxiv_2210_01253::tab_001",
+  "paper_id": "arxiv_2210_01253",
+  "display_label": "Table 3",
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      107.71,
+      392.83,
+      501.23,
+      547.27
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td>Dataset</td><td>Settings</td><td>1 shot</td><td>2 shots</td><td>4 shots</td><td>8 shots</td><td>16 shots</td></tr><tr><td rowspan=\"4\">Caltech101</td><td>N=1</td><td> $8 8 . 4 7 \\pm 1 . 1 5$ </td><td> $8 9 . 1 9 \\pm 0 . 3 9$ </td><td> $8 9 . 7 0 \\pm 0 . 3 8$ </td><td> $9 0 . 4 5 \\pm 0 . 2 4$ </td><td> $9 1 . 5 6 \\pm 0 . 1 4$ </td></tr><tr><td>N=2</td><td> $8 8 . 8 6 \\pm 0 . 5 1$ </td><td> $8 9 . 6 0 \\pm 0 . 1 0$ </td><td> $9 0 . 6 0 \\pm 0 . 1 7$ </td><td> $9 1 . 2 5 \\pm 0 . 6 5$ </td><td> $9 1 . 8 9 \\pm 0 . 3 6$ </td></tr><tr><td>N=4</td><td> $\\mathbf { 8 9 . 8 3 \\pm 0 . 3 3 }$ </td><td> $\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$ </td><td> $9 0 . 8 0 \\pm 0 . 2 0$ </td><td> $\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$ </td><td> $\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$ </td></tr><tr><td>N=8</td><td> $8 9 . 7 4 \\pm 0 . 3 0$ </td><td> $9 0 . 1 8 \\pm 0 . 4 6$ </td><td> $\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$ </td><td> $9 1 . 2 8 \\pm 0 . 2 8$ </td><td> $9 2 . 0 4 \\pm 0 . 2 9$ </td></tr><tr><td rowspan=\"4\">DTD</td><td>N=1</td><td> $4 3 . 9 1 \\pm 0 . 6 5$ </td><td> $4 8 . 2 1 \\pm 2 . 2 0$ </td><td> $5 3 . 6 9 \\pm 1 . 1 0$ </td><td> $5 8 . 9 0 \\pm 0 . 1 9$ </td><td> $6 2 . 8 5 \\pm 0 . 7 4$ </td></tr><tr><td>N=2</td><td> $4 5 . 5 9 \\pm 2 . 4 6$ </td><td> $4 8 . 0 6 \\pm 1 . 9 2$ </td><td> $5 5 . 5 8 \\pm 1 . 7 1$ </td><td> $6 1 . 5 6 \\pm 0 . 1 7$ </td><td> $6 4 . 6 0 \\pm 0 . 9 2$ </td></tr><tr><td>N=4</td><td> $4 6 . 5 5 \\pm 2 . 6 2$ </td><td> $5 1 . 2 4 \\pm 1 . 9 5$ </td><td> $\\mathbf { 5 6 . 0 3 \\pm 0 . 4 3 }$ </td><td> $6 1 . 7 0 \\pm 0 . 3 5$ </td><td> $\\mathbf { 6 5 . 6 0 \\pm 0 . 8 2 }$ </td></tr><tr><td>N=8</td><td> $\\mathbf { 4 6 . 8 9 \\pm 1 . 9 4 }$ </td><td> $\\mathbf { 5 1 . 8 7 \\pm 2 . 0 6 }$ </td><td> $5 4 . 4 5 \\pm 0 . 4 8$ </td><td> $\\mathbf { 6 2 . 2 0 \\pm 0 . 5 6 }$ </td><td> $6 5 . 2 5 \\pm 0 . 3 8$ </td></tr><tr><td rowspan=\"4\">FOOD101</td><td>N=1</td><td> $7 5 . 9 6 \\pm 0 . 4 8$ </td><td> $7 6 . 1 2 \\pm 0 . 5 9$ </td><td> $7 7 . 1 1 \\pm 0 . 4 1$ </td><td> $7 6 . 5 6 \\pm 0 . 6 9$ </td><td> $7 7 . 4 3 \\pm 0 . 8 0$ </td></tr><tr><td>N=2</td><td> $7 7 . 1 2 \\pm 0 . 4 9$ </td><td> $7 6 . 8 9 \\pm 0 . 2 3$ </td><td> $7 6 . 1 6 \\pm 0 . 5 2$ </td><td> $7 5 . 2 3 \\pm 0 . 6 9$ </td><td> $7 6 . 8 1 \\pm 0 . 5 0$ </td></tr><tr><td>N=4</td><td> $7 7 . 7 4 \\pm 0 . 4 7$ </td><td> $7 7 . 7 0 \\pm 0 . 0 2$ </td><td> $7 7 . 2 1 \\pm 0 . 4 3$ </td><td> $7 5 . 3 1 \\pm 0 . 3 0$ </td><td> $7 7 . 0 9 \\pm 0 . 1 8$ </td></tr><tr><td>N=8</td><td> $\\mathbf { 7 8 . 0 5 \\pm 0 . 1 5 }$ </td><td> $\\mathbf { 7 8 . 1 9 \\pm 0 . 0 7 }$ </td><td> $\\mathbf { 7 8 . 1 2 \\pm 0 . 1 7 }$ </td><td> $\\mathbf { 7 6 . 6 3 \\pm 0 . 2 2 }$ </td><td> $\\mathbf { 7 7 . 4 8 \\pm 0 . 1 2 }$ </td></tr></table>",
+  "caption": "Table 3: Parameter analysis for the number of prompts",
+  "caption_element_id": "arxiv_2210_01253::el_0068",
+  "footnotes": [
+    "Domain generalization The robustness also plays a critical role in model applications since the real-world environment may have large domain shifts with the training data. Therefore, we conducted a robustness evaluation to investigate the transferability"
+  ],
+  "referring_chunk_ids": [
+    "arxiv_2210_01253::chk_0013"
+  ],
+  "num_rows": 13,
+  "num_cols": 7,
+  "header_row_count": 5,
+  "stub_col_count": 3,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Dataset",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Settings",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1 shot",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2 shots",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4 shots",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r0c5",
+      "row": 0,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8 shots",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r0c6",
+      "row": 0,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "16 shots",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 4,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=1",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$8 8 . 4 7 \\pm 1 . 1 5$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$8 9 . 1 9 \\pm 0 . 3 9$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$8 9 . 7 0 \\pm 0 . 3 8$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 0 . 4 5 \\pm 0 . 2 4$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r1c6",
+      "row": 1,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 1 . 5 6 \\pm 0 . 1 4$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=2",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$8 8 . 8 6 \\pm 0 . 5 1$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$8 9 . 6 0 \\pm 0 . 1 0$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 0 . 6 0 \\pm 0 . 1 7$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 1 . 2 5 \\pm 0 . 6 5$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 1 . 8 9 \\pm 0 . 3 6$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=4",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 8 9 . 8 3 \\pm 0 . 3 3 }$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 0 . 8 0 \\pm 0 . 2 0$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r3c6",
+      "row": 3,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=8",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$8 9 . 7 4 \\pm 0 . 3 0$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 0 . 1 8 \\pm 0 . 4 6$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 1 . 2 8 \\pm 0 . 2 8$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r4c6",
+      "row": 4,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$9 2 . 0 4 \\pm 0 . 2 9$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 4,
+      "col_span": 1,
+      "text": "DTD",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=1",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 3 . 9 1 \\pm 0 . 6 5$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 8 . 2 1 \\pm 2 . 2 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=1",
+        "$4 3 . 9 1 \\pm 0 . 6 5$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 3 . 6 9 \\pm 1 . 1 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=1",
+        "$4 3 . 9 1 \\pm 0 . 6 5$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 8 . 9 0 \\pm 0 . 1 9$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=1",
+        "$4 3 . 9 1 \\pm 0 . 6 5$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r5c6",
+      "row": 5,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 2 . 8 5 \\pm 0 . 7 4$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=1",
+        "$4 3 . 9 1 \\pm 0 . 6 5$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=2",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 5 . 5 9 \\pm 2 . 4 6$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r6c3",
+      "row": 6,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 8 . 0 6 \\pm 1 . 9 2$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=2",
+        "$4 5 . 5 9 \\pm 2 . 4 6$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 5 . 5 8 \\pm 1 . 7 1$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=2",
+        "$4 5 . 5 9 \\pm 2 . 4 6$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r6c5",
+      "row": 6,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 1 . 5 6 \\pm 0 . 1 7$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=2",
+        "$4 5 . 5 9 \\pm 2 . 4 6$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r6c6",
+      "row": 6,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 4 . 6 0 \\pm 0 . 9 2$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=2",
+        "$4 5 . 5 9 \\pm 2 . 4 6$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r7c1",
+      "row": 7,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=4",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r7c2",
+      "row": 7,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$4 6 . 5 5 \\pm 2 . 6 2$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r7c3",
+      "row": 7,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 1 . 2 4 \\pm 1 . 9 5$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=4",
+        "$4 6 . 5 5 \\pm 2 . 6 2$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r7c4",
+      "row": 7,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 5 6 . 0 3 \\pm 0 . 4 3 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=4",
+        "$4 6 . 5 5 \\pm 2 . 6 2$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r7c5",
+      "row": 7,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 1 . 7 0 \\pm 0 . 3 5$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=4",
+        "$4 6 . 5 5 \\pm 2 . 6 2$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r7c6",
+      "row": 7,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 6 5 . 6 0 \\pm 0 . 8 2 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=4",
+        "$4 6 . 5 5 \\pm 2 . 6 2$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=8",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r8c2",
+      "row": 8,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 4 6 . 8 9 \\pm 1 . 9 4 }$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r8c3",
+      "row": 8,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 5 1 . 8 7 \\pm 2 . 0 6 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=8",
+        "$\\mathbf { 4 6 . 8 9 \\pm 1 . 9 4 }$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r8c4",
+      "row": 8,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$5 4 . 4 5 \\pm 0 . 4 8$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=8",
+        "$\\mathbf { 4 6 . 8 9 \\pm 1 . 9 4 }$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r8c5",
+      "row": 8,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 6 2 . 2 0 \\pm 0 . 5 6 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=8",
+        "$\\mathbf { 4 6 . 8 9 \\pm 1 . 9 4 }$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r8c6",
+      "row": 8,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$6 5 . 2 5 \\pm 0 . 3 8$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD",
+        "N=8",
+        "$\\mathbf { 4 6 . 8 9 \\pm 1 . 9 4 }$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r9c0",
+      "row": 9,
+      "col": 0,
+      "row_span": 4,
+      "col_span": 1,
+      "text": "FOOD101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r9c1",
+      "row": 9,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=1",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r9c2",
+      "row": 9,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 5 . 9 6 \\pm 0 . 4 8$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r9c3",
+      "row": 9,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 6 . 1 2 \\pm 0 . 5 9$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=1",
+        "$7 5 . 9 6 \\pm 0 . 4 8$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r9c4",
+      "row": 9,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 7 . 1 1 \\pm 0 . 4 1$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=1",
+        "$7 5 . 9 6 \\pm 0 . 4 8$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r9c5",
+      "row": 9,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 6 . 5 6 \\pm 0 . 6 9$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=1",
+        "$7 5 . 9 6 \\pm 0 . 4 8$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r9c6",
+      "row": 9,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 7 . 4 3 \\pm 0 . 8 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=1",
+        "$7 5 . 9 6 \\pm 0 . 4 8$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r10c1",
+      "row": 10,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=2",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r10c2",
+      "row": 10,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 7 . 1 2 \\pm 0 . 4 9$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r10c3",
+      "row": 10,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 6 . 8 9 \\pm 0 . 2 3$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=2",
+        "$7 7 . 1 2 \\pm 0 . 4 9$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r10c4",
+      "row": 10,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 6 . 1 6 \\pm 0 . 5 2$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=2",
+        "$7 7 . 1 2 \\pm 0 . 4 9$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r10c5",
+      "row": 10,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 5 . 2 3 \\pm 0 . 6 9$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=2",
+        "$7 7 . 1 2 \\pm 0 . 4 9$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r10c6",
+      "row": 10,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 6 . 8 1 \\pm 0 . 5 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=2",
+        "$7 7 . 1 2 \\pm 0 . 4 9$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r11c1",
+      "row": 11,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=4",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r11c2",
+      "row": 11,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 7 . 7 4 \\pm 0 . 4 7$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r11c3",
+      "row": 11,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 7 . 7 0 \\pm 0 . 0 2$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=4",
+        "$7 7 . 7 4 \\pm 0 . 4 7$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r11c4",
+      "row": 11,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 7 . 2 1 \\pm 0 . 4 3$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=4",
+        "$7 7 . 7 4 \\pm 0 . 4 7$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r11c5",
+      "row": 11,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 5 . 3 1 \\pm 0 . 3 0$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=4",
+        "$7 7 . 7 4 \\pm 0 . 4 7$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r11c6",
+      "row": 11,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$7 7 . 0 9 \\pm 0 . 1 8$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=4",
+        "$7 7 . 7 4 \\pm 0 . 4 7$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r12c1",
+      "row": 12,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N=8",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r12c2",
+      "row": 12,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 7 8 . 0 5 \\pm 0 . 1 5 }$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r12c3",
+      "row": 12,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 7 8 . 1 9 \\pm 0 . 0 7 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=8",
+        "$\\mathbf { 7 8 . 0 5 \\pm 0 . 1 5 }$"
+      ],
+      "col_header_path": [
+        "2 shots",
+        "$8 9 . 1 9 \\pm 0 . 3 9$",
+        "$8 9 . 6 0 \\pm 0 . 1 0$",
+        "$\\mathbf { 9 0 . 6 7 \\pm 0 . 2 1 }$",
+        "$9 0 . 1 8 \\pm 0 . 4 6$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r12c4",
+      "row": 12,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 7 8 . 1 2 \\pm 0 . 1 7 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=8",
+        "$\\mathbf { 7 8 . 0 5 \\pm 0 . 1 5 }$"
+      ],
+      "col_header_path": [
+        "4 shots",
+        "$8 9 . 7 0 \\pm 0 . 3 8$",
+        "$9 0 . 6 0 \\pm 0 . 1 7$",
+        "$9 0 . 8 0 \\pm 0 . 2 0$",
+        "$\\mathbf { 9 1 . 0 2 \\pm 0 . 1 8 }$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r12c5",
+      "row": 12,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 7 6 . 6 3 \\pm 0 . 2 2 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=8",
+        "$\\mathbf { 7 8 . 0 5 \\pm 0 . 1 5 }$"
+      ],
+      "col_header_path": [
+        "8 shots",
+        "$9 0 . 4 5 \\pm 0 . 2 4$",
+        "$9 1 . 2 5 \\pm 0 . 6 5$",
+        "$\\mathbf { 9 1 . 5 4 \\pm 0 . 3 3 }$",
+        "$9 1 . 2 8 \\pm 0 . 2 8$"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_001::r12c6",
+      "row": 12,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathbf { 7 7 . 4 8 \\pm 0 . 1 2 }$",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FOOD101",
+        "N=8",
+        "$\\mathbf { 7 8 . 0 5 \\pm 0 . 1 5 }$"
+      ],
+      "col_header_path": [
+        "16 shots",
+        "$9 1 . 5 6 \\pm 0 . 1 4$",
+        "$9 1 . 8 9 \\pm 0 . 3 6$",
+        "$\\mathbf { 9 2 . 2 4 \\pm 0 . 3 8 }$",
+        "$9 2 . 0 4 \\pm 0 . 2 9$"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

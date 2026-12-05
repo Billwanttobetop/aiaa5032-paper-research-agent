@@ -1,0 +1,361 @@
+{
+  "table_id": "arxiv_2205_03340::tab_001",
+  "paper_id": "arxiv_2205_03340",
+  "display_label": "Table 2",
+  "location": {
+    "pdf_page": 8,
+    "bbox": [
+      47.74,
+      238.39,
+      288.25,
+      279.58
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td rowspan=\"2\">text bsz</td><td rowspan=\"2\"></td><td colspan=\"5\"># of training samples per class</td></tr><tr><td>1</td><td>2</td><td>4</td><td>8</td><td>16</td></tr><tr><td rowspan=\"2\">mini-batch prompts all prompts</td><td>1×</td><td>74.6</td><td>76.4</td><td>78.3</td><td>79.6</td><td>80.9</td></tr><tr><td>8×</td><td>74.4</td><td>76.3</td><td>78.3</td><td>79.7</td><td>81.0</td></tr></table>",
+  "caption": "Table 2. Sampling mini-batch prompts. We compare the sampling strategy with using all prompts on CIFAR-10 [21]. The “text bsz\" denotes the batch size of input texts to the text encoder in each training forward.",
+  "caption_element_id": "arxiv_2205_03340::el_0090",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2205_03340::chk_0014"
+  ],
+  "num_rows": 4,
+  "num_cols": 7,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "text bsz",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 5,
+      "text": "# of training samples per class",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r1c6",
+      "row": 1,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "16",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "mini-batch prompts all prompts",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1×",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "1"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "4"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.6",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "8"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "80.9",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "16"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8×",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "74.4",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "1"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "76.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "2"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "78.3",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "4"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "79.7",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "8"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2205_03340::tab_001::r3c6",
+      "row": 3,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "81.0",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "mini-batch prompts all prompts"
+      ],
+      "col_header_path": [
+        "# of training samples per class",
+        "16"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

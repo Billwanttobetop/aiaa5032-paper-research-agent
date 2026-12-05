@@ -1,0 +1,1368 @@
+{
+  "record_type": "historical live demonstration, never replayed as a new answer",
+  "recorded_at": "2026-12-05T14:45:17.356725+00:00",
+  "request": {
+    "attachments": [
+      "path:papers/arxiv_2109_01134.pdf",
+      "path:papers/arxiv_2205_14865.pdf"
+    ],
+    "question": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps."
+  },
+  "summary": {
+    "name": "02_seeded_research_feedback",
+    "run_id": "e8a68e459c01",
+    "status": "partial",
+    "stop": "budget",
+    "step_count": 57,
+    "modules": [
+      "D",
+      "A",
+      "辅助",
+      "B",
+      "C"
+    ],
+    "seconds": 17.85,
+    "searches": 4,
+    "comparison_rounds": 2,
+    "C_calls": 4,
+    "B_calls": 3,
+    "labels": [],
+    "coverage": {
+      "complete_papers": 2,
+      "target": 3,
+      "reviewed_papers": 4,
+      "needs_more": true,
+      "review_rounds": 2,
+      "model_calls": 4
+    },
+    "same_run": true
+  },
+  "trace": [
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "启动任务与调度工具",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.start",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "question": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps.",
+        "paper_ids": [
+          "arxiv_2109_01134"
+        ]
+      },
+      "outputs": {
+        "purpose": "启动编排，依次调用实际需要的模块"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取所选文件或笔记",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.load_selected",
+      "status": "ok",
+      "detail": "Learning to Prompt for Vision-Language Models",
+      "ms": 0.021,
+      "inputs": {
+        "path": "papers/arxiv_2109_01134.pdf",
+        "kind": "PDF"
+      },
+      "outputs": {
+        "paper_id": "arxiv_2109_01134",
+        "title": "Learning to Prompt for Vision-Language Models",
+        "kind": "PDF"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取所选文件或笔记",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.load_selected",
+      "status": "ok",
+      "detail": "Prompt-aligned Gradient for Prompt Tuning",
+      "ms": 0.016,
+      "inputs": {
+        "path": "papers/arxiv_2205_14865.pdf",
+        "kind": "PDF"
+      },
+      "outputs": {
+        "paper_id": "arxiv_2205_14865",
+        "title": "Prompt-aligned Gradient for Prompt Tuning",
+        "kind": "PDF"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "380 条原文记录",
+      "ms": 3.611,
+      "inputs": {
+        "paper_id": "arxiv_2109_01134"
+      },
+      "outputs": {
+        "title": "Learning to Prompt for Vision-Language Models",
+        "evidence_count": 380
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "885 条原文记录",
+      "ms": 32.857,
+      "inputs": {
+        "paper_id": "arxiv_2205_14865"
+      },
+      "outputs": {
+        "title": "Prompt-aligned Gradient for Prompt Tuning",
+        "evidence_count": 885
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "380 条原文记录",
+      "ms": 29.206,
+      "inputs": {
+        "paper_id": "arxiv_2109_01134"
+      },
+      "outputs": {
+        "title": "Learning to Prompt for Vision-Language Models",
+        "evidence_count": 380,
+        "scope": "full10",
+        "provider": "module_a_full10",
+        "row_count": 238
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "885 条原文记录",
+      "ms": 7.758,
+      "inputs": {
+        "paper_id": "arxiv_2205_14865"
+      },
+      "outputs": {
+        "title": "Prompt-aligned Gradient for Prompt Tuning",
+        "evidence_count": 885,
+        "scope": "full10",
+        "provider": "module_a_full10",
+        "row_count": 510
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断调研深度",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.decide_depth",
+      "status": "ok",
+      "detail": "",
+      "ms": 899.5,
+      "inputs": {
+        "query": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps."
+      },
+      "outputs": {
+        "depth": "deep",
+        "reason": "Requires comparing methods and identifying evidence gaps across prompt-gradient alignment and generalization literature ",
+        "search_query": "prompt tuning vision-language models gradient alignment generalization",
+        "sub_queries": [
+          "prompt tuning survey vision-language models",
+          "gradient-aligned prompt optimization methods",
+          "prompt tuning generalization benchmark evaluation"
+        ],
+        "decision_source": "model"
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "模型生成",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.generate",
+      "status": "ok",
+      "detail": "",
+      "ms": 899.139,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "eneralization\", \"sub_queries\": [\"prompt tuning survey vision-language models\", \"gradient-aligned prompt optimization methods\", \"prompt tuning generalization benchmark evaluation\"]}",
+        "usage": {
+          "prompt_tokens": 208,
+          "completion_tokens": 83,
+          "total_tokens": 291,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 208
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 531.216,
+      "inputs": {
+        "query": "prompt tuning vision-language models gradient alignment generalization",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 9,
+        "collected": 9
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 247.053,
+      "inputs": {
+        "url": "https://dl.acm.org/doi/abs/10.1109/TMM.2024.3521702?af=R"
+      },
+      "outputs": {
+        "characters": 15192,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.432,
+      "inputs": {
+        "paper_id": "research-5f0f5e30c32be7a0"
+      },
+      "outputs": {
+        "title": "Generalizable Prompt Learning via Gradient Constrained Sharpness-Aware Minimization",
+        "evidence_count": 4,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 291.793,
+      "inputs": {
+        "url": "https://www.computer.org/csdl/journal/tp/2026/01/11145877/29EWKjGKuOs"
+      },
+      "outputs": {
+        "characters": 4506,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "2 条原文记录",
+      "ms": 0.465,
+      "inputs": {
+        "paper_id": "research-9f5de47079bad676"
+      },
+      "outputs": {
+        "title": "Structure-Induced Gradient Regulation for Generalizable Vision-Language Models - IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "evidence_count": 2,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "380 条原文记录",
+      "ms": 15.793,
+      "inputs": {
+        "paper_id": "arxiv_2109_01134"
+      },
+      "outputs": {
+        "row_count": 238,
+        "evidence_count": 380,
+        "source_version": "sha256:12970ca0d5d19aef15bcdd327a7af279c74ed07d4b924e44e6c01640c3dcb05c"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "885 条原文记录",
+      "ms": 17.079,
+      "inputs": {
+        "paper_id": "arxiv_2205_14865"
+      },
+      "outputs": {
+        "row_count": 510,
+        "evidence_count": 885,
+        "source_version": "sha256:57339b4172a6bf7cfb2777c597bf576a38d04867d962ee3c7c883fa088cd9860"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.161,
+      "inputs": {
+        "paper_id": "research-5f0f5e30c32be7a0"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-5f0f5e30c32be7a0::text_1",
+          "research-5f0f5e30c32be7a0::text_2",
+          "research-5f0f5e30c32be7a0::text_3",
+          "research-5f0f5e30c32be7a0::text_4"
+        ]
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "2 条原文记录",
+      "ms": 0.164,
+      "inputs": {
+        "paper_id": "research-9f5de47079bad676"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-9f5de47079bad676::text_1",
+          "research-9f5de47079bad676::text_2"
+        ]
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 5",
+      "ms": 107.265,
+      "inputs": {
+        "question": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps.",
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_002::T1::ev_shared_b0_q3",
+          "arxiv_2109_01134::chk_0003",
+          "research-9f5de47079bad676::text_1",
+          "research-5f0f5e30c32be7a0::text_1",
+          "arxiv_2205_14865::ev_card_title_00"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 5
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 5996.568,
+      "inputs": {
+        "question": {
+          "text": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps.",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ],
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_002::T1::ev_shared_b0_q3",
+          "arxiv_2109_01134::chk_0003",
+          "research-9f5de47079bad676::text_1",
+          "research-5f0f5e30c32be7a0::text_1",
+          "arxiv_2205_14865::ev_card_title_00"
+        ],
+        "available_rows": 748
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 4011.907,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 8 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 6571,
+          "completion_tokens": 635,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 1980.894,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 4 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 412,
+          "completion_tokens": 319,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.255,
+      "inputs": {
+        "evidence_ids": [
+          "arxiv_2109_01134::ev_card_research_problem_00",
+          "arxiv_2109_01134::ev_card_research_problem_01",
+          "arxiv_2109_01134::ev_card_method_00",
+          "arxiv_2109_01134::ev_card_method_01",
+          "arxiv_2205_14865::ev_card_research_problem_00",
+          "arxiv_2205_14865::ev_card_method_00"
+        ]
+      },
+      "outputs": {
+        "reason": "C 指出字段缺原文支持；按 A 的结构化引用精确回查",
+        "remaining_rounds": 1
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.287,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_00",
+        "page": 1,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 2 页",
+      "ms": 0.288,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_01"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_01",
+        "page": 2,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.289,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_00",
+        "page": 1,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 2 页",
+      "ms": 0.293,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_01"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_01",
+        "page": 2,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.294,
+      "inputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_research_problem_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_research_problem_00",
+        "page": 1,
+        "paper_id": "arxiv_2205_14865"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.273,
+      "inputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_method_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_method_00",
+        "page": 1,
+        "paper_id": "arxiv_2205_14865"
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=ok",
+      "ms": 8060.256,
+      "inputs": {
+        "question": {
+          "text": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps.",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ],
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_002::T1::ev_shared_b0_q3",
+          "arxiv_2109_01134::chk_0003",
+          "research-9f5de47079bad676::text_1",
+          "research-5f0f5e30c32be7a0::text_1",
+          "arxiv_2205_14865::ev_card_title_00",
+          "arxiv_2109_01134::ev_card_research_problem_00",
+          "arxiv_2109_01134::ev_card_research_problem_01",
+          "arxiv_2109_01134::ev_card_method_00",
+          "arxiv_2109_01134::ev_card_method_01",
+          "arxiv_2205_14865::ev_card_research_problem_00",
+          "arxiv_2205_14865::ev_card_method_00"
+        ],
+        "available_rows": 748
+      },
+      "outputs": {
+        "comparison_status": "ok",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 3002.575,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 8 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 7520,
+          "completion_tokens": 659,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 5050.629,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 8 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 813,
+          "completion_tokens": 694,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "D.check_coverage",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.check_coverage",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.688,
+      "inputs": {
+        "reviewed": 4,
+        "comparison_status": "ok"
+      },
+      "outputs": {
+        "complete_papers": 4,
+        "target": 3,
+        "reviewed_papers": 4,
+        "needs_more": false,
+        "review_rounds": 1,
+        "model_calls": 4,
+        "reason": "Evidence coverage is sufficient"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "开启相关检索分支",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.branch",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.566,
+      "inputs": {
+        "query": "prompt tuning survey vision-language models"
+      },
+      "outputs": {
+        "reason": "按调研计划扩展一个相关角度",
+        "remaining_queries": 2
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 467.637,
+      "inputs": {
+        "query": "prompt tuning survey vision-language models",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 8,
+        "collected": 17
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "380 条原文记录",
+      "ms": 10.561,
+      "inputs": {
+        "paper_id": "arxiv_2109_01134"
+      },
+      "outputs": {
+        "row_count": 238,
+        "evidence_count": 380,
+        "source_version": "sha256:12970ca0d5d19aef15bcdd327a7af279c74ed07d4b924e44e6c01640c3dcb05c"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "885 条原文记录",
+      "ms": 67.803,
+      "inputs": {
+        "paper_id": "arxiv_2205_14865"
+      },
+      "outputs": {
+        "row_count": 510,
+        "evidence_count": 885,
+        "source_version": "sha256:57339b4172a6bf7cfb2777c597bf576a38d04867d962ee3c7c883fa088cd9860"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.207,
+      "inputs": {
+        "paper_id": "research-5f0f5e30c32be7a0"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-5f0f5e30c32be7a0::text_1",
+          "research-5f0f5e30c32be7a0::text_2",
+          "research-5f0f5e30c32be7a0::text_3",
+          "research-5f0f5e30c32be7a0::text_4"
+        ]
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "2 条原文记录",
+      "ms": 0.203,
+      "inputs": {
+        "paper_id": "research-9f5de47079bad676"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-9f5de47079bad676::text_1",
+          "research-9f5de47079bad676::text_2"
+        ]
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 5",
+      "ms": 24.359,
+      "inputs": {
+        "question": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps.",
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_002::T1::ev_shared_b0_q3",
+          "arxiv_2109_01134::chk_0003",
+          "research-9f5de47079bad676::text_1",
+          "research-5f0f5e30c32be7a0::text_1",
+          "arxiv_2205_14865::ev_card_title_00"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 5
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 0.241,
+      "inputs": {
+        "question": {
+          "text": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps.",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ],
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_002::T1::ev_shared_b0_q3",
+          "arxiv_2109_01134::chk_0003",
+          "research-9f5de47079bad676::text_1",
+          "research-5f0f5e30c32be7a0::text_1",
+          "arxiv_2205_14865::ev_card_title_00"
+        ],
+        "available_rows": 748
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.207,
+      "inputs": {
+        "evidence_ids": [
+          "arxiv_2109_01134::ev_card_research_problem_00",
+          "arxiv_2109_01134::ev_card_research_problem_01",
+          "arxiv_2109_01134::ev_card_method_00",
+          "arxiv_2109_01134::ev_card_method_01",
+          "arxiv_2205_14865::ev_card_research_problem_00",
+          "arxiv_2205_14865::ev_card_method_00"
+        ]
+      },
+      "outputs": {
+        "reason": "C 指出字段缺原文支持；按 A 的结构化引用精确回查",
+        "remaining_rounds": 1
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.221,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_00",
+        "page": 1,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 2 页",
+      "ms": 0.222,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_01"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_research_problem_01",
+        "page": 2,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.234,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_00",
+        "page": 1,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 2 页",
+      "ms": 0.233,
+      "inputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_01"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2109_01134::ev_card_method_01",
+        "page": 2,
+        "paper_id": "arxiv_2109_01134"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.258,
+      "inputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_research_problem_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_research_problem_00",
+        "page": 1,
+        "paper_id": "arxiv_2205_14865"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 1 页",
+      "ms": 0.27,
+      "inputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_method_00"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2205_14865::ev_card_method_00",
+        "page": 1,
+        "paper_id": "arxiv_2205_14865"
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 0.411,
+      "inputs": {
+        "question": {
+          "text": "Find related papers on prompt-gradient alignment and generalization using both selected papers as seeds. Compare methods and identify evidence gaps.",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ],
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_002::T1::ev_shared_b0_q3",
+          "arxiv_2109_01134::chk_0003",
+          "research-9f5de47079bad676::text_1",
+          "research-5f0f5e30c32be7a0::text_1",
+          "arxiv_2205_14865::ev_card_title_00",
+          "arxiv_2109_01134::ev_card_research_problem_00",
+          "arxiv_2109_01134::ev_card_research_problem_01",
+          "arxiv_2109_01134::ev_card_method_00",
+          "arxiv_2109_01134::ev_card_method_01",
+          "arxiv_2205_14865::ev_card_research_problem_00",
+          "arxiv_2205_14865::ev_card_method_00"
+        ],
+        "available_rows": 748
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.247,
+      "inputs": {
+        "query": "What source resolves research-5f0f5e30c32be7a0.research_problem?",
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ]
+      },
+      "outputs": {
+        "reason": "当前证据仍缺少回答或核验条件，按待查项补检",
+        "remaining_searches": 2
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 5",
+      "ms": 48.633,
+      "inputs": {
+        "question": "What source resolves research-5f0f5e30c32be7a0.research_problem?",
+        "paper_ids": [
+          "arxiv_2109_01134",
+          "arxiv_2205_14865",
+          "research-5f0f5e30c32be7a0",
+          "research-9f5de47079bad676"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_004::T1::ev_cell_0010",
+          "arxiv_2109_01134::tab_000::T1::ev_cell_0010",
+          "research-5f0f5e30c32be7a0::text_4",
+          "arxiv_2205_14865::tab_004::T1::ev_cell_0000",
+          "arxiv_2205_14865::tab_004::T1::ev_cell_0020"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [
+          "research-9f5de47079bad676"
+        ],
+        "excluded_by_budget": [],
+        "new_evidence": 5
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "D.check_coverage",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.check_coverage",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.275,
+      "inputs": {
+        "reviewed": 4,
+        "comparison_status": "partial"
+      },
+      "outputs": {
+        "complete_papers": 2,
+        "target": 3,
+        "reviewed_papers": 4,
+        "needs_more": true,
+        "review_rounds": 2,
+        "model_calls": 4,
+        "reason": "C found missing problem/method evidence; expand within the remaining budget"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "开启相关检索分支",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.branch",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.268,
+      "inputs": {
+        "query": "gradient-aligned prompt optimization methods"
+      },
+      "outputs": {
+        "reason": "按调研计划扩展一个相关角度",
+        "remaining_queries": 1
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 507.457,
+      "inputs": {
+        "query": "gradient-aligned prompt optimization methods",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 10,
+        "collected": 27
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "开启相关检索分支",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.branch",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.946,
+      "inputs": {
+        "query": "prompt tuning generalization benchmark evaluation"
+      },
+      "outputs": {
+        "reason": "按调研计划扩展一个相关角度",
+        "remaining_queries": 0
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 527.609,
+      "inputs": {
+        "query": "prompt tuning generalization benchmark evaluation",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 9,
+        "pool": 9,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 9,
+        "collected": 36
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "整理答案并决定停止",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.finish",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "tool_steps": 55
+      },
+      "outputs": {
+        "stop_reason": "budget",
+        "budget": {
+          "searches": 4,
+          "rounds": 2
+        },
+        "elapsed_seconds": 17.85
+      }
+    }
+  ],
+  "comparison": null,
+  "coverage": {
+    "complete_papers": 2,
+    "target": 3,
+    "reviewed_papers": 4,
+    "needs_more": true,
+    "review_rounds": 2,
+    "model_calls": 4
+  }
+}

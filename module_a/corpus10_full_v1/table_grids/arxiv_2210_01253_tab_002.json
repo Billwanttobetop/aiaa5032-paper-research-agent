@@ -1,0 +1,218 @@
+{
+  "table_id": "arxiv_2210_01253::tab_002",
+  "paper_id": "arxiv_2210_01253",
+  "display_label": null,
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      288.86,
+      548.06,
+      508.57,
+      615.38
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td colspan=\"3\">Table 1: Comparisons on robustness to domain shift.</td></tr><tr><td>Source Method</td><td colspan=\"3\">Target</td></tr><tr><td></td><td colspan=\"3\">ImageNet -V2 -Sketch -A -R</td></tr><tr><td> $\\mathrm { C L I P + C o O p }$ </td><td></td><td>61.91 54.26 32.47 21.78 54.21</td><td></td></tr><tr><td> $\\mathrm { C L I P } + \\mathrm { P L O T } ( N   =   4 )$ </td><td>63.01</td><td>55.11 33.0021.86 55.61</td><td></td></tr></table>",
+  "caption": null,
+  "caption_element_id": null,
+  "footnotes": [
+    "of models learned by PLOT . Table 1 summarizes the results of our PLOT method and CoOp on four ImageNet-based robustness evaluation datasets. For both methods, we trained the models on ImageNet with 16 shots per class. For PLOT , we set the number of prompts as $N = 4 .$ We can observe that PLOT outperforms CoOp consistently on both source and target domains. These experimental results demonstrate that the performance improvement of our learning multiple prompts doesn’t rely on single-domain overfitting."
+  ],
+  "referring_chunk_ids": [],
+  "num_rows": 5,
+  "num_cols": 4,
+  "header_row_count": 3,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 3,
+      "text": "Table 1: Comparisons on robustness to domain shift.",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Source Method",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 3,
+      "text": "Target",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 3,
+      "text": "ImageNet -V2 -Sketch -A -R",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathrm { C L I P + C o O p }$",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "61.91 54.26 32.47 21.78 54.21",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "$\\mathrm { C L I P } + \\mathrm { P L O T } ( N = 4 )$",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\mathrm { C L I P } + \\mathrm { P L O T } ( N = 4 )$"
+      ],
+      "col_header_path": [
+        "Table 1: Comparisons on robustness to domain shift.",
+        "Target",
+        "ImageNet -V2 -Sketch -A -R"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "55.11 33.0021.86 55.61",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\mathrm { C L I P } + \\mathrm { P L O T } ( N = 4 )$"
+      ],
+      "col_header_path": [
+        "61.91 54.26 32.47 21.78 54.21"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_01253::tab_002::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "$\\mathrm { C L I P } + \\mathrm { P L O T } ( N = 4 )$"
+      ],
+      "col_header_path": [
+        "Target",
+        "ImageNet -V2 -Sketch -A -R"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

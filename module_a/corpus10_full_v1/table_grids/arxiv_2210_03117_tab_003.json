@@ -1,0 +1,913 @@
+{
+  "table_id": "arxiv_2210_03117::tab_003",
+  "paper_id": "arxiv_2210_03117",
+  "display_label": "Table 4",
+  "location": {
+    "pdf_page": 7,
+    "bbox": [
+      61.81,
+      525.1,
+      440.03,
+      620.93
+    ],
+    "page_width": 612.0,
+    "page_height": 792.0,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tr><td rowspan=\"2\"></td><td>Source</td><td colspan=\"10\">Target</td></tr><tr><td>ImageNet</td><td>Caltech101</td><td>OxfordPets</td><td>StanfordCars</td><td>Flowers102</td><td>Food101</td><td>Aircraft</td><td>SUN397</td><td>DTD</td><td>EuroSAT</td><td>UCF101</td><td>Average</td></tr><tr><td>CoOp</td><td>71.51</td><td>93.70</td><td>89.14</td><td>64.51</td><td>68.71</td><td>85.30</td><td>18.47</td><td>64.15</td><td>41.92</td><td>46.39</td><td>66.55</td><td>63.88</td></tr><tr><td>Co-CoOp</td><td>71.02</td><td>94.43</td><td>90.14</td><td>65.32</td><td>71.88</td><td>86.06</td><td>22.94</td><td>67.36</td><td>45.73</td><td>45.37</td><td>68.21</td><td>65.74</td></tr><tr><td>MaPLe</td><td>70.72</td><td>93.53</td><td>90.49</td><td>65.57</td><td>72.23</td><td>86.20</td><td>24.74</td><td>67.01</td><td>46.49</td><td>48.06</td><td>68.69</td><td>66.30</td></tr></table>",
+  "caption": "Table 4. Comparison of MaPLe with existing approaches on cross-dataset evaluation. Overall, MaPLe achieves competitive performance providing highest average accuracy, indicating better generalization.",
+  "caption_element_id": "arxiv_2210_03117::el_0087",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2210_03117::chk_0014"
+  ],
+  "num_rows": 5,
+  "num_cols": 13,
+  "header_row_count": 2,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 2,
+      "col_span": 1,
+      "text": "",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Source",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 10,
+      "text": "Target",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "OxfordPets",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "StanfordCars",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Flowers102",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c6",
+      "row": 1,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Food101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c7",
+      "row": 1,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Aircraft",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c8",
+      "row": 1,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SUN397",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c9",
+      "row": 1,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "DTD",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c10",
+      "row": 1,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "EuroSAT",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c11",
+      "row": 1,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "UCF101",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r1c12",
+      "row": 1,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Average",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.70",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "89.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.51",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.71",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c6",
+      "row": 2,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "85.30",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c7",
+      "row": 2,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "18.47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Aircraft"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c8",
+      "row": 2,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "64.15",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c9",
+      "row": 2,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "41.92",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "DTD"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c10",
+      "row": 2,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "46.39",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "EuroSAT"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c11",
+      "row": 2,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.55",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "UCF101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r2c12",
+      "row": 2,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "63.88",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "CoOp"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Co-CoOp",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.02",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "94.43",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.14",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.32",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "71.88",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c6",
+      "row": 3,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "86.06",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c7",
+      "row": 3,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "22.94",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "Aircraft"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c8",
+      "row": 3,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.36",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c9",
+      "row": 3,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "45.73",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "DTD"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c10",
+      "row": 3,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "45.37",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "EuroSAT"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c11",
+      "row": 3,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.21",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Target",
+        "UCF101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r3c12",
+      "row": 3,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Co-CoOp"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "MaPLe",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "70.72",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Source",
+        "ImageNet"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "93.53",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "Caltech101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "90.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "OxfordPets"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "65.57",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "StanfordCars"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "72.23",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "Flowers102"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c6",
+      "row": 4,
+      "col": 6,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "86.20",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "Food101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c7",
+      "row": 4,
+      "col": 7,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "24.74",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "Aircraft"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c8",
+      "row": 4,
+      "col": 8,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "67.01",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "SUN397"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c9",
+      "row": 4,
+      "col": 9,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "46.49",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "DTD"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c10",
+      "row": 4,
+      "col": 10,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "48.06",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "EuroSAT"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c11",
+      "row": 4,
+      "col": 11,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "68.69",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Target",
+        "UCF101"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2210_03117::tab_003::r4c12",
+      "row": 4,
+      "col": 12,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "66.30",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "MaPLe"
+      ],
+      "col_header_path": [
+        "Average"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

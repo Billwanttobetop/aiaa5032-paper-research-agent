@@ -1,0 +1,1582 @@
+{
+  "table_id": "arxiv_2109_01134::tab_005",
+  "paper_id": "arxiv_2109_01134",
+  "display_label": "Table 6",
+  "location": {
+    "pdf_page": 12,
+    "bbox": [
+      82.74,
+      104.39,
+      494.08,
+      297.19
+    ],
+    "page_width": 595.276,
+    "page_height": 841.89,
+    "rotation_deg": 0,
+    "missing_geometry": false,
+    "coord_origin": "top_left",
+    "unit": "pdf_point"
+  },
+  "raw_html": "<table><tbody><tr><td>Dataset</td><td>Classes</td><td>Train</td><td>Val</td><td>Test</td><td>Hand-crafted prompt</td></tr><tr><td>ImageNet</td><td>1,000</td><td>1.28M</td><td>N/A</td><td>50,000</td><td>\"a photo of a [CLASS].\"</td></tr><tr><td>Caltech101</td><td>100</td><td>4,128</td><td>1,649</td><td>2,465</td><td>\"a photo of a [CLASS].\"</td></tr><tr><td>OxfordPets</td><td>37</td><td>2,944</td><td>736</td><td>3,669</td><td>\"a photo of a [CLASS], a type of pet.\"</td></tr><tr><td>StanfordCars</td><td>196</td><td>6,509</td><td>1,635</td><td>8,041</td><td>\"a photo of a [CLASS].\"</td></tr><tr><td>Flowers102</td><td>102</td><td>4,093</td><td>1,633</td><td>2,463</td><td>\"a photo of a [CLASS], a type of flower.\"</td></tr><tr><td>Food101</td><td>101</td><td>50,500</td><td>20,200</td><td>30,300</td><td>\"a photo of [CLASS], a type of food.\"</td></tr><tr><td>FGVCAircraft</td><td>100</td><td>3,334</td><td>3,333</td><td>3,333</td><td>\"a photo of a [CLASS], a type of aircraft.\"</td></tr><tr><td>SUN397</td><td>397</td><td>15,880</td><td>3,970</td><td>19,850</td><td>\"a photo of a [CLASS].\"</td></tr><tr><td>DTD</td><td>47</td><td>2,820</td><td>1,128</td><td>1,692</td><td>\"[CLASS] texture.\"</td></tr><tr><td>EuroSAT</td><td>10</td><td>13,500</td><td>5,400</td><td>8,100</td><td>\"a centered satellite photo of [CLASS].\"</td></tr><tr><td>UCF101</td><td>101</td><td>7,639</td><td>1,898</td><td>3,783</td><td>\"a photo of a person doing [CLASS].\"</td></tr><tr><td>ImageNetV2</td><td>1,000</td><td>N/A</td><td>N/A</td><td>10,000</td><td>\"a photo of a [CLASS].\"</td></tr><tr><td>ImageNet-Sketch</td><td>1,000</td><td>N/A</td><td>N/A</td><td>50,889</td><td>\"a photo of a [CLASS].\"</td></tr><tr><td>ImageNet-A</td><td>200</td><td>N/A</td><td>N/A</td><td>7,500</td><td>\"a photo of a [CLASS].\"</td></tr><tr><td>ImageNet-R</td><td>200</td><td>N/A</td><td>N/A</td><td>30,000</td><td>\"a photo of a [CLASS].\"</td></tr></tbody></table>",
+  "caption": "Table 6 Datasets statistics.",
+  "caption_element_id": "arxiv_2109_01134::el_0121",
+  "footnotes": [],
+  "referring_chunk_ids": [
+    "arxiv_2109_01134::chk_0016"
+  ],
+  "num_rows": 16,
+  "num_cols": 6,
+  "header_row_count": 1,
+  "stub_col_count": 1,
+  "cells": [
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r0c0",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Dataset",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r0c1",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Classes",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r0c2",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Train",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r0c3",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Val",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r0c4",
+      "row": 0,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Test",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r0c5",
+      "row": 0,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Hand-crafted prompt",
+      "role": "col_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r1c0",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r1c1",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r1c2",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1.28M",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r1c3",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r1c4",
+      "row": 1,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r1c5",
+      "row": 1,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r2c0",
+      "row": 2,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Caltech101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r2c1",
+      "row": 2,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "100",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r2c2",
+      "row": 2,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4,128",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r2c3",
+      "row": 2,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,649",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r2c4",
+      "row": 2,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2,465",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r2c5",
+      "row": 2,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Caltech101"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r3c0",
+      "row": 3,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "OxfordPets",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r3c1",
+      "row": 3,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "37",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "OxfordPets"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r3c2",
+      "row": 3,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2,944",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "OxfordPets"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r3c3",
+      "row": 3,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "736",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "OxfordPets"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r3c4",
+      "row": 3,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,669",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "OxfordPets"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r3c5",
+      "row": 3,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS], a type of pet.\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "OxfordPets"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r4c0",
+      "row": 4,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "StanfordCars",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r4c1",
+      "row": 4,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "196",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "StanfordCars"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r4c2",
+      "row": 4,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "6,509",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "StanfordCars"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r4c3",
+      "row": 4,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,635",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "StanfordCars"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r4c4",
+      "row": 4,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,041",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "StanfordCars"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r4c5",
+      "row": 4,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "StanfordCars"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r5c0",
+      "row": 5,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Flowers102",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r5c1",
+      "row": 5,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "102",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Flowers102"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r5c2",
+      "row": 5,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "4,093",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Flowers102"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r5c3",
+      "row": 5,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,633",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Flowers102"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r5c4",
+      "row": 5,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2,463",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Flowers102"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r5c5",
+      "row": 5,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS], a type of flower.\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Flowers102"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r6c0",
+      "row": 6,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "Food101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r6c1",
+      "row": 6,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "101",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r6c2",
+      "row": 6,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50,500",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r6c3",
+      "row": 6,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "20,200",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r6c4",
+      "row": 6,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "30,300",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r6c5",
+      "row": 6,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of [CLASS], a type of food.\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "Food101"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r7c0",
+      "row": 7,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "FGVCAircraft",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r7c1",
+      "row": 7,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "100",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVCAircraft"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r7c2",
+      "row": 7,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,334",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVCAircraft"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r7c3",
+      "row": 7,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,333",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVCAircraft"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r7c4",
+      "row": 7,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,333",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVCAircraft"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r7c5",
+      "row": 7,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS], a type of aircraft.\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "FGVCAircraft"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r8c0",
+      "row": 8,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "SUN397",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r8c1",
+      "row": 8,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "397",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SUN397"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r8c2",
+      "row": 8,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "15,880",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SUN397"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r8c3",
+      "row": 8,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,970",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SUN397"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r8c4",
+      "row": 8,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "19,850",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SUN397"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r8c5",
+      "row": 8,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "SUN397"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r9c0",
+      "row": 9,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "DTD",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r9c1",
+      "row": 9,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "47",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r9c2",
+      "row": 9,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "2,820",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r9c3",
+      "row": 9,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,128",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r9c4",
+      "row": 9,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,692",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r9c5",
+      "row": 9,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"[CLASS] texture.\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "DTD"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r10c0",
+      "row": 10,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "EuroSAT",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r10c1",
+      "row": 10,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r10c2",
+      "row": 10,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "13,500",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r10c3",
+      "row": 10,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "5,400",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r10c4",
+      "row": 10,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "8,100",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r10c5",
+      "row": 10,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a centered satellite photo of [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "EuroSAT"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r11c0",
+      "row": 11,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "UCF101",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r11c1",
+      "row": 11,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "101",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "UCF101"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r11c2",
+      "row": 11,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "7,639",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "UCF101"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r11c3",
+      "row": 11,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,898",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "UCF101"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r11c4",
+      "row": 11,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "3,783",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "UCF101"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r11c5",
+      "row": 11,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a person doing [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "UCF101"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r12c0",
+      "row": 12,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNetV2",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r12c1",
+      "row": 12,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNetV2"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r12c2",
+      "row": 12,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNetV2"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r12c3",
+      "row": 12,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNetV2"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r12c4",
+      "row": 12,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "10,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNetV2"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r12c5",
+      "row": 12,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNetV2"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r13c0",
+      "row": 13,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet-Sketch",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r13c1",
+      "row": 13,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "1,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-Sketch"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r13c2",
+      "row": 13,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-Sketch"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r13c3",
+      "row": 13,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-Sketch"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r13c4",
+      "row": 13,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "50,889",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-Sketch"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r13c5",
+      "row": 13,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-Sketch"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r14c0",
+      "row": 14,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet-A",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r14c1",
+      "row": 14,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "200",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-A"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r14c2",
+      "row": 14,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-A"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r14c3",
+      "row": 14,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-A"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r14c4",
+      "row": 14,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "7,500",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-A"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r14c5",
+      "row": 14,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-A"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r15c0",
+      "row": 15,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "ImageNet-R",
+      "role": "row_header",
+      "ambiguous_role": false,
+      "row_header_path": [],
+      "col_header_path": [],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r15c1",
+      "row": 15,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "200",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-R"
+      ],
+      "col_header_path": [
+        "Classes"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r15c2",
+      "row": 15,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-R"
+      ],
+      "col_header_path": [
+        "Train"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r15c3",
+      "row": 15,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "N/A",
+      "role": "empty",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-R"
+      ],
+      "col_header_path": [
+        "Val"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r15c4",
+      "row": 15,
+      "col": 4,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "30,000",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-R"
+      ],
+      "col_header_path": [
+        "Test"
+      ],
+      "footnote_markers": []
+    },
+    {
+      "cell_id": "arxiv_2109_01134::tab_005::r15c5",
+      "row": 15,
+      "col": 5,
+      "row_span": 1,
+      "col_span": 1,
+      "text": "\"a photo of a [CLASS].\"",
+      "role": "data",
+      "ambiguous_role": false,
+      "row_header_path": [
+        "ImageNet-R"
+      ],
+      "col_header_path": [
+        "Hand-crafted prompt"
+      ],
+      "footnote_markers": []
+    }
+  ],
+  "parse_warnings": []
+}

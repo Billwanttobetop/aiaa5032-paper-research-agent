@@ -1,0 +1,259 @@
+{
+  "tabid": "ee7717e7-f220-4a33-ac82-fe71c3020bbc",
+  "host_arxiv_id": "2304.00685v1",
+  "caption": "Summary of VLM transfer learning methods. TPT: text-prompt tuning; VPT: visual-prompt tuning; FA: feature adapter; CA: cross-attention; FT: fine-tuning; AM: architecture modification. [code] directs to code websites.",
+  "in_text_ref": [
+    {
+      "section": "Common Transfer Learning Methods\n",
+      "sec_number": "3",
+      "sec_type": "subsection",
+      "content_type": "paragraph",
+      "text": "As shown in Table {{table:ee7717e7-f220-4a33-ac82-fe71c3020bbc}} , we broadly group existing VLM transfer methods into three categories including prompt tuning approaches, feature adapter approaches, and others.\n",
+      "cite_spans": [],
+      "ref_spans": [
+        {
+          "start": 18,
+          "end": 64,
+          "text": "{{table:ee7717e7-f220-4a33-ac82-fe71c3020bbc}}",
+          "ref_id": "ee7717e7-f220-4a33-ac82-fe71c3020bbc"
+        }
+      ]
+    }
+  ],
+  "table": {
+    "Category": {
+      "237386023": [
+        "TPT"
+      ],
+      "253370488": [
+        "TPT"
+      ],
+      "248562703": [
+        "TPT"
+      ],
+      "249191896": [
+        "TPT"
+      ],
+      "252992654": [
+        "TPT"
+      ],
+      "252693397": [
+        "TPT"
+      ],
+      "249890410": [
+        "TPT"
+      ],
+      "253801830": [
+        "TPT"
+      ],
+      "251903673": [
+        "TPT"
+      ],
+      "244800733": [
+        "TPT"
+      ],
+      "252111028": [
+        "TPT"
+      ],
+      "248006070": [
+        "TPT"
+      ],
+      "252284022": [
+        "TPT"
+      ],
+      "249375187": [
+        "VPT"
+      ],
+      "252873650": [
+        "TPT, VPT"
+      ],
+      "253734247": [
+        "TPT, VPT"
+      ],
+      "252735181": [
+        "TPT, VPT"
+      ],
+      "243847522": [
+        "FA"
+      ],
+      "252781154": [
+        "FA"
+      ],
+      "254069670": [
+        "FA"
+      ],
+      "254125535": [
+        "FA"
+      ],
+      "244909270": [
+        "CA"
+      ],
+      "252568181": [
+        "CA"
+      ],
+      "251105026": [
+        "AM"
+      ]
+    },
+    "Setup": {
+      "237386023": [
+        "Few-shot Sup."
+      ],
+      "253370488": [
+        "Few-shot Sup."
+      ],
+      "248562703": [
+        "Few-shot Sup."
+      ],
+      "249191896": [
+        "Few-shot Sup."
+      ],
+      "252992654": [
+        "Few-shot Sup."
+      ],
+      "252693397": [
+        "Few-shot Sup."
+      ],
+      "249890410": [
+        "Few-shot Sup."
+      ],
+      "253801830": [
+        "Few-shot Sup."
+      ],
+      "251903673": [
+        "Few-shot Sup."
+      ],
+      "244800733": [
+        "Supervised"
+      ],
+      "252111028": [
+        "Unsupervised"
+      ],
+      "248006070": [
+        "Unsupervised"
+      ],
+      "252284022": [
+        "Unsupervised"
+      ],
+      "249375187": [
+        "Supervised"
+      ],
+      "252873650": [
+        "Few-shot Sup."
+      ],
+      "253734247": [
+        "Few-shot Sup."
+      ],
+      "252735181": [
+        "Few-shot Sup."
+      ],
+      "243847522": [
+        "Few-shot Sup."
+      ],
+      "252781154": [
+        "Few-shot Sup."
+      ],
+      "254069670": [
+        "Unsupervised"
+      ],
+      "254125535": [
+        "Unsupervised"
+      ],
+      "244909270": [
+        "Few-shot Sup."
+      ],
+      "252568181": [
+        "Unsupervised"
+      ],
+      "251105026": [
+        "Unsupervised"
+      ]
+    },
+    "Contribution": {
+      "237386023": [
+        "Introduce context optimization with learnable text prompts for VLM transfer learning."
+      ],
+      "253370488": [
+        "Propose subspace text prompt tuning to mitigate overfitting in VLM transfer learning."
+      ],
+      "248562703": [
+        "Propose prompt distribution learning that captures the distribution of diverse text prompts."
+      ],
+      "249191896": [
+        "Present a prompt-aligned gradient technique for preventing knowledge forgetting."
+      ],
+      "252992654": [
+        "Employ counterfactual generation and contrastive learning for text prompt tuning."
+      ],
+      "252693397": [
+        "Introduce optimal transport to learn multiple comprehensive text prompts."
+      ],
+      "249890410": [
+        "Introduce positive and negative text prompt learning for multi-label classification."
+      ],
+      "253801830": [
+        "Introduce a double-grained prompt tuning technique for multi-label classification"
+      ],
+      "251903673": [
+        "Propose to fine-tune VLMs on multiple downstream tasks simultaneously."
+      ],
+      "244800733": [
+        "Propose a language-guided fine-tuning technique for dense visual recognition tasks."
+      ],
+      "252111028": [
+        "Employ large-scale language models to generate customized prompts for VLMs."
+      ],
+      "248006070": [
+        "Propose unsupervised prompt learning with self-training for VLM transfer learning."
+      ],
+      "252284022": [
+        "Propose test-time prompt tuning that learns adaptive prompts on the fly."
+      ],
+      "249375187": [
+        "Investigate the efficacy of visual prompt tuning for VLM transfer learning."
+      ],
+      "252873650": [
+        "Propose a unified prompt tuning that jointly optimizes text and image prompts."
+      ],
+      "253734247": [
+        "Incorporate multi-task knowledge into text and image prompt tuning."
+      ],
+      "252735181": [
+        "Propose multi-modal prompt tuning with a mutual promotion strategy."
+      ],
+      "243847522": [
+        "Propose to build a training-free adapter with the embeddings of few labelled images."
+      ],
+      "252781154": [
+        "Introduce a self-supervised adapter by performing self-supervised learning on images."
+      ],
+      "254069670": [
+        "Propose a training-free name-only transfer learning paradigm with curated support sets."
+      ],
+      "254125535": [
+        "Leverage the label distribution priors for adapting pre-trained VLMs."
+      ],
+      "244909270": [
+        "Introduce visual-guided attention that semantically aligns text and image features."
+      ],
+      "252568181": [
+        "Propose parameter-free attention for the communication between visual and textual features."
+      ],
+      "251105026": [
+        "Propose to extract dense features by modifying the image encoder architecture."
+      ]
+    }
+  },
+  "selected_paper_ids": [
+    "arxiv_2109_01134",
+    "arxiv_2211_02219",
+    "arxiv_2205_03340",
+    "arxiv_2205_14865",
+    "arxiv_2210_10362",
+    "arxiv_2210_01253",
+    "arxiv_2208_13474",
+    "arxiv_2211_11720",
+    "arxiv_2210_03117",
+    "arxiv_2210_03794"
+  ]
+}
