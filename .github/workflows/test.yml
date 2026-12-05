@@ -21,3 +21,6 @@ jobs:
       - run: python -B -m unittest discover -v
       - run: python -B -m evaluation.diagnostics
       - run: python -B tests/http_loopback.py
+      - run: python -B -m module_d.smoke
+      - run: python -B -m ui.smoke
+      - run: python -B demo/verify_modules.py
