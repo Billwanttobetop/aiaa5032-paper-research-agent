@@ -302,7 +302,7 @@ body:not(.tools-view):not(.demo-view) .main{grid-column:1;padding:18px 28px 0}
 body.projects-open:not(.tools-view):not(.demo-view) .main{grid-column:2}
 body:not(.tools-view):not(.demo-view) #corpus,body:not(.tools-view):not(.demo-view) #projectChip,body:not(.tools-view):not(.demo-view) #modelBadge,body:not(.tools-view) #presentToggle{display:none!important}
 body:not(.demo-view) .main-inner>.tabs,body:not(.demo-view) #workProgress{display:none}
-.workspace-nav{position:sticky;top:0;z-index:10;flex-shrink:0;background:var(--bg);padding:8px 0;display:flex;gap:6px;align-items:center;max-width:1100px;width:100%;margin:0 auto 12px}
+.workspace-nav{position:relative;flex-shrink:0;display:flex;gap:4px;align-items:center;width:auto;margin:0;padding:0;background:transparent}#backConversation{display:none}.topbar{gap:10px}.topbar .workspace-nav summary{font-size:0}.topbar .workspace-nav summary::after{content:"···";font-size:18px}.topbar .workspace-nav .more-menu{top:38px}.topbar .workspace-nav button{white-space:nowrap}@media(max-width:600px){.brand-label{display:none}.topbar{padding:0 10px;gap:5px}.topbar .brand{gap:0}.topbar #modelSettings{font-size:0;width:28px;padding:0}.topbar #modelSettings::after{content:"⚙";font-size:17px}.view-switch button{padding:5px 8px}.workspace-nav button,.workspace-nav summary{padding:6px 7px}}
 .workspace-nav button,.workspace-nav summary{background:none;border:0;color:var(--muted);font-size:13px;font-weight:400;padding:7px 12px;cursor:pointer;border-radius:7px;list-style:none}
 .workspace-nav button.active{color:var(--ink);background:#edf0f7;font-weight:500}
 .workspace-nav details{position:relative;margin-left:auto}.workspace-nav details[open] .more-menu{display:flex}
@@ -357,12 +357,13 @@ body.context-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:mi
 
 .research-comparison{margin:18px 0}.research-comparison h3{font-size:15px;margin:0 0 7px}.comparison-scroll{overflow:auto;margin:12px 0}.comparison-scroll table{width:100%;min-width:520px;border-collapse:collapse;table-layout:fixed}.comparison-scroll th,.comparison-scroll td{border:1px solid var(--line);padding:10px;font-size:12px;line-height:1.7;vertical-align:top}.comparison-scroll th{background:#f5f7fc;text-align:left}.comparison-scroll th:first-child{width:24%}.comparison-scroll td small{display:block;color:var(--muted);margin-top:7px;font-size:10px}.alignment-row{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
 #keySettings{width:min(460px,94vw);border:1px solid var(--line);border-radius:14px;padding:0;color:var(--ink)}#keySettings::backdrop{background:#17213a55}.key-settings-body{padding:18px 22px}.key-settings-body label{display:block;font-size:13px;margin-bottom:7px}.key-settings-body input{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;margin:0 0 6px;font:14px var(--mono)}
+@media(max-width:600px){.topbar #navLibrary{font-size:0}.topbar #navLibrary::after{content:"文件";font-size:12px}html[lang="en"] .topbar #navLibrary::after{content:"Files"}}
 </style>
 </head>
 <body>
 
 <header class="topbar">
-  <button id="sidebarToggle" class="iconbtn" aria-label="收起或展开项目栏" aria-expanded="true">☰</button><div class="brand"><span class="mark">P</span>Paper Research</div>
+  <button id="sidebarToggle" class="iconbtn" aria-label="收起或展开项目栏" aria-expanded="true">☰</button><div class="brand"><span class="mark">P</span><span class="brand-label">Paper Research</span></div>
   <span class="chip" id="corpus">加载中…</span>
   <span class="chip" id="projectChip">未选择项目</span>
   <span class="spacer"></span>
@@ -627,6 +628,7 @@ body.context-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:mi
 const LANG_EN=new URLSearchParams(location.search).get("lang")==="en";
 if(LANG_EN)document.documentElement.lang="en";
 const $ = (id) => document.getElementById(id);
+const workspaceNav=document.querySelector('.workspace-nav');document.querySelector('.topbar').insertBefore(workspaceNav,$('modelSettings'));
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => (
   {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -690,7 +692,7 @@ function setView(view){
   document.title=(view==="tools"?"后台 · ":"")+"Paper Research";
   if(view==="tools")loadTools();
 }
-$("toolsToggle").onclick=()=>setView("tools");$("userView").onclick=()=>setView("user");
+$("toolsToggle").onclick=()=>setView("tools");$("userView").onclick=()=>{setView("user");showConversation();};
 if(location.pathname==="/tools"||location.search.includes("view="))history.replaceState(null,"","/");
 setView(VIEW);
 $("consoleDemo").onclick=async()=>{if(BUSY||!META)return;setStatus("consoleStatus","正在执行真实问答…");applyCase("base-new");await ask();setStatus("consoleStatus",$("status").textContent,$("status").classList.contains("err"));};
@@ -1267,6 +1269,7 @@ function renderTools(d){
   if(LANG_EN){$('runMeta').innerHTML=[['Status',run.status==='ok'?'Completed':run.status==='running'?'Running':run.status==='partial'?'Needs evidence':'Failed'],['Searches',b.searches??0],['Elapsed',(run.elapsed??'—')+'s']].map(([k,v])=>`<span class="pill"><b>${esc(k)}</b> ${esc(v)}</span>`).join('');Object.assign(stops,{done:"Evidence obtained; task finished.",selected_note:"Selected note loaded; relevance remains unverified.",coverage_satisfied:"Evidence coverage target reached.",no_progress:"No new evidence; stopped with unresolved items.",budget:"Research budget reached.",no_new:"Too few new papers; stopped expanding.",max_rounds:"Comparison-round limit reached.",no_follow_up:"No executable follow-up remains.",search_error:run.result_count?`Search interrupted; ${run.result_count} results retained.`:"Search interrupted; no results obtained."});$('stopExplanation').textContent=run.status==='running'?'Running · actual tool progress':(stops[run.stop_reason]||run.stop_reason);}
   const actionEN={'S.search':'Search related publications','D.start':'Start and schedule','D.finish':'Decide when to stop','D.decide_depth':'Plan research depth','D.branch':'Open a research branch','D.follow_up':'Resolve missing references','D.check_coverage':'Check C evidence coverage','D.retry_search':'Back off and retry','A.get_paper':'Read paper records','A.get_evidence':'Fetch exact source evidence','A.load_selected':'Load selected documents','A.fetch_source':'Fetch a source document','B.search_evidence':'Retrieve relevant evidence','C.compare_papers':'Compare and verify','LLM.generate':'Generate research plan','LLM.prepare_query':'Prepare retrieval query','LLM.align_evidence':'Align source-linked fields'};
   const opened=new Set([...$("trace").querySelectorAll("details[open]")].map(el=>el.dataset.index));
+  const actionZH={"D.check_coverage":"检查证据覆盖与停止条件","A.fetch_source":"获取论文网页原文","LLM.align_evidence":"整理带出处的对比字段"};
   const statusText=LANG_EN?{running:"Running",ok:"Done",error:"Failed",partial:"Needs evidence"}:{running:"执行中",ok:"完成",error:"失败",partial:"待补查"};
   $("trace").innerHTML = run.trace.map((t,i)=>{
     const state=t.outputs?.comparison_status==="partial"?"partial":t.status;
@@ -1275,6 +1278,8 @@ function renderTools(d){
     if(["D.decide_depth","D.follow_up","D.branch"].includes(t.tool))note=t.outputs?.reason||"正在判断查多深";
     if(t.tool==="S.search")note=t.inputs?.query||"";
     if(t.tool==="D.finish")note=stops[run.stop_reason]||run.stop_reason||"";
+    if(!LANG_EN&&t.tool==='D.check_coverage')note=`已有 ${t.outputs?.complete_papers||0} 篇支持完整对比，目标 ${t.outputs?.target||0} 篇；${t.outputs?.needs_more?'继续按缺口补检':'达到覆盖目标'}`;
+    if(!LANG_EN&&t.tool==='A.fetch_source')note=`获取网页原文 ${t.outputs?.characters||0} 字符`;
     if(LANG_EN){
       if(t.tool==='D.decide_depth')note=`Depth: ${t.outputs?.depth||'planning'} · ${t.outputs?.sub_queries?.length||0} proposed branches`;
       if(t.tool==='D.follow_up')note='C requested missing source references; retrieve them through A.';
@@ -1287,7 +1292,7 @@ function renderTools(d){
       if(t.tool==='B.search_evidence')note=`${t.outputs?.evidence_ids?.length||0} hits · ${t.outputs?.strategy||'retrieving'}`;
       if(t.tool==='C.compare_papers')note='C result: '+(t.outputs?.comparison_status||'pending');
     }
-    return `<li><details data-index="${i}" ${opened.has(String(i))?"open":""}><summary><div class="step"><b>${String(i+1).padStart(2,"0")} · ${esc(t.module==="辅助"?"LLM":t.module||t.tool.split(".")[0])} · ${esc(LANG_EN?(actionEN[t.tool]||t.tool):(t.action||t.tool))}</b><span class="st ${statusClass(state)}">${esc(statusText[state]||state)}</span></div><div class="detail">${esc(note)}${t.ms!=null?` · ${t.ms} ms`:""}</div></summary><div class="module-provenance">${esc(t.owner||"—")} · ${esc(t.implementation||"集成适配")}<br><code>${esc(t.tool)}</code></div><div class="trace-label">输入</div><pre>${esc(JSON.stringify(t.inputs??{},null,2))}</pre><div class="trace-label">输出</div><pre>${esc(JSON.stringify(t.outputs??{},null,2))}</pre>${t.error?`<pre>${esc(t.error)}</pre>`:""}</details></li>`;
+    return `<li><details data-index="${i}" ${opened.has(String(i))?"open":""}><summary><div class="step"><b>${String(i+1).padStart(2,"0")} · ${esc(t.module==="辅助"?"LLM":t.module||t.tool.split(".")[0])} · ${esc(LANG_EN?(actionEN[t.tool]||t.tool):(actionZH[t.tool]||t.action||t.tool))}</b><span class="st ${statusClass(state)}">${esc(statusText[state]||state)}</span></div><div class="detail">${esc(note)}${t.ms!=null?` · ${t.ms} ms`:""}</div></summary><div class="module-provenance">${esc(t.owner||"—")} · ${esc(t.implementation||"集成适配")}<br><code>${esc(t.tool)}</code></div><div class="trace-label">输入</div><pre>${esc(JSON.stringify(t.inputs??{},null,2))}</pre><div class="trace-label">输出</div><pre>${esc(JSON.stringify(t.outputs??{},null,2))}</pre>${t.error?`<pre>${esc(t.error)}</pre>`:""}</details></li>`;
   }).join("");
 }
 async function loadTools(){
@@ -1357,12 +1362,19 @@ function fillResearchScope(){
   if([...$("researchScope").options].some(o=>o.value===current))$("researchScope").value=current;
 }
 function addTurn(role,text){const el=document.createElement("div");el.className="chat-turn "+role;el.dataset.raw=text;if(role==="assistant"){el.innerHTML='<div class="reply-body markdown">'+renderMarkdown(text)+'</div>';}else el.textContent=text;$("messageThread").append(el);return el;}
+function followUpLabel(q){
+  if(LANG_EN)return q;
+  const field=/^Find ([a-z_]+) for .+ with source evidence\.$/.exec(q)?.[1];
+  const labels={dataset:'数据集',dataset_version:'数据集版本',split:'数据划分',task:'实验任务',metric:'评测指标',metric_definition:'指标定义',aggregation:'汇总方式',direction:'指标方向',unit:'单位',value:'数值',method:'方法',research_problem:'研究问题'};
+  return field?`请补充两条结果的“${labels[field]||field}”原文依据。`:q;
+}
 function resultTurn(d,existing){
   const turn=existing||addTurn("assistant","");turn.classList.remove("pending");delete turn.dataset.pending;
   turn.dataset.kind="result";turn.dataset.payload=JSON.stringify(d);
   let lead=(d.labels||[]).includes("mismatched")?(LANG_EN?"These results use different experimental conditions; a direct numerical ranking is not justified.":"这几组结果的实验条件不同，不能直接做数值排名。"):(d.labels||[]).includes("unknown")?(LANG_EN?"The evidence is insufficient to establish comparability. Further source checks are required.":"目前的证据还不足以确认这些结果是否可比，需要继续补查。"):d.answer||"没有找到足够证据。";
   if(d.method_table?.some(row=>row.status==="known")){
-    lead=d.method_table.filter(row=>row.status==="known").map(row=>`### ${META?.papers.find(p=>p.paper_id===row.paper_id)?.title||"论文"}\n\n${row.value}`).join("\n\n");
+    const grouped=new Map();d.method_table.filter(row=>row.status==="known").forEach(row=>{if(!grouped.has(row.paper_id))grouped.set(row.paper_id,[]);grouped.get(row.paper_id).push(row);});
+    lead=(LANG_EN?"":"以下内容有原文证据支持，英文内容保留以便回查：\n\n")+[...grouped].map(([pid,rows])=>`### ${META?.papers.find(p=>p.paper_id===pid)?.title||"论文"}\n\n`+rows.map(row=>`**${LANG_EN?row.field:({method:'方法',research_problem:'研究问题',datasets:'数据集',metrics:'评测指标'}[row.field]||row.field)}**\n\n${row.value}`).join('\n\n')).join('\n\n');
   }
   if(lead.startsWith("Source excerpts")){
     const quote=(d.sources||[]).find(source=>(source.text||"").length>90)||(d.sources||[])[0];
@@ -1372,7 +1384,7 @@ function resultTurn(d,existing){
   if(lead!==d.answer && d.answer && !d.answer.startsWith("Source excerpts"))turn.insertAdjacentHTML("beforeend",`<details class="reply-cites"><summary>详细核验结果</summary><div class="reply-body markdown">${renderMarkdown(d.answer)}</div></details>`);
   if(d.sources?.length){const details=document.createElement("details");details.className="reply-cites";details.innerHTML=`<summary>${d.sources.length} 条原文证据 ↗</summary>`;
     d.sources.forEach(source=>{const row=document.createElement("div");row.className="quote-row";row.innerHTML=`<button class="page-link">${["note","document"].includes(source.kind)?"片段 "+esc(source.page):"第 "+esc(source.page)+" 页"} ↗</button><div class="markdown evidence-text">${renderMarkdown(source.text||"")}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector("button").onclick=()=>openConversationSource(source);details.append(row);});turn.append(details);}
-  if(d.follow_up_questions?.length)turn.insertAdjacentHTML("beforeend",`<details class="reply-cites"><summary>还有 ${d.follow_up_questions.length} 项待查</summary><div>${d.follow_up_questions.map(q=>esc(q)).join("<br>")}</div></details>`);
+  if(d.follow_up_questions?.length)turn.insertAdjacentHTML("beforeend",`<details class="reply-cites"><summary>还有 ${d.follow_up_questions.length} 项待查</summary><div>${d.follow_up_questions.map(q=>esc(followUpLabel(q))).join("<br>")}</div></details>`);
   turn.dataset.runId=d.run_id||"";
 }
 function searchOutcomeMessage(d){
@@ -1390,15 +1402,18 @@ function searchOutcomeMessage(d){
 function researchComparison(a){
   const box=document.createElement('section');box.className='research-comparison';
   const coverage=a.coverage||{},cells=new Map((a.method_table||[]).map(c=>[c.paper_id+':'+c.field,c]));
-  const cell=(pid,field)=>{const c=cells.get(pid+':'+field);return c?.status==='known'?esc(c.value):'<span class="detail">Evidence needed</span>';};
-  box.innerHTML=`<h3>Research comparison</h3><p class="detail">${coverage.complete_papers||0} of ${coverage.reviewed_papers||0} reviewed papers have supported problem & method evidence (target: ${coverage.target||2}) · ${coverage.needs_more?'Further evidence required':'Coverage target reached'}</p><div class="comparison-scroll"><table><thead><tr><th>Paper / source</th><th>Research problem</th><th>Method</th></tr></thead><tbody>${(a.papers||[]).map(p=>`<tr><td><b>${esc(p.title)}</b><small>${esc(p.scope==='full10'?'A · Full10 SDK':p.scope==='metadata'?'Metadata only':p.scope==='search_excerpt'?'Search excerpt · D adapter':p.scope==='abstract'?'Abstract · D adapter':'Web text · D adapter')}</small></td><td>${cell(p.paper_id,'research_problem')}</td><td>${cell(p.paper_id,'method')}</td></tr>`).join('')}</tbody></table></div>`;
+  const say=(zh,en)=>LANG_EN?en:zh;
+  const fieldName=f=>LANG_EN?f:({research_problem:'研究问题',method:'方法'}[f]||f);
+  const cell=(pid,field)=>{const c=cells.get(pid+':'+field);return c?.status==='known'?esc(c.value):'<span class="detail">'+say('待补充证据','Evidence needed')+'</span>';};
+  const coverageText=say(`已检查 ${coverage.reviewed_papers||0} 篇，其中 ${coverage.complete_papers||0} 篇的研究问题与方法均有证据支持；目标 ${coverage.target||2} 篇。${coverage.needs_more?'仍有待查项。':'已达到覆盖目标。'}`,`${coverage.complete_papers||0} of ${coverage.reviewed_papers||0} reviewed papers have supported problem & method evidence (target: ${coverage.target||2}) · ${coverage.needs_more?'Further evidence required':'Coverage target reached'}`);
+  const scopeLabel=scope=>({full10:say('A · Full10 论文记录','A · Full10 SDK'),metadata:say('仅有元数据','Metadata only'),search_excerpt:say('搜索摘录 · D 适配','Search excerpt · D adapter'),abstract:say('摘要 · D 适配','Abstract · D adapter')}[scope]||say('网页文本 · D 适配','Web text · D adapter'));
+  box.innerHTML=`<h3>${say('论文比较','Research comparison')}</h3><p class="detail">${esc(coverageText)}</p><div class="comparison-scroll"><table><thead><tr><th>${say('论文与来源','Paper / source')}</th><th>${say('研究问题','Research problem')}</th><th>${say('方法','Method')}</th></tr></thead><tbody>${(a.papers||[]).map(p=>`<tr><td><b>${esc(p.title)}</b><small>${esc(scopeLabel(p.scope))}</small></td><td>${cell(p.paper_id,'research_problem')}</td><td>${cell(p.paper_id,'method')}</td></tr>`).join('')}</tbody></table></div>`;
   const names=new Map((a.papers||[]).map(p=>[p.paper_id,p.title]));
-  const relations=document.createElement('details');relations.className='reply-cites';relations.innerHTML=`<summary>Cross-paper alignment · ${(a.relationships||[]).length} pairs</summary>`;
-  (a.relationships||[]).forEach(r=>{const row=document.createElement('div');row.className='alignment-row';row.innerHTML=`<b>${esc(names.get(r.left))} ↔ ${esc(names.get(r.right))}</b><div class="detail">${r.fields.length?'Supported dimensions: '+esc(r.fields.join(', ')):'Insufficient evidence for a comparison'}</div>`;relations.append(row);});
-  box.append(relations);
-  const sources=document.createElement('details');sources.className='reply-cites';sources.innerHTML=`<summary>Evidence · ${(a.sources||[]).length} sources</summary>`;
-  (a.sources||[]).forEach(source=>{const row=document.createElement('div');row.className='quote-row';const label=source.page?'PDF p. '+source.page:source.scope==='abstract'?'Abstract':source.scope==='search_excerpt'?'Search excerpt':'Web text';row.innerHTML=`<button class="page-link">${esc(label)} ↗</button><div class="markdown evidence-text">${renderMarkdown(source.text||"")}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector('button').onclick=()=>source.url?window.open(source.url,'_blank','noopener'):openConversationSource(source);sources.append(row);});box.append(sources);
-  if(a.missing?.length){const note=document.createElement('p');note.className='detail';note.textContent=`${a.missing.length} comparison cells still need evidence. No citation relationship or numeric superiority is inferred.`;box.append(note);}
+  const relations=document.createElement('details');relations.className='reply-cites';relations.innerHTML=`<summary>${say('跨论文对照','Cross-paper alignment')} · ${(a.relationships||[]).length} ${say('组','pairs')}</summary>`;
+  (a.relationships||[]).forEach(r=>{const row=document.createElement('div');row.className='alignment-row';row.innerHTML=`<b>${esc(names.get(r.left))} ↔ ${esc(names.get(r.right))}</b><div class="detail">${r.fields.length?say('有证据支持的维度：','Supported dimensions: ')+esc(r.fields.map(fieldName).join('、')):say('证据不足，暂不能作出对比','Insufficient evidence for a comparison')}</div>`;relations.append(row);});box.append(relations);
+  const sources=document.createElement('details');sources.className='reply-cites';sources.innerHTML=`<summary>${say('原文证据','Evidence')} · ${(a.sources||[]).length} ${say('条','sources')}</summary>`;
+  (a.sources||[]).forEach(source=>{const row=document.createElement('div');row.className='quote-row';const label=source.page?say('PDF 第 '+source.page+' 页','PDF p. '+source.page):source.scope==='abstract'?say('摘要','Abstract'):source.scope==='search_excerpt'?say('搜索摘录','Search excerpt'):say('网页原文','Web text');row.innerHTML=`<button class="page-link">${esc(label)} ↗</button><div class="markdown evidence-text">${renderMarkdown(source.text||'')}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector('button').onclick=()=>source.url?window.open(source.url,'_blank','noopener'):openConversationSource(source);sources.append(row);});box.append(sources);
+  if(a.missing?.length){const note=document.createElement('p');note.className='detail';note.textContent=say(`还有 ${a.missing.length} 项对比字段需要补充证据。当前对照不代表引用关系、因果关系或数值优劣。`,`${a.missing.length} comparison cells still need evidence. No citation relationship or numeric superiority is inferred.`);box.append(note);}
   return box;
 }
 

@@ -1,0 +1,1075 @@
+{
+  "record_type": "中文真实运行的历史记录，不用作新的实时答案",
+  "recorded_at": "2026-12-06T01:55:45.739225+00:00",
+  "request": {
+    "attachments": [],
+    "question": "请调研 CoOp、CoCoOp、ProGrad 和 MaPLe 这些提示学习方法，比较它们的研究问题和方法，并提供原文依据。"
+  },
+  "summary": {
+    "name": "01_文字找论文",
+    "run_id": "26d73468f959",
+    "status": "ok",
+    "stop": "coverage_satisfied",
+    "step_count": 30,
+    "modules": [
+      "D",
+      "辅助",
+      "A",
+      "B",
+      "C"
+    ],
+    "seconds": 20.06,
+    "searches": 2,
+    "comparison_rounds": 2,
+    "C_calls": 2,
+    "B_calls": 2,
+    "labels": [],
+    "coverage": {
+      "complete_papers": 3,
+      "target": 3,
+      "reviewed_papers": 4,
+      "needs_more": false,
+      "review_rounds": 2,
+      "model_calls": 4
+    },
+    "same_run": true
+  },
+  "trace": [
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "启动任务与调度工具",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.start",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "question": "请调研 CoOp、CoCoOp、ProGrad 和 MaPLe 这些提示学习方法，比较它们的研究问题和方法，并提供原文依据。",
+        "paper_ids": []
+      },
+      "outputs": {
+        "purpose": "启动编排，依次调用实际需要的模块"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断调研深度",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.decide_depth",
+      "status": "ok",
+      "detail": "",
+      "ms": 978.266,
+      "inputs": {
+        "query": "请调研 CoOp、CoCoOp、ProGrad 和 MaPLe 这些提示学习方法，比较它们的研究问题和方法，并提供原文依据。"
+      },
+      "outputs": {
+        "depth": "deep",
+        "reason": "需要比较四种提示学习方法的领域全貌、研究问题与方法差异，并追溯原文依据，需多角度检索。",
+        "search_query": "prompt learning vision-language models comparison",
+        "sub_queries": [
+          "prompt learning survey vision-language models",
+          "CoOp CoCoOp ProGrad MaPLe methods",
+          "prompt learning benchmark few-shot generalization"
+        ],
+        "decision_source": "model"
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "模型生成",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.generate",
+      "status": "ok",
+      "detail": "",
+      "ms": 977.933,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "uage models comparison\", \"sub_queries\": [\"prompt learning survey vision-language models\", \"CoOp CoCoOp ProGrad MaPLe methods\", \"prompt learning benchmark few-shot generalization\"]}",
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 88,
+          "total_tokens": 281,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 193
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 687.868,
+      "inputs": {
+        "query": "prompt learning vision-language models comparison",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 10,
+        "collected": 10
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 206.893,
+      "inputs": {
+        "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.24276v1"
+      },
+      "outputs": {
+        "characters": 16000,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.233,
+      "inputs": {
+        "paper_id": "research-5315bc446f1fcf87"
+      },
+      "outputs": {
+        "title": "Hierarchical Prompt Learning for Hyperbolic Vision-Language Models - CoHyPLO",
+        "evidence_count": 4,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "error",
+      "detail": "0 条原文记录",
+      "ms": 4264.67,
+      "inputs": {
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39083/43045"
+      },
+      "outputs": {},
+      "error": "DeepSeek 检索返回 HTTP 404：{\"error\":{\"message\":\"failed to fetch URL (request_id: 08669fb2-d9d5-42ed-a1c9-1308960a6c5f)\",\"type\":\"not_found_error\",\"p"
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "1 条原文记录",
+      "ms": 0.289,
+      "inputs": {
+        "paper_id": "research-2ebb4aff26589384"
+      },
+      "outputs": {
+        "title": "Dropout Prompt Learning: Towards Robust and Adaptive Vision-Language Models",
+        "evidence_count": 1,
+        "scope": "search_excerpt",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.198,
+      "inputs": {
+        "paper_id": "research-5315bc446f1fcf87"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_1",
+          "research-5315bc446f1fcf87::text_2",
+          "research-5315bc446f1fcf87::text_3",
+          "research-5315bc446f1fcf87::text_4"
+        ]
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "4 hits · tfidf_sourceaware · 新增 4",
+      "ms": 1234.701,
+      "inputs": {
+        "question": "请调研 CoOp、CoCoOp、ProGrad 和 MaPLe 这些提示学习方法，比较它们的研究问题和方法，并提供原文依据。",
+        "paper_ids": [
+          "research-5315bc446f1fcf87"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_2",
+          "research-5315bc446f1fcf87::text_1",
+          "research-5315bc446f1fcf87::text_3",
+          "research-5315bc446f1fcf87::text_4"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 4
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "模型整理检索词",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.prepare_query",
+      "status": "ok",
+      "detail": "",
+      "ms": 1213.586,
+      "inputs": {
+        "model": "deepseek-chat",
+        "purpose": "将问题转为英文检索词，不生成论文答案"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Please investigate the prompt learning methods CoOp, CoCoOp, ProGrad, and MaPLe, compare their research problems and methods, and provide evidence from the original texts.",
+        "usage": {
+          "prompt_tokens": 97,
+          "completion_tokens": 42,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=ok",
+      "ms": 2262.039,
+      "inputs": {
+        "question": {
+          "text": "请调研 CoOp、CoCoOp、ProGrad 和 MaPLe 这些提示学习方法，比较它们的研究问题和方法，并提供原文依据。",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "research-5315bc446f1fcf87"
+        ],
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_2",
+          "research-5315bc446f1fcf87::text_1",
+          "research-5315bc446f1fcf87::text_3",
+          "research-5315bc446f1fcf87::text_4"
+        ],
+        "row_ids": []
+      },
+      "outputs": {
+        "comparison_status": "ok",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 1311.233,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 2 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 4439,
+          "completion_tokens": 176,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 947.359,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 2 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 225,
+          "completion_tokens": 144,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "D.check_coverage",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.check_coverage",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.315,
+      "inputs": {
+        "reviewed": 2,
+        "comparison_status": "ok"
+      },
+      "outputs": {
+        "complete_papers": 1,
+        "target": 3,
+        "reviewed_papers": 2,
+        "needs_more": true,
+        "review_rounds": 1,
+        "model_calls": 2,
+        "reason": "C found missing problem/method evidence; expand within the remaining budget"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "开启相关检索分支",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.branch",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.56,
+      "inputs": {
+        "query": "prompt learning survey vision-language models"
+      },
+      "outputs": {
+        "reason": "按调研计划扩展一个相关角度",
+        "remaining_queries": 2
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "调用外部学术搜索",
+      "implementation": "D 编排与界面集成",
+      "tool": "S.search",
+      "status": "ok",
+      "detail": "",
+      "ms": 661.697,
+      "inputs": {
+        "query": "prompt learning survey vision-language models",
+        "per_page": 10
+      },
+      "outputs": {
+        "hits": 10,
+        "pool": 10,
+        "request_attempts": 1,
+        "engine": "deepseek",
+        "new": 8,
+        "collected": 18
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 221.456,
+      "inputs": {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950705125017484?via%3Dihub"
+      },
+      "outputs": {
+        "characters": 15156,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.453,
+      "inputs": {
+        "paper_id": "research-ef67359f212b3569"
+      },
+      "outputs": {
+        "title": "ProgCoPL: Progressive co-prompt learning for vision-language models",
+        "evidence_count": 4,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "A.fetch_source",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.fetch_source",
+      "status": "ok",
+      "detail": "0 条原文记录",
+      "ms": 5515.09,
+      "inputs": {
+        "url": "https://ijcai.org/proceedings/2025/655"
+      },
+      "outputs": {
+        "characters": 16000,
+        "scope": "web_text",
+        "provider": "D document adapter"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.731,
+      "inputs": {
+        "paper_id": "research-5fe4bd952175c9a1"
+      },
+      "outputs": {
+        "title": "BMIP: Bi-directional Modality Interaction Prompt Learning for VLM",
+        "evidence_count": 4,
+        "scope": "web_text",
+        "provider": "research_adapter",
+        "row_count": 0
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.67,
+      "inputs": {
+        "paper_id": "research-5315bc446f1fcf87"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_1",
+          "research-5315bc446f1fcf87::text_2",
+          "research-5315bc446f1fcf87::text_3",
+          "research-5315bc446f1fcf87::text_4"
+        ]
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.445,
+      "inputs": {
+        "paper_id": "research-ef67359f212b3569"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-ef67359f212b3569::text_1",
+          "research-ef67359f212b3569::text_2",
+          "research-ef67359f212b3569::text_3",
+          "research-ef67359f212b3569::text_4"
+        ]
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "D 的本地文件适配；不冒充队友 Full10 解析器",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "4 条原文记录",
+      "ms": 0.437,
+      "inputs": {
+        "paper_id": "research-5fe4bd952175c9a1"
+      },
+      "outputs": {
+        "row_ids": [],
+        "evidence_ids": [
+          "research-5fe4bd952175c9a1::text_1",
+          "research-5fe4bd952175c9a1::text_2",
+          "research-5fe4bd952175c9a1::text_3",
+          "research-5fe4bd952175c9a1::text_4"
+        ]
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 5",
+      "ms": 11.032,
+      "inputs": {
+        "question": "请调研 CoOp、CoCoOp、ProGrad 和 MaPLe 这些提示学习方法，比较它们的研究问题和方法，并提供原文依据。",
+        "paper_ids": [
+          "research-5315bc446f1fcf87",
+          "research-ef67359f212b3569",
+          "research-5fe4bd952175c9a1"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_2",
+          "research-ef67359f212b3569::text_2",
+          "research-5fe4bd952175c9a1::text_4",
+          "research-5315bc446f1fcf87::text_1",
+          "research-ef67359f212b3569::text_1"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 5
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=ok",
+      "ms": 3996.526,
+      "inputs": {
+        "question": {
+          "text": "请调研 CoOp、CoCoOp、ProGrad 和 MaPLe 这些提示学习方法，比较它们的研究问题和方法，并提供原文依据。",
+          "kind": "method",
+          "fields": [
+            "research_problem",
+            "method"
+          ]
+        },
+        "paper_ids": [
+          "research-5315bc446f1fcf87",
+          "research-ef67359f212b3569",
+          "research-5fe4bd952175c9a1"
+        ],
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_2",
+          "research-ef67359f212b3569::text_2",
+          "research-5fe4bd952175c9a1::text_4",
+          "research-5315bc446f1fcf87::text_1",
+          "research-ef67359f212b3569::text_1"
+        ],
+        "row_ids": []
+      },
+      "outputs": {
+        "comparison_status": "ok",
+        "selected_row_ids": []
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 2077.629,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 6 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 5072,
+          "completion_tokens": 476,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "LLM.align_evidence",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.align_evidence",
+      "status": "ok",
+      "detail": "",
+      "ms": 1913.67,
+      "inputs": {
+        "model": "deepseek-chat"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "Returned 6 source-linked comparison entries",
+        "usage": {
+          "prompt_tokens": 520,
+          "completion_tokens": 415,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "D.check_coverage",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.check_coverage",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.756,
+      "inputs": {
+        "reviewed": 4,
+        "comparison_status": "ok"
+      },
+      "outputs": {
+        "complete_papers": 3,
+        "target": 3,
+        "reviewed_papers": 4,
+        "needs_more": false,
+        "review_rounds": 2,
+        "model_calls": 4,
+        "reason": "Evidence coverage is sufficient"
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "整理答案并决定停止",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.finish",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "tool_steps": 28
+      },
+      "outputs": {
+        "stop_reason": "coverage_satisfied",
+        "budget": {
+          "searches": 2,
+          "rounds": 2
+        },
+        "elapsed_seconds": 20.06
+      }
+    }
+  ],
+  "analysis": {
+    "papers": [
+      {
+        "paper_id": "research-5315bc446f1fcf87",
+        "work_id": "ds-522861c04476",
+        "title": "Hierarchical Prompt Learning for Hyperbolic Vision-Language Models - CoHyPLO",
+        "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.24276v1",
+        "scope": "web_text"
+      },
+      {
+        "paper_id": "research-2ebb4aff26589384",
+        "work_id": "ds-3f624e501997",
+        "title": "Dropout Prompt Learning: Towards Robust and Adaptive Vision-Language Models",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39083/43045",
+        "scope": "search_excerpt"
+      },
+      {
+        "paper_id": "research-ef67359f212b3569",
+        "work_id": "ds-3b0d782e55da",
+        "title": "ProgCoPL: Progressive co-prompt learning for vision-language models",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950705125017484?via%3Dihub",
+        "scope": "web_text"
+      },
+      {
+        "paper_id": "research-5fe4bd952175c9a1",
+        "work_id": "ds-d41d4606f660",
+        "title": "BMIP: Bi-directional Modality Interaction Prompt Learning for VLM",
+        "url": "https://ijcai.org/proceedings/2025/655",
+        "scope": "web_text"
+      }
+    ],
+    "method_table": [
+      {
+        "paper_id": "research-5315bc446f1fcf87",
+        "field": "research_problem",
+        "status": "known",
+        "value": "Existing prompt learning methods, meanwhile, treat class labels as a flat set and do not exploit available taxonomic structure.",
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_1"
+        ],
+        "source_quotes": [
+          {
+            "evidence_id": "research-5315bc446f1fcf87::text_1",
+            "quote": "Existing prompt learning methods, meanwhile, treat class labels as a flat set and do not exploit available taxonomic structure.",
+            "source_field": "text"
+          }
+        ],
+        "basis": "extractive_value",
+        "evidence_chunk_ids": [
+          "research-5315bc446f1fcf87::text_1"
+        ],
+        "source_refs": [
+          {
+            "paper_id": "research-5315bc446f1fcf87",
+            "source_version": "sha256:5315bc446f1fcf87b0e6a06dd5c7f453fd20aec894fe8c6d13b47c66310b5d5e",
+            "type": "text",
+            "evidence_id": "research-5315bc446f1fcf87::text_1",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "paper_id": "research-5315bc446f1fcf87",
+        "field": "method",
+        "status": "known",
+        "value": "it augments a class prompt learner with a separate parent prompt learner, parent-level supervision, hyperbolic entailment regularization, and parent-feedback logit fusion",
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_1"
+        ],
+        "source_quotes": [
+          {
+            "evidence_id": "research-5315bc446f1fcf87::text_1",
+            "quote": "it augments a class prompt learner with a separate parent prompt learner, parent-level supervision, hyperbolic entailment regularization, and parent-feedback logit fusion",
+            "source_field": "text"
+          }
+        ],
+        "basis": "extractive_value",
+        "evidence_chunk_ids": [
+          "research-5315bc446f1fcf87::text_1"
+        ],
+        "source_refs": [
+          {
+            "paper_id": "research-5315bc446f1fcf87",
+            "source_version": "sha256:5315bc446f1fcf87b0e6a06dd5c7f453fd20aec894fe8c6d13b47c66310b5d5e",
+            "type": "text",
+            "evidence_id": "research-5315bc446f1fcf87::text_1",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "paper_id": "research-ef67359f212b3569",
+        "field": "research_problem",
+        "status": "known",
+        "value": "they lack sufficient cross-modal interaction, and the prompts at different layers of the encoders are independent, thus failing to effectively guide the encoders to accurately capture task-aware information",
+        "evidence_ids": [
+          "research-ef67359f212b3569::text_1"
+        ],
+        "source_quotes": [
+          {
+            "evidence_id": "research-ef67359f212b3569::text_1",
+            "quote": "they lack sufficient cross-modal interaction, and the prompts at different layers of the encoders are independent, thus failing to effectively guide the encoders to accurately capture task-aware information",
+            "source_field": "text"
+          }
+        ],
+        "basis": "extractive_value",
+        "evidence_chunk_ids": [
+          "research-ef67359f212b3569::text_1"
+        ],
+        "source_refs": [
+          {
+            "paper_id": "research-ef67359f212b3569",
+            "source_version": "sha256:ef67359f212b3569d0df699e82a4d55d7e07a565e2003f6657ea3ee985c6a7a6",
+            "type": "text",
+            "evidence_id": "research-ef67359f212b3569::text_1",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "paper_id": "research-ef67359f212b3569",
+        "field": "method",
+        "status": "known",
+        "value": "inserts prompt tokens guided by text semantics into the image encoder layers, and concurrently, visual-guided text prompt tokens are also inserted into the text encoder layers",
+        "evidence_ids": [
+          "research-ef67359f212b3569::text_1"
+        ],
+        "source_quotes": [
+          {
+            "evidence_id": "research-ef67359f212b3569::text_1",
+            "quote": "inserts prompt tokens guided by text semantics into the image encoder layers, and concurrently, visual-guided text prompt tokens are also inserted into the text encoder layers",
+            "source_field": "text"
+          }
+        ],
+        "basis": "extractive_value",
+        "evidence_chunk_ids": [
+          "research-ef67359f212b3569::text_1"
+        ],
+        "source_refs": [
+          {
+            "paper_id": "research-ef67359f212b3569",
+            "source_version": "sha256:ef67359f212b3569d0df699e82a4d55d7e07a565e2003f6657ea3ee985c6a7a6",
+            "type": "text",
+            "evidence_id": "research-ef67359f212b3569::text_1",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "paper_id": "research-5fe4bd952175c9a1",
+        "field": "research_problem",
+        "status": "known",
+        "value": "how to exploit the bi-directional interaction between the two modalities in VLMs remains a significant yet unsolved challenge",
+        "evidence_ids": [
+          "research-5fe4bd952175c9a1::text_4"
+        ],
+        "source_quotes": [
+          {
+            "evidence_id": "research-5fe4bd952175c9a1::text_4",
+            "quote": "how to exploit the bi-directional interaction between the two modalities in VLMs remains a significant yet unsolved challenge",
+            "source_field": "text"
+          }
+        ],
+        "basis": "extractive_value",
+        "evidence_chunk_ids": [
+          "research-5fe4bd952175c9a1::text_4"
+        ],
+        "source_refs": [
+          {
+            "paper_id": "research-5fe4bd952175c9a1",
+            "source_version": "sha256:5fe4bd952175c9a1b01672d91198817d0d1f6d9023de07a3ea3118af78c94617",
+            "type": "text",
+            "evidence_id": "research-5fe4bd952175c9a1::text_4",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "paper_id": "research-5fe4bd952175c9a1",
+        "field": "method",
+        "status": "known",
+        "value": "we designed an innovative aggregation function for multi-modal interaction",
+        "evidence_ids": [
+          "research-5fe4bd952175c9a1::text_4"
+        ],
+        "source_quotes": [
+          {
+            "evidence_id": "research-5fe4bd952175c9a1::text_4",
+            "quote": "we designed an innovative aggregation function for multi-modal interaction",
+            "source_field": "text"
+          }
+        ],
+        "basis": "extractive_value",
+        "evidence_chunk_ids": [
+          "research-5fe4bd952175c9a1::text_4"
+        ],
+        "source_refs": [
+          {
+            "paper_id": "research-5fe4bd952175c9a1",
+            "source_version": "sha256:5fe4bd952175c9a1b01672d91198817d0d1f6d9023de07a3ea3118af78c94617",
+            "type": "text",
+            "evidence_id": "research-5fe4bd952175c9a1::text_4",
+            "page": 4
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "left": "research-5315bc446f1fcf87",
+        "right": "research-2ebb4aff26589384",
+        "fields": [],
+        "status": "insufficient_evidence",
+        "evidence_ids": []
+      },
+      {
+        "left": "research-5315bc446f1fcf87",
+        "right": "research-ef67359f212b3569",
+        "fields": [
+          "research_problem",
+          "method"
+        ],
+        "status": "supported",
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_1",
+          "research-ef67359f212b3569::text_1"
+        ]
+      },
+      {
+        "left": "research-5315bc446f1fcf87",
+        "right": "research-5fe4bd952175c9a1",
+        "fields": [
+          "research_problem",
+          "method"
+        ],
+        "status": "supported",
+        "evidence_ids": [
+          "research-5315bc446f1fcf87::text_1",
+          "research-5fe4bd952175c9a1::text_4"
+        ]
+      },
+      {
+        "left": "research-2ebb4aff26589384",
+        "right": "research-ef67359f212b3569",
+        "fields": [],
+        "status": "insufficient_evidence",
+        "evidence_ids": []
+      },
+      {
+        "left": "research-2ebb4aff26589384",
+        "right": "research-5fe4bd952175c9a1",
+        "fields": [],
+        "status": "insufficient_evidence",
+        "evidence_ids": []
+      },
+      {
+        "left": "research-ef67359f212b3569",
+        "right": "research-5fe4bd952175c9a1",
+        "fields": [
+          "research_problem",
+          "method"
+        ],
+        "status": "supported",
+        "evidence_ids": [
+          "research-ef67359f212b3569::text_1",
+          "research-5fe4bd952175c9a1::text_4"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "evidence_id": "research-5315bc446f1fcf87::text_2",
+        "paper_id": "research-5315bc446f1fcf87",
+        "page": null,
+        "document_position": 2,
+        "scope": "web_text",
+        "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.24276v1",
+        "text": "side. Many prompt learning benchmarks come with, or naturally admit, semantic hierarchies, such as WordNet hypernyms for ImageNet (Miller, 1995; Deng et al., 2009) and scene-type groupings for SUN397 (Xiao et al., 2010). Standard prompt learners nevertheless predict over a flat vocabulary of leaf cl"
+      },
+      {
+        "evidence_id": "research-ef67359f212b3569::text_2",
+        "paper_id": "research-ef67359f212b3569",
+        "page": null,
+        "document_position": 2,
+        "scope": "web_text",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950705125017484?via%3Dihub",
+        "text": "in domain generalization tasks. (3) Joint prompt learning, such as MaPLe [17], and UPT [18] (as shown in Fig. 1(c)), which can be viewed as an integration of text prompt learning and visual prompt learning. This approach inserts learnable prompt tokens into both the text and vision branches, and int"
+      },
+      {
+        "evidence_id": "research-5fe4bd952175c9a1::text_4",
+        "paper_id": "research-5fe4bd952175c9a1",
+        "page": null,
+        "document_position": 4,
+        "scope": "web_text",
+        "url": "https://ijcai.org/proceedings/2025/655",
+        "text": "ition, pages 16816-16825, 2022.\n- [Zhou et al., 2022b] Kaiyang Zhou, Jingkang Yang, Chen Change Loy, and Ziwei Liu. Learning to prompt for vision-language models. International Journal of Computer Vision, pages 2337-2348, 2022.\n- [Zhou et al., 2024] Zhi Zhou, Ming Yang, Jiang-Xin Shi, Lan- Zhe Guo, "
+      },
+      {
+        "evidence_id": "research-5315bc446f1fcf87::text_1",
+        "paper_id": "research-5315bc446f1fcf87",
+        "page": null,
+        "document_position": 1,
+        "scope": "web_text",
+        "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.24276v1",
+        "text": "License: CC BY 4.0\n\narXiv:2609.24276v1 [cs.CV] 21 Sep 2026\n\n# Hierarchical Prompt Learning for Hyperbolic\nVision-Language Models\n\nAndro Erdelez aer@ece.au.dk Affiliation: Aarhus University Pascal Mettes P.S.M.Mettes@uva.nl Affiliation: University of Amsterdam Behzad Bozorgtabar behzad@ece.au.dk Affi"
+      },
+      {
+        "evidence_id": "research-ef67359f212b3569::text_1",
+        "paper_id": "research-ef67359f212b3569",
+        "page": null,
+        "document_position": 1,
+        "scope": "web_text",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950705125017484?via%3Dihub",
+        "text": "Skip to main contentSkip to article\n\n## Published by: Elsevier\n\n### Published by\n\n## Abstract\n\nCLIP (Contrastive Language-Image Pretraining), a large-scale pretrained vision-language model, projects input images and text into a shared semantic space to achieve cross-modal alignment and demonstrates "
+      }
+    ],
+    "status": "ok",
+    "coverage": {
+      "complete_papers": 3,
+      "target": 3,
+      "reviewed_papers": 4,
+      "needs_more": false,
+      "review_rounds": 2,
+      "model_calls": 4
+    },
+    "missing": [],
+    "follow_up_questions": [],
+    "comparison_note": "Problem/method alignment only; no citation, causality or numeric superiority is inferred."
+  },
+  "labels": []
+}

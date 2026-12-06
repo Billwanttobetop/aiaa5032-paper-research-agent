@@ -1,0 +1,317 @@
+{
+  "record_type": "中文真实运行的历史记录，不用作新的实时答案",
+  "recorded_at": "2026-12-06T01:55:45.739225+00:00",
+  "request": {
+    "question": {
+      "text": "ProGrad 论文中 CLIP 的 Base 准确率 61.72 和 New 准确率 65.91，能直接比较并判断谁更好吗？请核对实验条件。",
+      "kind": "result",
+      "pairs": [
+        [
+          "arxiv_2205_14865::tab_001::T1::res_0000",
+          "arxiv_2205_14865::tab_001::T1::res_0001"
+        ]
+      ]
+    },
+    "paper_ids": [
+      "arxiv_2205_14865"
+    ]
+  },
+  "summary": {
+    "name": "03_数值条件核验",
+    "run_id": "8209a8b48165",
+    "status": "ok",
+    "stop": "done",
+    "step_count": 10,
+    "modules": [
+      "D",
+      "A",
+      "B",
+      "辅助",
+      "C"
+    ],
+    "seconds": 0.884,
+    "searches": 1,
+    "comparison_rounds": 2,
+    "C_calls": 2,
+    "B_calls": 1,
+    "labels": [
+      "mismatched"
+    ],
+    "coverage": null,
+    "same_run": true
+  },
+  "trace": [
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "启动任务与调度工具",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.start",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "question": {
+          "text": "ProGrad 论文中 CLIP 的 Base 准确率 61.72 和 New 准确率 65.91，能直接比较并判断谁更好吗？请核对实验条件。",
+          "kind": "result",
+          "pairs": [
+            [
+              "arxiv_2205_14865::tab_001::T1::res_0000",
+              "arxiv_2205_14865::tab_001::T1::res_0001"
+            ]
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2205_14865"
+        ]
+      },
+      "outputs": {
+        "purpose": "启动编排，依次调用实际需要的模块"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "读取论文卡片与结果行",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_paper",
+      "status": "ok",
+      "detail": "885 条原文记录",
+      "ms": 7.925,
+      "inputs": {
+        "paper_id": "arxiv_2205_14865"
+      },
+      "outputs": {
+        "row_count": 510,
+        "evidence_count": 885,
+        "source_version": "sha256:57339b4172a6bf7cfb2777c597bf576a38d04867d962ee3c7c883fa088cd9860"
+      }
+    },
+    {
+      "module": "B",
+      "module_name": "证据检索",
+      "owner": "Liujun Yang",
+      "action": "检索支持回答的原文",
+      "implementation": "队友 B · TF-IDF 检索",
+      "tool": "B.search_evidence",
+      "status": "ok",
+      "detail": "5 hits · tfidf_sourceaware · 新增 5",
+      "ms": 874.925,
+      "inputs": {
+        "question": "ProGrad 论文中 CLIP 的 Base 准确率 61.72 和 New 准确率 65.91，能直接比较并判断谁更好吗？请核对实验条件。",
+        "paper_ids": [
+          "arxiv_2205_14865"
+        ],
+        "top_k": 5
+      },
+      "outputs": {
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0001",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0000",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0002",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0010",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0009"
+        ],
+        "strategy": "tfidf_sourceaware",
+        "no_evidence": [],
+        "excluded_by_budget": [],
+        "new_evidence": 5
+      }
+    },
+    {
+      "module": "辅助",
+      "module_name": "模型辅助",
+      "owner": "模型服务",
+      "action": "模型整理检索词",
+      "implementation": "模型辅助，不计作 A/B/C 算法贡献",
+      "tool": "LLM.prepare_query",
+      "status": "ok",
+      "detail": "",
+      "ms": 760.469,
+      "inputs": {
+        "model": "deepseek-chat",
+        "purpose": "将问题转为英文检索词，不生成论文答案"
+      },
+      "outputs": {
+        "model": "deepseek-chat",
+        "latest_line": "In the ProGrad paper, CLIP's Base accuracy is 61.72 and New accuracy is 65.91. Can they be directly compared to determine which is better? Please verify the experimental conditions",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 48,
+          "cost_rmb": null
+        }
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=partial",
+      "ms": 0.254,
+      "inputs": {
+        "question": {
+          "text": "ProGrad 论文中 CLIP 的 Base 准确率 61.72 和 New 准确率 65.91，能直接比较并判断谁更好吗？请核对实验条件。",
+          "kind": "result",
+          "pairs": [
+            [
+              "arxiv_2205_14865::tab_001::T1::res_0000",
+              "arxiv_2205_14865::tab_001::T1::res_0001"
+            ]
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2205_14865"
+        ],
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0001",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0000",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0002",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0010",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0009"
+        ],
+        "available_rows": 510
+      },
+      "outputs": {
+        "comparison_status": "partial",
+        "selected_row_ids": [
+          "arxiv_2205_14865::tab_001::T1::res_0000",
+          "arxiv_2205_14865::tab_001::T1::res_0001"
+        ]
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "判断缺失并补检",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.follow_up",
+      "status": "ok",
+      "detail": "",
+      "ms": 0.047,
+      "inputs": {
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_001::T1::ev_caption",
+          "arxiv_2205_14865::tab_001::T1::ev_shared_b0_q2"
+        ]
+      },
+      "outputs": {
+        "reason": "C 指出字段缺原文支持；按 A 的结构化引用精确回查",
+        "remaining_rounds": 1
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 7 页",
+      "ms": 0.064,
+      "inputs": {
+        "evidence_id": "arxiv_2205_14865::tab_001::T1::ev_caption"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2205_14865::tab_001::T1::ev_caption",
+        "page": 7,
+        "paper_id": "arxiv_2205_14865"
+      }
+    },
+    {
+      "module": "A",
+      "module_name": "论文解析与数据",
+      "owner": "Yehang Zhang",
+      "action": "按引用回查原文",
+      "implementation": "队友 A · Full10 SDK（259 文件与交付包一致）",
+      "tool": "A.get_evidence",
+      "status": "ok",
+      "detail": "原文第 7 页",
+      "ms": 0.066,
+      "inputs": {
+        "evidence_id": "arxiv_2205_14865::tab_001::T1::ev_shared_b0_q2"
+      },
+      "outputs": {
+        "evidence_id": "arxiv_2205_14865::tab_001::T1::ev_shared_b0_q2",
+        "page": 7,
+        "paper_id": "arxiv_2205_14865"
+      }
+    },
+    {
+      "module": "C",
+      "module_name": "比较与核验",
+      "owner": "框架基线；Jialong 独立贡献待核验",
+      "action": "检查实验条件与可比性",
+      "implementation": "Codex 框架基线（7 文件一致仅核对版本，非独立交付证明）",
+      "tool": "C.compare_papers",
+      "status": "ok",
+      "detail": "status=ok",
+      "ms": 0.164,
+      "inputs": {
+        "question": {
+          "text": "ProGrad 论文中 CLIP 的 Base 准确率 61.72 和 New 准确率 65.91，能直接比较并判断谁更好吗？请核对实验条件。",
+          "kind": "result",
+          "pairs": [
+            [
+              "arxiv_2205_14865::tab_001::T1::res_0000",
+              "arxiv_2205_14865::tab_001::T1::res_0001"
+            ]
+          ]
+        },
+        "paper_ids": [
+          "arxiv_2205_14865"
+        ],
+        "evidence_ids": [
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0001",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0000",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0002",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0010",
+          "arxiv_2205_14865::tab_001::T1::ev_cell_0009",
+          "arxiv_2205_14865::tab_001::T1::ev_caption",
+          "arxiv_2205_14865::tab_001::T1::ev_shared_b0_q2"
+        ],
+        "available_rows": 510
+      },
+      "outputs": {
+        "comparison_status": "ok",
+        "selected_row_ids": [
+          "arxiv_2205_14865::tab_001::T1::res_0000",
+          "arxiv_2205_14865::tab_001::T1::res_0001"
+        ]
+      }
+    },
+    {
+      "module": "D",
+      "module_name": "编排与集成",
+      "owner": "Guo Xuan",
+      "action": "整理答案并决定停止",
+      "implementation": "D 编排与界面集成",
+      "tool": "D.finish",
+      "status": "ok",
+      "detail": "",
+      "ms": null,
+      "inputs": {
+        "tool_steps": 8
+      },
+      "outputs": {
+        "stop_reason": "done",
+        "budget": {
+          "searches": 1,
+          "rounds": 2
+        },
+        "elapsed_seconds": 0.884
+      }
+    }
+  ],
+  "analysis": null,
+  "labels": [
+    "mismatched"
+  ]
+}

@@ -105,7 +105,7 @@ The test suite runs without a real key. HTTP smoke tests isolate temporary proje
 
 ## Demonstrations
 
-See [demo/README.md](demo/README.md). The submission includes a small dedicated sample project and reproducible cases for text research, paper-seeded research, exact condition repair, and unresolved evidence. Recorded traces are dated historical evidence and never act as new live answers. Live search results, timings and step counts can change.
+See [demo/README.md](demo/README.md) and the [中文演示指南](demo/中文演示指南.md). Classroom questions default to Chinese; `--lang en` preserves English cases. The submission includes a small dedicated sample project and reproducible cases for text research, paper-seeded research, exact condition repair, and unresolved evidence. Recorded traces are dated historical evidence and never act as new live answers. Live search results, timings and step counts can change.
 
 ## Limits
 

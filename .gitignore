@@ -25,3 +25,5 @@ demo/课堂项目/project.json
 *.pptx
 *.key
 .DS_Store
+
+demo/中文课堂演示/

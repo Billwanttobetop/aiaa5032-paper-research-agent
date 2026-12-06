@@ -43,3 +43,7 @@ The numeric case obtains A's exact missing condition references, reruns C, and l
 - ProGrad: [Prompt-aligned Gradient for Prompt Tuning](https://arxiv.org/abs/2205.14865), the source version recorded by A. The included PDF hash must match A's snapshot.
 
 `prepare.py` validates the PDFs against A's source hashes and regenerates their project records. The Full10 SDK and original evidence remain unchanged.
+
+## Chinese classroom cases
+
+See [中文演示指南](中文演示指南.md). `run_long_cases.py` now defaults to Chinese questions. Use `--lang en` for English. Dated Chinese records are in `cases/zh/`; they are separate runs from the English slides.
