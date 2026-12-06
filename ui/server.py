@@ -240,7 +240,7 @@ def _attribution(tool, inputs, outputs):
     action = {"A.get_paper":"读取论文卡片与结果行", "A.get_evidence":"按引用回查原文", "B.search_evidence":"检索支持回答的原文",
               "C.compare_papers":"检查实验条件与可比性", "D.start":"启动任务与调度工具",
               "D.finish":"整理答案并决定停止", "D.retry_search":"限流后等待并重试", "D.read_selected_note":"按选择读取笔记原文", "D.follow_up":"判断缺失并补检", "D.branch":"开启相关检索分支", "D.prepare_query":"提炼论文检索主题", "LLM.generate":"模型生成", "LLM.prepare_query":"模型整理检索词", "D.decide_depth":"判断调研深度", "S.search":"调用外部学术搜索",
-              "D.present_answer":"生成中文回答与标题译名", "D.check_coverage":"检查证据覆盖与停止条件", "A.fetch_source":"获取论文网页原文", "LLM.align_evidence":"整理带出处的对比字段", "A.upload":"解析上传论文", "A.load_selected":"读取所选文件或笔记", "A.library_import":"导入论文", "LLM.chat":"模型对话"}.get(tool, tool)
+              "D.write_report":"综合证据并生成完整说明", "D.present_answer":"生成中文回答与标题译名", "D.check_coverage":"检查证据覆盖与停止条件", "A.fetch_source":"获取论文网页原文", "LLM.align_evidence":"整理带出处的对比字段", "A.upload":"解析上传论文", "A.load_selected":"读取所选文件或笔记", "A.library_import":"导入论文", "LLM.chat":"模型对话"}.get(tool, tool)
     implementation = "D 编排与界面集成"
     if module == "A":
         implementation = ("队友 A · Full10 SDK（259 文件与交付包一致）" if str(inputs.get("paper_id") or inputs.get("evidence_id", "")).startswith("arxiv_") else "D 的本地文件适配；不冒充队友 Full10 解析器")
@@ -308,7 +308,7 @@ def _run(controller: str, question, paper_ids: list[str], prepare=None, selected
             if prepare: paper_ids = prepare()
             out = (answer_selected(agent,question,paper_ids) if selected_read
                    else agent.answer_question(question, paper_ids))
-            presentation = CHINESE.build(out,_paper_titles(paper_ids))
+            presentation = CHINESE.build(out,_paper_titles(paper_ids),question if isinstance(question,str) else question.get("text",""))
     elapsed = round(time.perf_counter() - started, 3)
     trace = execution.update(out.get("trace", []))
     budget = out.get("budget") or {
@@ -346,7 +346,7 @@ def _run(controller: str, question, paper_ids: list[str], prepare=None, selected
         "follow_up_questions": out.get("follow_up_questions", []),
         "trace": _display_trace(trace,question,paper_ids,elapsed,stop_reason,budget),
         "labels": [row.get("label") for row in table],
-        "method_table": comparison.get("method_table", []),
+        "method_table": comparison.get("method_table", []), "result_table":table,
     }
 
 

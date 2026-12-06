@@ -25,7 +25,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 _OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
-SYSTEM_CHAT = ("你是论文阅读助手。回答要简洁、准确；涉及数字时说明它属于哪张表、哪个设置。"
+SYSTEM_CHAT = ("你是论文阅读助手。回答要清楚、完整、准确；涉及数字时说明它属于哪张表、哪个设置。"
+               "根据问题复杂度给足说明：先回答结论，再解释依据、具体差异、限制与下一步。不要只给一两句话，也不为凑篇幅重复或补造事实。"
                "默认使用简体中文回答，包括解释、比较、总结和待查项。论文标题先给中文译名，再保留原标题；方法名和必要术语可保留。"
                "区分中文转述与原文引句，保留证据编号和页码。不得补造来源或改变不确定性。除非用户明确要求，不切换成英文回答。"
                "不知道就直说，不要编造。")
@@ -66,6 +67,24 @@ def _load_dotenv() -> None:
         os.environ.setdefault(key.strip(), value.strip())
 
 
+def public_output_line(content):
+    """Show the latest public text, rather than a closing JSON bracket."""
+    texts=[]
+    def walk(value):
+        if isinstance(value,dict):
+            for key,item in value.items():
+                if key in ('text','query','reason','search_query') and isinstance(item,str):
+                    texts.append(item)
+                elif isinstance(item,(list,dict)):
+                    walk(item)
+        elif isinstance(value,list):
+            for item in value:walk(item)
+    try:walk(json.loads(content))
+    except (ValueError,TypeError):pass
+    lines=texts or [line.strip() for line in content.splitlines() if re.search(r'[\w\u3400-\u9fff]',line)]
+    return (lines[-1][-180:] if lines else '本次模型输出已返回')
+
+
 class LLM:
     def __init__(self, base_url: str, api_key: str, model: str,
                  timeout: int = 30) -> None:
@@ -95,7 +114,7 @@ class LLM:
                 if "text/event-stream" not in resp.headers.get("Content-Type", ""):
                     data = json.loads(resp.read().decode("utf-8"))
                     content = data["choices"][0]["message"]["content"].strip()
-                    event["outputs"].update(latest_line=content.splitlines()[-1][:180] if content else "无文本输出", usage=data.get("usage"))
+                    event["outputs"].update(latest_line=public_output_line(content), usage=data.get("usage"))
                     return content
                 parts = []
                 latest = ""
@@ -115,12 +134,14 @@ class LLM:
                         lines = (latest + chunk).split("\n")
                         visible = next((line.strip() for line in reversed(lines) if line.strip()), "")
                         latest = lines[-1][-180:]
-                        if visible: event["outputs"]["latest_line"] = visible[-180:]
+                        if visible and re.search(r'[\w\u3400-\u9fff]',visible):
+                            event["outputs"]["latest_line"] = visible[-180:]
                     if time.monotonic() - published > .15:
                         publish_trace(trace)
                         published = time.monotonic()
                 content = "".join(parts).strip()
                 if not content: raise RuntimeError("模型未返回文本内容")
+                event["outputs"]["latest_line"] = public_output_line(content)
                 publish_trace(trace)
                 return content
 

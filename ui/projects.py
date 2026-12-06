@@ -13,6 +13,7 @@
 from __future__ import annotations
 
 import json
+import hashlib
 import re
 import time
 import uuid
@@ -239,7 +240,14 @@ class ProjectManager:
             raise ValueError("文件不在当前项目内")
         if path.stat().st_size > 30*1024*1024: raise ValueError("文件超过 30 MB")
         if path.suffix.lower()==".pdf":
-            info=project.store.add_pdf(path.name,path.read_bytes())
+            data=path.read_bytes()
+            version='sha256:'+hashlib.sha256(data).hexdigest()
+            for pid,bundle in project.store._bundles.items():
+                card=bundle['card']
+                if card.get('provider')=='module_a_full10' and card.get('source_version')==version:
+                    pages=max((project.store.get_evidence(e).get('page',0) for e in bundle['evidence_ids']),default=0)
+                    return {**project.store.summary(pid),'pages':pages,'source':'full10','reused':True}
+            info=project.store.add_pdf(path.name,data)
             pid=info["paper_id"]
             if path != project.papers_dir/(pid+".pdf"):
                 bundle=project.store._bundles[pid]

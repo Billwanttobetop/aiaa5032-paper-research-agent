@@ -1,8 +1,10 @@
 """项目管理的单元测试：绑定文件夹、去重、笔记、名称校验。"""
 
 import tempfile
+import hashlib
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from ui.projects import ProjectManager
 
@@ -12,6 +14,23 @@ class _NoLLM:
 
 
 class ProjectTests(unittest.TestCase):
+    def test_open_exact_full10_pdf_reuses_sdk_metadata_instead_of_creating_upload(self):
+        project=self.pm.create('SDK project',str(self.root/'sdk'))
+        data=b'%PDF-identical-published-source'
+        path=Path(project['folder'])/'papers/paper.pdf'
+        path.write_bytes(data)
+        self.pm.active.store._register({'card':{'paper_id':'arxiv_original','provider':'module_a_full10',
+            'source_version':'sha256:'+hashlib.sha256(data).hexdigest(),'title':'Original paper','fields':{}},
+            'evidence_ids':['original::e1']},[{'evidence_id':'original::e1','page':3}])
+        with patch.object(self.pm.active.store,'add_pdf',side_effect=ValueError('must not parse again')):
+            info=self.pm.open_library_file(project['id'],'papers/paper.pdf')
+        self.assertEqual(info['paper_id'],'arxiv_original')
+        self.assertTrue(info['reused'])
+        path.write_bytes(b'%PDF-different-source-version')
+        with patch.object(self.pm.active.store,'add_pdf',side_effect=ValueError('changed source')) as parse:
+            with self.assertRaisesRegex(ValueError,'changed source'):
+                self.pm.open_library_file(project['id'],'papers/paper.pdf')
+            parse.assert_called_once()
     def setUp(self):
         self._tmp = tempfile.TemporaryDirectory()
         self.root = Path(self._tmp.name)

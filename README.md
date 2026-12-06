@@ -114,3 +114,10 @@ This is a local classroom application. General web sources may be unavailable or
 ### Answer language
 
 The web app defaults to Simplified Chinese explanations, comparisons and summaries. Paper titles include a Chinese translation alongside the original. D translates supported A/B/C output for display while retaining source quotations, page numbers, numeric values and verification labels. Translation failures are disclosed and the original remains available. The local translation cache (`data/presentation_cache.json`) is ignored by Git. Existing chats are not rewritten in bulk. Use `?lang=en` for English interface labels.
+
+
+### Complete answers and live workflow demonstration
+
+D produces a fuller Chinese explanation after verification: a direct conclusion, per-paper evidence, cross-paper comparison, limits, unresolved items and next steps. The bounded model-assisted summary uses known fields and attaches only actual source references; it is a presentation layer, not a new C verification result. Numeric mismatches and unknown conditions retain C's original decisions. Click an inline source reference to open the matching PDF page or source URL.
+
+In the workflow view, **Follow latest** keeps new real calls in view while module status and the latest public model line remain visible. Turn it off to inspect earlier steps. Identical completed traces keep their DOM stable so expanded steps and scrolling remain usable. Full10 PDF reuse requires matching the exact source hash; unrelated PDF files continue through the local document adapter. See the [Chinese demo guide](demo/中文演示指南.md) for fuller classroom prompts. Videos and slide decks stay outside this public submission repository.

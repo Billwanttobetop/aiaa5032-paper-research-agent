@@ -8,6 +8,11 @@ from paper_agent.tracing import observe_trace, trace_step
 
 
 class ExecutionTests(unittest.TestCase):
+    def test_structured_public_output_keeps_text_instead_of_brackets(self):
+        from ui.llm import public_output_line
+        self.assertEqual(public_output_line('{"translations":[{"id":"p","text":"保留原文，继续核对。"}]}'),
+                         '保留原文，继续核对。')
+        self.assertEqual(public_output_line('first line\nlatest visible line\n}'),'latest visible line')
     def test_real_numeric_comparison_resolves_declared_condition_references(self):
         from paper_agent.runtime import build_agent
         p="arxiv_2205_14865"
