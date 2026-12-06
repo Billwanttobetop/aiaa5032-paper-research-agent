@@ -27,3 +27,7 @@ demo/课堂项目/project.json
 .DS_Store
 
 demo/中文课堂演示/
+
+data/presentation_cache.json
+
+data/presentation_cache.tmp

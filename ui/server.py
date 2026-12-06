@@ -60,6 +60,7 @@ from .llm import build_llm
 from .projects import ProjectManager, list_dirs
 from .uploads import CompositeStore, UploadStore
 from .settings import save_api_key
+from .presentation import ChinesePresentation
 
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS_PATH = ROOT / "examples" / "full10.json"
@@ -69,6 +70,7 @@ CORPUS = json.loads(CORPUS_PATH.read_text(encoding="utf-8"))
 INPUTS = {k: v for k, v in CORPUS.items() if k not in ("cases", "gold")}
 BASE_STORE = build_store(INPUTS)
 LLM = build_llm()
+CHINESE = ChinesePresentation(LLM, ROOT/"data/presentation_cache.json")
 UPLOADS = UploadStore(LLM)
 LIBRARY = UploadStore(LLM, directory=Path(__file__).resolve().parents[1] / "data" / "library")
 COMPOSITE = CompositeStore(BASE_STORE, UPLOADS, LIBRARY,
@@ -114,7 +116,16 @@ def _cache_results(results):
 
 
 
+def _paper_titles(ids):
+    result={}
+    for pid in ids:
+        try: result[pid]=COMPOSITE.get_paper(pid).card.get("title",pid)
+        except KeyError: result[pid]=pid
+    return result
+
+
 def enable_live_queries():
+    CHINESE.enabled = LLM.available
     for agent in AGENTS.values():
         agent.search._search.enable_live()
 
@@ -143,6 +154,8 @@ def _research(query, depth="auto", seed_paper_id="", prepare=None, request_id=No
             review=ResearchReview(BASE_STORE,LLM,ROOT/"data",
                 live=AGENTS["adaptive"].search._search.live,fetcher=deepseek_search.fetch,seed_ids=seed_ids,seed_store=COMPOSITE)
             result = research_service.run(query, llm=LLM, depth=depth, seed_title=seed_title,review=review)
+            result["presentation_zh"] = CHINESE.build(result)
+            result["elapsed"] = round(time.perf_counter()-state["_started"],3)
         _cache_results(result.get("results", []))
         status = "partial" if result["stop_reason"] == "search_error" else "ok"
         if result.get("analysis") and result["analysis"]["coverage"]["needs_more"]: status="partial"
@@ -227,7 +240,7 @@ def _attribution(tool, inputs, outputs):
     action = {"A.get_paper":"读取论文卡片与结果行", "A.get_evidence":"按引用回查原文", "B.search_evidence":"检索支持回答的原文",
               "C.compare_papers":"检查实验条件与可比性", "D.start":"启动任务与调度工具",
               "D.finish":"整理答案并决定停止", "D.retry_search":"限流后等待并重试", "D.read_selected_note":"按选择读取笔记原文", "D.follow_up":"判断缺失并补检", "D.branch":"开启相关检索分支", "D.prepare_query":"提炼论文检索主题", "LLM.generate":"模型生成", "LLM.prepare_query":"模型整理检索词", "D.decide_depth":"判断调研深度", "S.search":"调用外部学术搜索",
-              "D.check_coverage":"检查证据覆盖与停止条件", "A.fetch_source":"获取论文网页原文", "LLM.align_evidence":"整理带出处的对比字段", "A.upload":"解析上传论文", "A.load_selected":"读取所选文件或笔记", "A.library_import":"导入论文", "LLM.chat":"模型对话"}.get(tool, tool)
+              "D.present_answer":"生成中文回答与标题译名", "D.check_coverage":"检查证据覆盖与停止条件", "A.fetch_source":"获取论文网页原文", "LLM.align_evidence":"整理带出处的对比字段", "A.upload":"解析上传论文", "A.load_selected":"读取所选文件或笔记", "A.library_import":"导入论文", "LLM.chat":"模型对话"}.get(tool, tool)
     implementation = "D 编排与界面集成"
     if module == "A":
         implementation = ("队友 A · Full10 SDK（259 文件与交付包一致）" if str(inputs.get("paper_id") or inputs.get("evidence_id", "")).startswith("arxiv_") else "D 的本地文件适配；不冒充队友 Full10 解析器")
@@ -295,6 +308,7 @@ def _run(controller: str, question, paper_ids: list[str], prepare=None, selected
             if prepare: paper_ids = prepare()
             out = (answer_selected(agent,question,paper_ids) if selected_read
                    else agent.answer_question(question, paper_ids))
+            presentation = CHINESE.build(out,_paper_titles(paper_ids))
     elapsed = round(time.perf_counter() - started, 3)
     trace = execution.update(out.get("trace", []))
     budget = out.get("budget") or {
@@ -323,10 +337,11 @@ def _run(controller: str, question, paper_ids: list[str], prepare=None, selected
         "controller": controller,
         "status": out["status"],
         "stop_reason": stop_reason,
-        "mode": out.get("mode"),
+        "mode": out.get("mode"), "paper_ids":paper_ids,
         "elapsed": elapsed,
         "budget": budget,
-        "answer": out["answer"],
+        "answer": presentation.get("answer") or out["answer"],
+        "answer_original": out["answer"], "presentation_zh":presentation,
         "sources": _sources(out),
         "follow_up_questions": out.get("follow_up_questions", []),
         "trace": _display_trace(trace,question,paper_ids,elapsed,stop_reason,budget),
@@ -570,6 +585,7 @@ class Handler(BaseHTTPRequestHandler):
                          for p in LIBRARY.list_papers()]
                       + [{"paper_id": p["paper_id"], "title": p["title"], "source": "project"}
                          for p in (PM.active_store().list_papers() if PM.active_store() else [])])
+            papers = [{**p,"title_zh":CHINESE.title(p["title"])} for p in papers]
             self._json(200, {"papers": papers, "cases": CASES,
                              "controllers": ["adaptive", "fixed"],
                              "uploads": UPLOADS.list_papers(),

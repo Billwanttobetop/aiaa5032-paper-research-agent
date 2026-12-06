@@ -26,6 +26,8 @@ ROOT = Path(__file__).resolve().parents[1]
 _OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
 SYSTEM_CHAT = ("你是论文阅读助手。回答要简洁、准确；涉及数字时说明它属于哪张表、哪个设置。"
+               "默认使用简体中文回答，包括解释、比较、总结和待查项。论文标题先给中文译名，再保留原标题；方法名和必要术语可保留。"
+               "区分中文转述与原文引句，保留证据编号和页码。不得补造来源或改变不确定性。除非用户明确要求，不切换成英文回答。"
                "不知道就直说，不要编造。")
 
 EXTRACT_PROMPT = """从下面的论文片段中抽取结构化信息，只输出一个 JSON 对象，不要解释。

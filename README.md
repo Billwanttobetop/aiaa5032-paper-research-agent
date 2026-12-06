@@ -110,3 +110,7 @@ See [demo/README.md](demo/README.md) and the [中文演示指南](demo/中文演
 ## Limits
 
 This is a local classroom application. General web sources may be unavailable or provide insufficient text. Image-to-paper research is not implemented. The Full10 upstream parsing pipeline is not in A's supplied package. Idea chat without selected evidence is explicitly unverified. The current latest-run display is process-wide, so run one classroom demonstration at a time.
+
+### Answer language
+
+The web app defaults to Simplified Chinese explanations, comparisons and summaries. Paper titles include a Chinese translation alongside the original. D translates supported A/B/C output for display while retaining source quotations, page numbers, numeric values and verification labels. Translation failures are disclosed and the original remains available. The local translation cache (`data/presentation_cache.json`) is ignored by Git. Existing chats are not rewritten in bulk. Use `?lang=en` for English interface labels.
