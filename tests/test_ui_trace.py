@@ -52,7 +52,7 @@ class TraceDetailsTests(unittest.TestCase):
                     event["outputs"]={"evidence_ids": ["p::e"], "strategy":"test"}
                 return {"status":"ok","answer":"ok","trace":trace,"sources":[],"stop_reason":"done"}
         def run():
-            try: result.append(server._run("adaptive", "question", ["p"]))
+            try: result.append(server._run("adaptive", "question", ["p"], request_id="current-request"))
             except Exception as exc: failures.append(exc)
         with patch.dict(server.AGENTS, {"adaptive": SlowAgent()}):
             thread=threading.Thread(target=run);thread.start()
@@ -60,6 +60,7 @@ class TraceDetailsTests(unittest.TestCase):
                 self.assertTrue(entered.wait(2))
                 running=server._tools_payload()["last_run"]
                 self.assertEqual(running["status"],"running")
+                self.assertEqual(running["request_id"],"current-request")
                 step=next(t for t in running["trace"] if t["tool"]=="B.search_evidence")
                 self.assertEqual(step["status"],"running")
                 self.assertEqual(step["inputs"]["question"],"question")

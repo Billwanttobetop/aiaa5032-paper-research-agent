@@ -302,7 +302,7 @@ body:not(.tools-view):not(.demo-view) .main{grid-column:1;padding:18px 28px 0}
 body.projects-open:not(.tools-view):not(.demo-view) .main{grid-column:2}
 body:not(.tools-view):not(.demo-view) #corpus,body:not(.tools-view):not(.demo-view) #projectChip,body:not(.tools-view):not(.demo-view) #modelBadge,body:not(.tools-view) #presentToggle{display:none!important}
 body:not(.demo-view) .main-inner>.tabs,body:not(.demo-view) #workProgress{display:none}
-.workspace-nav{display:flex;gap:6px;align-items:center;max-width:1100px;width:100%;margin:0 auto 12px}
+.workspace-nav{position:sticky;top:0;z-index:10;flex-shrink:0;background:var(--bg);padding:8px 0;display:flex;gap:6px;align-items:center;max-width:1100px;width:100%;margin:0 auto 12px}
 .workspace-nav button,.workspace-nav summary{background:none;border:0;color:var(--muted);font-size:13px;font-weight:400;padding:7px 12px;cursor:pointer;border-radius:7px;list-style:none}
 .workspace-nav button.active{color:var(--ink);background:#edf0f7;font-weight:500}
 .workspace-nav details{position:relative;margin-left:auto}.workspace-nav details[open] .more-menu{display:flex}
@@ -310,6 +310,8 @@ body:not(.demo-view) .main-inner>.tabs,body:not(.demo-view) #workProgress{displa
 #conversation{width:min(760px,100%);margin:0 auto;min-height:calc(100vh - 128px);display:flex;flex-direction:column}
 .conversation-welcome{text-align:center;margin:auto 0 32px;padding-top:8vh}.conversation-welcome h1{font-size:29px;font-weight:550;letter-spacing:-.7px;margin:0 0 12px}.conversation-welcome p{font-size:14px;color:var(--muted);margin:0}
 #messageThread{display:flex;flex-direction:column;gap:30px;padding:20px 0 32px}.chat-turn{font-size:14px;line-height:1.85;overflow-wrap:anywhere}.chat-turn.user{align-self:flex-end;max-width:85%;background:#eef0f7;padding:10px 16px;border-radius:18px 18px 4px 18px;white-space:pre-wrap}.chat-turn.assistant{width:100%;padding:0 3px}.reply-label{font-size:12px;color:var(--accent);margin-bottom:8px}.reply-body{white-space:pre-wrap}.reply-cites{margin-top:14px}.reply-cites summary{cursor:pointer;font-size:12px;color:var(--muted)}.quote-row{padding:12px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.8}.quote-row .quote-id{font:10px var(--mono);color:var(--faint);overflow-wrap:anywhere}
+.main{scroll-padding-top:64px}.chat-turn,.page-link{scroll-margin-top:64px}
+.reply-progress{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted);min-height:26px}.pending .reply-progress::before{content:"";display:inline-block;width:7px;height:7px;margin-right:9px;border-radius:50%;background:var(--accent)}
 .conversation-composer{position:sticky;bottom:0;background:var(--bg);padding:8px 0 20px;margin-top:auto}.composer-box{border:1px solid #dce1eb;background:white;border-radius:18px;padding:12px 14px;box-shadow:0 3px 14px #15213505}.composer-box textarea{border:none;box-shadow:none!important;resize:none;min-height:58px;max-height:180px;padding:4px 2px;background:transparent;font-size:14px}.composer-box textarea:focus{outline:none}.composer-bottom{display:flex;gap:9px;align-items:center}.composer-bottom select{width:auto;max-width:65%;border:0;background:#f5f6fa;font-size:12px;padding:5px 8px;border-radius:8px;overflow:hidden;text-overflow:ellipsis}.attach-btn{font-size:20px!important;color:var(--muted);background:none;padding:0;width:28px;height:30px}.send-research{margin-left:auto;border-radius:50%;width:34px;height:34px;padding:0!important;background:var(--accent);color:#fff;font-size:21px!important}.composer-footnote{text-align:center;color:var(--faint);font-size:11px;margin:8px 0 0}.conversation-suggestions{display:flex;justify-content:center;gap:8px;margin:16px 0 26px;flex-wrap:wrap}.conversation-suggestions button{background:none;border:1px solid var(--line);color:var(--muted);font-size:12px;font-weight:400;padding:6px 12px;border-radius:20px}.conversation-notice{font-size:12px;color:var(--muted);padding:6px 3px;min-height:24px}.conversation-notice.error{color:var(--bad)}
 body.has-conversation .conversation-welcome,body.has-conversation .conversation-suggestions{display:none}
 body.tools-view #conversation,body.demo-view #conversation,body.tools-view .workspace-nav,body.demo-view .workspace-nav{display:none!important}
@@ -320,10 +322,11 @@ body.tools-view #conversation,body.demo-view #conversation,body.tools-view .work
 
 .view-switch{display:flex;gap:3px;background:#f0f2f7;padding:3px;border-radius:9px}.view-switch button{padding:5px 12px;background:none;color:var(--muted);font-size:12px;font-weight:500;border-radius:7px}.view-switch button.active{background:white;color:var(--ink);box-shadow:0 1px 4px #1521350c}
 #readerDialog{width:calc(100vw - 40px);height:calc(100dvh - 40px);max-width:1550px;max-height:none;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overflow:hidden}
-#readerDialog::backdrop{background:#17203850;backdrop-filter:blur(2px)}.reader-dialog-bar{height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--line);background:#fff;gap:15px}.reader-dialog-bar span{font-size:13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.reader-dialog-body{display:grid;grid-template-columns:minmax(0,1fr) 360px;height:calc(100% - 50px)}#readerDocumentPane{min-width:0;overflow:auto;padding:12px}#readerConversationPane{display:flex;flex-direction:column;min-width:0;overflow:auto;border-left:1px solid var(--line);background:white;padding:12px 16px}.reader-chat-title{font-size:12px;color:var(--muted);padding:3px 0 14px}
+#readerDialog.reader-chat-hidden .reader-dialog-body{grid-template-columns:1fr}#readerDialog.reader-chat-hidden #readerConversationPane{display:none}.evidence-text>p:first-child{margin-top:0}.evidence-text>p:last-child{margin-bottom:0}
+#readerDialog::backdrop{background:#17203850;backdrop-filter:blur(2px)}.reader-dialog-bar{height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--line);background:#fff;gap:15px}.reader-dialog-bar span{flex:1;min-width:0;font-size:13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.reader-dialog-body{display:grid;grid-template-columns:minmax(0,1fr) clamp(220px,36vw,360px);height:calc(100% - 50px)}#readerDocumentPane{min-width:0;overflow:auto;padding:12px}#readerConversationPane{display:flex;flex-direction:column;min-width:0;overflow:auto;border-left:1px solid var(--line);background:white;padding:12px 16px}.reader-chat-title{font-size:12px;color:var(--muted);padding:3px 0 14px}
 #readerDialog #tab-read:not(.hidden){display:block!important}#readerDialog #tab-read>.card{padding:10px;border:0;box-shadow:none;background:transparent}#readerDialog #tab-read>.card:nth-child(2),#readerDialog #readPaper,#readerDialog #tab-read h3,#readerDialog #pdfOpen{display:none}#readerDialog #tab-read .pdf-stage{height:calc(100dvh - 210px);min-height:250px}
 #readerDialog #conversation{width:100%;min-height:0;height:100%;flex:1;margin:0}#readerDialog .conversation-welcome,#readerDialog .conversation-suggestions,#readerDialog .composer-footnote{display:none}#readerDialog #messageThread{gap:20px;padding-top:0}#readerDialog .conversation-composer{bottom:-12px;background:white;padding-bottom:12px}#readerDialog .composer-box{border-radius:13px;padding:8px}#readerDialog .composer-bottom select{max-width:70%;font-size:11px}#readerDialog .chat-turn{font-size:13px}
-@media(max-width:800px){#readerDialog{width:100vw;height:100dvh;border-radius:0;border:0}.reader-dialog-body{grid-template-columns:1fr;grid-template-rows:minmax(200px,50%) minmax(200px,50%)}#readerConversationPane{border-left:0;border-top:1px solid var(--line)}#readerDialog #tab-read .pdf-stage{height:calc(50dvh - 120px);min-height:140px}}
+@media(max-width:800px){#readerDialog{width:100vw;height:100dvh;border-radius:0;border:0}.reader-dialog-body{grid-template-columns:minmax(0,1fr) clamp(220px,36vw,360px)}#readerConversationPane{border-left:1px solid var(--line);border-top:0}#readerDialog #tab-read .pdf-stage{height:calc(100dvh - 210px);min-height:140px}}
 
 
 body.projects-open:not(.tools-view):not(.demo-view) .app{grid-template-columns:var(--sidebar-width,245px) minmax(0,1fr)}
@@ -634,6 +637,7 @@ let READ_ANSWER_FULL = "";
 let PROJECTS = {active: null, projects: []};
 let FS = {path: null, parent: null};
 let ACTIVE_CHAT=null, CHATS=[], CHAT_LOADING=false, RESEARCH_PENDING=false;
+let PENDING_REPLY=null;
 
 function setStatus(id, msg, err=false){
   const el = $(id);
@@ -845,7 +849,7 @@ function renderSources(sources){
   }
   $("sources").innerHTML = sources.map(s => `<tr>
       <td class="mono">${esc(s.evidence_id)}</td>
-      <td><button class="page-link" data-source-paper="${esc(s.paper_id)}" data-source-page="${esc(s.page)}">第 ${esc(s.page)} 页 ↗</button></td><td>${esc(s.kind)}</td><td>${esc(s.text)}</td></tr>`).join("");
+      <td><button class="page-link" data-source-paper="${esc(s.paper_id)}" data-source-page="${esc(s.page)}">第 ${esc(s.page)} 页 ↗</button></td><td>${esc(s.kind)}</td><td class="markdown evidence-text">${renderMarkdown(s.text||"")}</td></tr>`).join("");
 }
 function renderFollow(follow){
   const wrap = $("followWrap");
@@ -1289,7 +1293,7 @@ function renderTools(d){
 async function loadTools(){
   try{
     const r = await fetch("/api/tools");
-    renderTools(await r.json());
+    const data=await r.json();renderTools(data);updateReplyProgress(data.last_run);
   }catch(e){ $("toolList").innerHTML = '<div class="detail">工具状态加载失败</div>'; }
 }
 
@@ -1322,7 +1326,7 @@ document.addEventListener("keydown", (e) => {
 });
 /* PDF opens over the existing conversation; moving the DOM preserves messages and handlers. */
 const readerDialog=document.createElement("dialog");readerDialog.id="readerDialog";
-readerDialog.innerHTML='<div class="reader-dialog-bar"><span id="readerDialogTitle">论文</span><button id="closeReader" class="ghost small" aria-label="关闭 PDF">关闭 ×</button></div><div class="reader-dialog-body"><div id="readerDocumentPane"></div><aside id="readerConversationPane"><div class="reader-chat-title">继续聊这篇论文</div></aside></div>';
+readerDialog.innerHTML='<div class="reader-dialog-bar"><span id="readerDialogTitle">论文</span><button id="toggleReaderChat" class="ghost small" aria-controls="readerConversationPane" aria-expanded="true">收起对话</button><button id="closeReader" class="ghost small" aria-label="关闭 PDF">关闭 ×</button></div><div class="reader-dialog-body"><div id="readerDocumentPane"></div><aside id="readerConversationPane"><div class="reader-chat-title">继续聊这篇论文</div></aside></div>';
 document.body.append(readerDialog);
 const conversationHome=$("conversation").parentNode,conversationAnchor=document.createComment("conversation-home");
 conversationHome.insertBefore(conversationAnchor,$("conversation"));
@@ -1335,6 +1339,7 @@ async function openReaderDocument(pid,page,source){
   if(await openPaper(pid)){if(page)await jumpToPage(page);}
   else if(source){READER={pid,pages:[{page:page||1,text:source.text||""}],index:0,pdf:false};PDF.doc=null;await renderPage();$("readStatus").textContent="当前为证据摘录，全文 PDF 尚未入库。";$("pageLabel").textContent=`原 PDF 第 ${page||1} 页`;}
 }
+$("toggleReaderChat").onclick=()=>{const hidden=readerDialog.classList.toggle("reader-chat-hidden");$("toggleReaderChat").setAttribute("aria-expanded",String(!hidden));$("toggleReaderChat").textContent=LANG_EN?(hidden?"Show chat":"Hide chat"):(hidden?"展开对话":"收起对话");};
 $("closeReader").onclick=()=>readerDialog.close();
 readerDialog.addEventListener("close",()=>{conversationAnchor.after($("conversation"));$("conversation").classList.toggle("hidden",conversationWasHidden);$("tab-read").classList.add("hidden");});
 
@@ -1352,8 +1357,8 @@ function fillResearchScope(){
   if([...$("researchScope").options].some(o=>o.value===current))$("researchScope").value=current;
 }
 function addTurn(role,text){const el=document.createElement("div");el.className="chat-turn "+role;el.dataset.raw=text;if(role==="assistant"){el.innerHTML='<div class="reply-body markdown">'+renderMarkdown(text)+'</div>';}else el.textContent=text;$("messageThread").append(el);return el;}
-function resultTurn(d){
-  const turn=addTurn("assistant","");
+function resultTurn(d,existing){
+  const turn=existing||addTurn("assistant","");turn.classList.remove("pending");delete turn.dataset.pending;
   turn.dataset.kind="result";turn.dataset.payload=JSON.stringify(d);
   let lead=(d.labels||[]).includes("mismatched")?(LANG_EN?"These results use different experimental conditions; a direct numerical ranking is not justified.":"这几组结果的实验条件不同，不能直接做数值排名。"):(d.labels||[]).includes("unknown")?(LANG_EN?"The evidence is insufficient to establish comparability. Further source checks are required.":"目前的证据还不足以确认这些结果是否可比，需要继续补查。"):d.answer||"没有找到足够证据。";
   if(d.method_table?.some(row=>row.status==="known")){
@@ -1366,7 +1371,7 @@ function resultTurn(d){
   turn.innerHTML=`<div class="reply-label">Paper Research</div><div class="reply-body markdown">${renderMarkdown(lead)}</div>`;
   if(lead!==d.answer && d.answer && !d.answer.startsWith("Source excerpts"))turn.insertAdjacentHTML("beforeend",`<details class="reply-cites"><summary>详细核验结果</summary><div class="reply-body markdown">${renderMarkdown(d.answer)}</div></details>`);
   if(d.sources?.length){const details=document.createElement("details");details.className="reply-cites";details.innerHTML=`<summary>${d.sources.length} 条原文证据 ↗</summary>`;
-    d.sources.forEach(source=>{const row=document.createElement("div");row.className="quote-row";row.innerHTML=`<button class="page-link">${["note","document"].includes(source.kind)?"片段 "+esc(source.page):"第 "+esc(source.page)+" 页"} ↗</button><div>${esc(source.text)}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector("button").onclick=()=>openConversationSource(source);details.append(row);});turn.append(details);}
+    d.sources.forEach(source=>{const row=document.createElement("div");row.className="quote-row";row.innerHTML=`<button class="page-link">${["note","document"].includes(source.kind)?"片段 "+esc(source.page):"第 "+esc(source.page)+" 页"} ↗</button><div class="markdown evidence-text">${renderMarkdown(source.text||"")}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector("button").onclick=()=>openConversationSource(source);details.append(row);});turn.append(details);}
   if(d.follow_up_questions?.length)turn.insertAdjacentHTML("beforeend",`<details class="reply-cites"><summary>还有 ${d.follow_up_questions.length} 项待查</summary><div>${d.follow_up_questions.map(q=>esc(q)).join("<br>")}</div></details>`);
   turn.dataset.runId=d.run_id||"";
 }
@@ -1392,13 +1397,13 @@ function researchComparison(a){
   (a.relationships||[]).forEach(r=>{const row=document.createElement('div');row.className='alignment-row';row.innerHTML=`<b>${esc(names.get(r.left))} ↔ ${esc(names.get(r.right))}</b><div class="detail">${r.fields.length?'Supported dimensions: '+esc(r.fields.join(', ')):'Insufficient evidence for a comparison'}</div>`;relations.append(row);});
   box.append(relations);
   const sources=document.createElement('details');sources.className='reply-cites';sources.innerHTML=`<summary>Evidence · ${(a.sources||[]).length} sources</summary>`;
-  (a.sources||[]).forEach(source=>{const row=document.createElement('div');row.className='quote-row';const label=source.page?'PDF p. '+source.page:source.scope==='abstract'?'Abstract':source.scope==='search_excerpt'?'Search excerpt':'Web text';row.innerHTML=`<button class="page-link">${esc(label)} ↗</button><div>${esc(source.text)}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector('button').onclick=()=>source.url?window.open(source.url,'_blank','noopener'):openConversationSource(source);sources.append(row);});box.append(sources);
+  (a.sources||[]).forEach(source=>{const row=document.createElement('div');row.className='quote-row';const label=source.page?'PDF p. '+source.page:source.scope==='abstract'?'Abstract':source.scope==='search_excerpt'?'Search excerpt':'Web text';row.innerHTML=`<button class="page-link">${esc(label)} ↗</button><div class="markdown evidence-text">${renderMarkdown(source.text||"")}</div><div class="quote-id">${esc(source.evidence_id)}</div>`;row.querySelector('button').onclick=()=>source.url?window.open(source.url,'_blank','noopener'):openConversationSource(source);sources.append(row);});box.append(sources);
   if(a.missing?.length){const note=document.createElement('p');note.className='detail';note.textContent=`${a.missing.length} comparison cells still need evidence. No citation relationship or numeric superiority is inferred.`;box.append(note);}
   return box;
 }
 
-function searchTurn(d){
-  const turn=addTurn("assistant","");turn.dataset.kind="search";turn.dataset.payload=JSON.stringify(d);turn.innerHTML=`<div class="reply-label">Paper Research</div><div>${esc(searchOutcomeMessage(d))}</div>`;
+function searchTurn(d,existing){
+  const turn=existing||addTurn("assistant","");turn.classList.remove("pending");delete turn.dataset.pending;turn.dataset.kind="search";turn.dataset.payload=JSON.stringify(d);turn.innerHTML=`<div class="reply-label">Paper Research</div><div>${esc(searchOutcomeMessage(d))}</div>`;
       if(d.analysis)turn.append(researchComparison(d.analysis));
       (d.results||[]).slice(0,5).forEach(paper=>{const row=document.createElement("div");row.className="paper-search-hit";const source=[paper.oa_url,paper.landing,paper.doi?"https://doi.org/"+paper.doi:"","https://openalex.org/"+paper.work_id].find(u=>/^https?:\/\//i.test(u||""));row.innerHTML=`<b><a href="${esc(source)}" target="_blank" rel="noopener">${esc(paper.title)} ↗</a></b><br><small>${esc(paper.year||"")} · ${esc(paper.venue||"学术论文")}</small><br><button class="ghost small">加入论文库</button>`;row.querySelector("button").onclick=async e=>{const btn=e.target;btn.disabled=true;btn.textContent="正在导入…";await importWork(paper.work_id);btn.textContent=$("searchStatus").textContent.startsWith("已入库")?"已加入论文库":"导入失败，点此重试";btn.disabled=btn.textContent==="已加入论文库";};turn.append(row);});
       if((d.results||[]).length>5){const more=document.createElement("button");more.className="ghost small";more.textContent="查看全部论文";more.onclick=()=>{renderSearch(d);document.querySelector('.tab[data-tab="search"]').click();};turn.append(more);}turn.dataset.runId=d.run_id||"";
@@ -1407,25 +1412,44 @@ async function openConversationSource(source){
   await openReaderDocument(source.paper_id,Number(source.page),source);
 }
 
+function updateReplyProgress(run){
+  if(!PENDING_REPLY||run?.request_id!==PENDING_REPLY.id)return;
+  const trace=run.trace||[];
+  const step=trace.filter(t=>t.status==="running").at(-1)||trace.at(-1);
+  const key=step?.tool||"D.start";
+  const labels=LANG_EN?{A:"Reading the selected sources…",B:"Retrieving relevant passages…",C:"Checking source support and comparisons…",D:"Planning the next research step…",S:"Searching for related papers…",LLM:"Organizing findings from the source evidence…"}:{A:"正在读取论文和原文…",B:"正在检索相关原文…",C:"正在核验依据和论文对比…",D:"正在安排下一步调研…",S:"正在搜索相关论文…",LLM:"正在根据原文整理结果…"};
+  let label=labels[key.split(".")[0]]||labels.D;
+  if(key==="D.follow_up")label=LANG_EN?"Retrieving missing evidence…":"正在补查缺少的证据…";
+  if(key==="D.branch")label=LANG_EN?"Expanding a related research direction…":"正在扩展相关研究方向…";
+  if(key==="D.check_coverage"||key==="D.finish"||run.status!=="running")label=LANG_EN?"Preparing the final response…":"正在整理最终结果…";
+  const line=PENDING_REPLY.node.querySelector('.reply-progress');if(line&&line.textContent!==label)line.textContent=label;
+}
 async function sendResearchQuestion(){
   if(BUSY||!META||CHAT_LOADING||RESEARCH_PENDING)return;
   if(!PROJECTS.active){openProjectModal();return;}
   const input=$("researchInput"),text=input.value.trim();if(!text)return;
   const attachments=[...SELECTED_CONTEXT.keys()];
+  const requestId=crypto.randomUUID();
   RESEARCH_PENDING=true;
   const userTurn=addTurn("user",text);addTurnAttachments(userTurn,[...SELECTED_CONTEXT.values()]);document.body.classList.add("has-conversation");input.value="";
-  const notice=$("conversationNotice");notice.className="conversation-notice";notice.textContent=attachments.length?"正在阅读所选内容…":"正在查找相关论文…";
+  const pending=addTurn("assistant","");pending.classList.add("pending");pending.dataset.pending="true";
+  pending.innerHTML='<div class="reply-label">Paper Research</div><div class="reply-progress" role="status"></div>';
+  pending.querySelector('.reply-progress').textContent=LANG_EN?'Submitting your question…':'正在提交问题…';
+  PENDING_REPLY={id:requestId,node:pending};
+  pending.scrollIntoView({behavior:"smooth",block:"center"});
+  const notice=$("conversationNotice");notice.className="conversation-notice";notice.textContent="";
   $("sendResearch").disabled=true;$("attachResearch").disabled=true;
   try{
     await saveConversation();setBusy(true);
-    const r=await fetch('/api/conversation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_id:PROJECTS.active,question:text,attachments})});
+    const r=await fetch('/api/conversation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_id:PROJECTS.active,question:text,attachments,request_id:requestId})});
     const d=await r.json();if(!r.ok)throw Error(d.error||"暂时无法完成");
-    if(d.kind==="search"){renderSearch(d);searchTurn(d);}else{LAST=d;resultTurn(d);}
+    PENDING_REPLY=null;
+    if(d.kind==="search"){renderSearch(d);searchTurn(d,pending);}else{LAST=d;resultTurn(d,pending);}
     await loadMeta();await loadTools();
     await saveConversation();
     notice.textContent="";
-  }catch(e){addTurn("assistant",e.message);notice.className="conversation-notice error";notice.textContent="暂时未完成，可以重新发送。";try{await saveConversation();}catch(ignore){notice.textContent="保存失败，对话仍保留在当前页面，请勿刷新。";}}
-  finally{setBusy(false);RESEARCH_PENDING=false;$("sendResearch").disabled=false;$("attachResearch").disabled=false;$("messageThread").lastElementChild?.scrollIntoView({behavior:"smooth",block:"nearest"});input.focus();}
+  }catch(e){PENDING_REPLY=null;pending.classList.remove('pending');delete pending.dataset.pending;pending.dataset.raw=e.message;pending.innerHTML='<div class="reply-label">Paper Research</div><div class="reply-body"></div>';pending.querySelector('.reply-body').textContent=e.message;notice.className="conversation-notice error";notice.textContent="暂时未完成，可以重新发送。";try{await saveConversation();}catch(ignore){notice.textContent="保存失败，对话仍保留在当前页面，请勿刷新。";}}
+  finally{setBusy(false);PENDING_REPLY=null;RESEARCH_PENDING=false;$("sendResearch").disabled=false;$("attachResearch").disabled=false;pending.scrollIntoView({behavior:"smooth",block:"start"});input.focus({preventScroll:true});}
 }
 $("sendResearch").onclick=sendResearchQuestion;
 $("researchInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing&&!e.ctrlKey&&!e.metaKey){e.preventDefault();sendResearchQuestion();}});
@@ -1443,7 +1467,7 @@ $("moreCompare").onclick=()=>document.querySelector('.tab[data-tab="ask"]').clic
 $("moreProjects").onclick=()=>{document.body.classList.toggle("projects-open");$("moreMenu").open=false;};
 document.querySelectorAll("[data-prompt]").forEach(b=>b.onclick=()=>{$("researchScope").value="";$("researchInput").value=b.dataset.prompt;$("researchInput").focus();});
 $("tryPaperQuestion").onclick=()=>$("navLibrary").click();
-function chatMessages(){return [...$("messageThread").children].map(el=>({role:el.classList.contains("user")?"user":"assistant",text:el.dataset.raw??el.textContent,attachments:el.dataset.attachments?JSON.parse(el.dataset.attachments):[],kind:el.dataset.kind||"text",payload:el.dataset.payload?JSON.parse(el.dataset.payload):null}));}
+function chatMessages(){return [...$("messageThread").children].filter(el=>!el.dataset.pending).map(el=>({role:el.classList.contains("user")?"user":"assistant",text:el.dataset.raw??el.textContent,attachments:el.dataset.attachments?JSON.parse(el.dataset.attachments):[],kind:el.dataset.kind||"text",payload:el.dataset.payload?JSON.parse(el.dataset.payload):null}));}
 async function saveConversation(){
   if(!PROJECTS.active)return;
   const messages=chatMessages(),draft=$("researchInput").value;if(!messages.length&&!draft.trim()&&!SELECTED_CONTEXT.size)return;

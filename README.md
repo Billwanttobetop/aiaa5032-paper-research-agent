@@ -65,7 +65,9 @@ You can also copy `.env.example` to `.env` and edit it locally. Never commit `.e
 1. Open a local folder as a project. The left sidebar keeps its conversations separate from other projects.
 2. Ask a research question to discover papers. D plans the depth, calls search, passes available original material through evidence retrieval and C comparison, then checks coverage before expanding.
 3. Select PDFs or notes in the right sidebar to attach them to a question. Ask to read or compare them, or ask for related work using the selected papers as seeds.
-4. Open a PDF or citation to read it while continuing the same conversation.
+4. Open a PDF or citation to read it with the same chat in the right sidebar. Hide or expand that sidebar as needed.
+The workspace navigation stays visible as the conversation scrolls. After sending a question, the answer bubble immediately shows one progress line based on the current request’s real tool activity. The final answer replaces that line. Source excerpts support safe Markdown formatting.
+
 5. Switch from **Chat** to **Workflow** to inspect the actual run. Each step names A/B/C/D or an auxiliary service. A single latest public model output line remains visible. Expand a step only when input/output detail is needed.
 
 ## What each module does

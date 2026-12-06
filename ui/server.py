@@ -119,14 +119,14 @@ def enable_live_queries():
         agent.search._search.enable_live()
 
 
-def _research(query, depth="auto", seed_paper_id="", prepare=None):
+def _research(query, depth="auto", seed_paper_id="", prepare=None, request_id=None):
     """One actual task shared by the chat and demonstration APIs."""
     global LAST_RUN
     with LOCK:
         seed_ids=[seed_paper_id] if seed_paper_id else []
         run_id = _begin_activity("D.start", {"query":query,"seed_paper_id":seed_paper_id})
         state = LAST_RUN
-        state.update(question=query, controller="research")
+        state.update(question=query, controller="research", request_id=request_id)
         execution = Execution()
         def update(trace):
             events = execution.update(trace)
@@ -275,13 +275,13 @@ def _trace(trace: list[dict]) -> list[dict]:
     return steps
 
 
-def _run(controller: str, question, paper_ids: list[str], prepare=None, selected_read=False) -> dict:
+def _run(controller: str, question, paper_ids: list[str], prepare=None, selected_read=False, request_id=None) -> dict:
     agent = AGENTS[controller]
     global LAST_RUN
     run_id = uuid.uuid4().hex[:12]
     started = time.perf_counter()
     with LOCK:
-        state = {"run_id": run_id, "question": question if isinstance(question,str) else question.get("text", ""),
+        state = {"run_id": run_id, "request_id": request_id, "question": question if isinstance(question,str) else question.get("text", ""),
                  "controller": controller, "status": "running", "stop_reason": None,
                  "budget": {}, "elapsed": 0, "trace": _display_trace([],question,paper_ids), "_started": started}
         LAST_RUN = state
@@ -313,7 +313,7 @@ def _run(controller: str, question, paper_ids: list[str], prepare=None, selected
             _bump("LLM", step.get("elapsed_ms") or 0, step.get("status") == "ok")
     _bump("D", elapsed * 1000, out["status"] in ("ok", "partial"))
     LAST_RUN = {
-        "run_id": run_id, "question": question if isinstance(question,str) else question.get("text", ""),
+        "run_id": run_id, "request_id": request_id, "question": question if isinstance(question,str) else question.get("text", ""),
         "controller": controller, "status": out["status"],
         "stop_reason": stop_reason, "budget": budget, "elapsed": elapsed,
         "trace": _display_trace(trace,question,paper_ids,elapsed,stop_reason,budget),
@@ -344,7 +344,7 @@ def _begin_activity(tool: str, inputs: dict) -> str:
     return run_id
 
 
-def _conversation(question, project_id, keys):
+def _conversation(question, project_id, keys, request_id=None):
     if not isinstance(question,str) or not question.strip(): raise ValueError("请输入问题")
     items = PM.selected_files(project_id,keys)
     def prepare():
@@ -358,10 +358,10 @@ def _conversation(question, project_id, keys):
                 event["outputs"]={"paper_id":pid,"title":item["title"],"kind":item["kind"]}
         return list(dict.fromkeys(ids))
     if not items:
-        return {"kind":"search",**_research(question)}
+        return {"kind":"search",**_research(question,request_id=request_id)}
     if wants_related_papers(question) and any(i["kind"]=="PDF" for i in items):
-        return {"kind":"search",**_research(question,prepare=prepare)}
-    return {"kind":"result",**_run("adaptive",question,[],prepare=prepare,selected_read=True)}
+        return {"kind":"search",**_research(question,prepare=prepare,request_id=request_id)}
+    return {"kind":"result",**_run("adaptive",question,[],prepare=prepare,selected_read=True,request_id=request_id)}
 
 
 def _record_activity(tool: str, inputs: dict, outputs: dict, elapsed: float, run_id=None) -> str:
@@ -590,7 +590,7 @@ class Handler(BaseHTTPRequestHandler):
                     enable_live_queries()
                 self._json(200,result)
             elif self.path == "/api/conversation":
-                self._json(200,_conversation(body.get("question"),body.get("project_id"),body.get("attachments",[])))
+                self._json(200,_conversation(body.get("question"),body.get("project_id"),body.get("attachments",[]),str(body.get("request_id") or "")[:64]))
             elif self.path == "/api/ask" or self.path == "/api/compare":
                 paper_ids = body.get("paper_ids") or []
                 question = body.get("question")
