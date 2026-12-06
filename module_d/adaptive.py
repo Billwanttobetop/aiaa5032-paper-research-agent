@@ -22,12 +22,15 @@ class AdaptiveController:
     """A bounded follow-up loop around the same A/B/C calls as the fixed controller."""
 
     def __init__(self, store: PaperStore, search: EvidenceSearch, compare: ComparePapers,
-                 max_rounds: int = 2, max_searches: int = 3) -> None:
+                 max_rounds: int = 2, max_searches: int = 3,
+                 allow_refill: bool = True, allow_search: bool = True) -> None:
         self.store = store
         self.search = search
         self.compare = compare
         self.max_rounds = max_rounds
         self.max_searches = max_searches
+        self.allow_refill = allow_refill
+        self.allow_search = allow_search
 
     # ------------------------------------------------------------------
     def answer_question(self, question: str | dict, paper_ids: list[str]) -> dict:
@@ -93,7 +96,7 @@ class AdaptiveController:
         if lookup:
             stop_reason = "done"
             excerpts = self._excerpts(evidence)
-            while not excerpts and missing and state["searches"] < self.max_searches:
+            while not excerpts and missing and state["searches"] < self.max_searches and self.allow_search:
                 pid = missing.pop(0)
                 more, added = run_search(f"Find evidence for {pid} addressing: {text}", [pid], 5)
                 if added == 0:
@@ -153,7 +156,7 @@ class AdaptiveController:
                         if isinstance(field,dict) and field.get("status")=="known":
                             refs.extend(e for e in field.get("evidence_ids",[]) if e not in evidence)
             refs = list(dict.fromkeys(refs))[:8]
-            if refs and rounds < self.max_rounds:
+            if refs and rounds < self.max_rounds and self.allow_refill:
                 with trace_step([], "D.follow_up", evidence_ids=refs) as decision:
                     decision["outputs"] = {"reason":"C 指出字段缺原文支持；按 A 的结构化引用精确回查", "remaining_rounds":self.max_rounds-rounds}
                 for ref in refs:
@@ -163,7 +166,7 @@ class AdaptiveController:
                         event["outputs"] = {"evidence_id":ref,"page":record["page"],"paper_id":record["paper_id"]}
                 continue
 
-            if state["searches"] >= self.max_searches:
+            if state["searches"] >= self.max_searches or not self.allow_search:
                 stop_reason = "budget"
                 break
 

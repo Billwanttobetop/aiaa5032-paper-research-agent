@@ -1,0 +1,190 @@
+{
+  "version": 2,
+  "note": "12 道离线评测题。检索端使用英文问题（与 demo 一致，避免把查询翻译混入编排评测）；display_zh 仅供报告阅读。",
+  "cases": [
+    {
+      "id": "lookup-caption",
+      "type": "lookup",
+      "paper_ids": [
+        "arxiv_2109_01134"
+      ],
+      "display_zh": "CoOp 图 1 的图注说了什么？",
+      "question": {
+        "text": "What does the first figure contrast about prompt engineering and context optimization?",
+        "kind": "lookup"
+      }
+    },
+    {
+      "id": "lookup-fig2",
+      "type": "lookup",
+      "paper_ids": [
+        "arxiv_2109_01134"
+      ],
+      "display_zh": "CoOp 图 2 的图注说了什么？",
+      "question": {
+        "text": "What does the second figure show about context optimization in CoOp?",
+        "kind": "lookup"
+      }
+    },
+    {
+      "id": "lookup-mapple",
+      "type": "lookup",
+      "paper_ids": [
+        "arxiv_2210_03117"
+      ],
+      "display_zh": "MaPLe 图 1 的图注说了什么？",
+      "question": {
+        "text": "What does the first figure of MaPLe show about multi-modal prompts?",
+        "kind": "lookup"
+      }
+    },
+    {
+      "id": "lookup-plot",
+      "type": "lookup",
+      "paper_ids": [
+        "arxiv_2210_01253"
+      ],
+      "display_zh": "PLOT 图 1 的图注说了什么？",
+      "question": {
+        "text": "What does the first figure of PLOT show about optimal transport?",
+        "kind": "lookup"
+      }
+    },
+    {
+      "id": "method-coop-prograd",
+      "type": "method",
+      "display_zh": "比较 CoOp 与 ProGrad 的研究问题与方法。",
+      "question": {
+        "text": "Compare how CoOp and ProGrad learn prompts and preserve pretrained knowledge.",
+        "kind": "method",
+        "fields": [
+          "method"
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2109_01134",
+        "arxiv_2205_14865"
+      ]
+    },
+    {
+      "id": "method-mapple-plot",
+      "type": "method",
+      "display_zh": "比较 MaPLe 与 PLOT 的研究问题与方法。",
+      "question": {
+        "text": "Compare how MaPLe and PLOT learn multi-modal prompts.",
+        "kind": "method",
+        "fields": [
+          "method"
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2210_03117",
+        "arxiv_2210_01253"
+      ]
+    },
+    {
+      "id": "method-overfit-dist",
+      "type": "method",
+      "display_zh": "比较 Overfitting 与 Prompt Distribution Learning 的研究问题与方法。",
+      "question": {
+        "text": "Compare how overfitting mitigation and prompt distribution learning handle prompt tuning.",
+        "kind": "method",
+        "fields": [
+          "method"
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2211_02219",
+        "arxiv_2205_03340"
+      ]
+    },
+    {
+      "id": "method-svl-cpl",
+      "type": "method",
+      "display_zh": "比较 SVL-Adapter 与 CPL 的研究问题与方法。",
+      "question": {
+        "text": "Compare how SVL-Adapter and CPL adapt vision-language models with prompts.",
+        "kind": "method",
+        "fields": [
+          "method"
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2210_03794",
+        "arxiv_2210_10362"
+      ]
+    },
+    {
+      "id": "result-base-new",
+      "type": "result",
+      "display_zh": "ProGrad 的 Base/New 能直接排名吗？",
+      "question": {
+        "text": "ProGrad 表中 CLIP 的 Base 和 New 准确率能直接排名吗？",
+        "kind": "result",
+        "pairs": [
+          [
+            "arxiv_2205_14865::tab_001::T1::res_0000",
+            "arxiv_2205_14865::tab_001::T1::res_0001"
+          ]
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2205_14865"
+      ]
+    },
+    {
+      "id": "result-needs-review",
+      "type": "result",
+      "display_zh": "CoOp 表 1 的 58.18 和 55.87 能直接比较吗？",
+      "question": {
+        "text": "CoOp 表 1 中 58.18 和 55.87 是否能直接比较？",
+        "kind": "result",
+        "pairs": [
+          [
+            "arxiv_2109_01134::tab_000::T1::res_0000",
+            "arxiv_2109_01134::tab_000::T1::res_0005"
+          ]
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2109_01134"
+      ]
+    },
+    {
+      "id": "result-mapple",
+      "type": "result",
+      "display_zh": "MaPLe 的 Base/New 能直接比较吗？",
+      "question": {
+        "text": "Compare 82.69 and 63.22 accuracy in MaPLe Table 1: are their evaluation settings comparable?",
+        "kind": "result",
+        "pairs": [
+          [
+            "arxiv_2210_03117::tab_001::T1::res_0000",
+            "arxiv_2210_03117::tab_001::T1::res_0001"
+          ]
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2210_03117"
+      ]
+    },
+    {
+      "id": "result-plot",
+      "type": "result",
+      "display_zh": "PLOT 表 1 的结果能直接排名吗？",
+      "question": {
+        "text": "Compare the results in PLOT Table 1: are the evaluation settings comparable?",
+        "kind": "result",
+        "pairs": [
+          [
+            "arxiv_2210_01253::tab_003::T1::res_0000",
+            "arxiv_2210_01253::tab_003::T1::res_0001"
+          ]
+        ]
+      },
+      "paper_ids": [
+        "arxiv_2210_01253"
+      ]
+    }
+  ]
+}
