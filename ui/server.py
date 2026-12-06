@@ -18,6 +18,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import base64
 import json
 import sys
@@ -474,7 +475,9 @@ class Handler(BaseHTTPRequestHandler):
         if self.path in ("/", "/index.html", "/tools"):
             self._send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
         elif self.path == "/api/health":
-            self._json(200, {"ok": True, "papers": len(PAPERS),
+            self._json(200, {"ok": True, "application": "aiaa5032-paper-research-agent",
+                             "instance": hashlib.sha256(str(ROOT.resolve()).encode()).hexdigest()[:12],
+                             "papers": len(PAPERS),
                              "uploads": len(UPLOADS.list_papers()),
                              "cases": len(CASES), "llm": LLM.available})
         elif self.path == "/api/settings":

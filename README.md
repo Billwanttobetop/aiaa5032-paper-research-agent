@@ -2,20 +2,57 @@
 
 Final coursework project: a local research assistant with a chat workspace, folder-based papers and notes, PDF reading, evidence comparison, and a separate live workflow view. This public repository contains the runnable submission, tests and demonstration cases. Presentation slides and personal course materials are excluded.
 
-## Run locally
+## Start the app
 
-Python **3.10–3.13** is supported. Python **3.12** is recommended. Install Python 3.12 first, then:
+[**▶ Start after setup**](#start-after-setup) · [**First-time setup**](#first-time-setup)
+
+Download with **Code → Download ZIP** and extract it, or clone:
 
 ```sh
 git clone https://github.com/Billwanttobetop/aiaa5032-paper-research-agent.git
 cd aiaa5032-paper-research-agent
-sh scripts/bootstrap.sh
-.venv/bin/python run.py --port 8770
 ```
 
-Open <http://127.0.0.1:8770>. The service binds to this computer only. Use `?lang=en` for English interface labels. The standard interface uses Chinese labels.
+GitHub hosts the source. Run the following launch files on your own computer.
 
-If Python 3.12 has a different executable name, pass its full path using `PYTHON312`. Alternatively create a virtual environment using a supported Python and install `requirements.txt`. Local compiled dependency folders are never distributed.
+### First-time setup
+
+Install **Python 3.12** from [python.org](https://www.python.org/downloads/), then:
+
+| Computer | Configure once | Start each time |
+| --- | --- | --- |
+| macOS | Double-click **Setup.command** | Double-click **Start.command** |
+| Windows | Double-click **Setup.bat** | Double-click **Start.bat** |
+| Linux | `sh scripts/bootstrap.sh` | `sh start.sh` |
+
+Windows setup uses the Python Launcher (`py`), included with the standard Python installer. Setup creates a local `.venv` and installs dependencies, using the internet. If your environment is already configured, skip setup.
+
+If an extracted macOS `.command` file cannot execute, open Terminal in the project folder and run `chmod +x Start.command Setup.command`, or use `sh start.sh`. Some ZIP extractors remove executable permissions.
+
+### Start after setup
+
+**Double-click Start.command (macOS) or Start.bat (Windows).** The launcher checks the environment, starts the service and opens the browser when ready. Daily use needs no terminal command or environment activation.
+
+- Keep the terminal window open. Press **Ctrl+C** there to stop the app.
+- Starting the same project again opens its existing page instead of creating another server.
+- If a different service or project copy occupies the port, the launcher reports the conflict. It does not close that service or silently change ports.
+- Missing dependencies prompt you to run Setup. Recreate `.venv` on a new computer instead of copying it.
+
+The page opens at <http://127.0.0.1:8770>. Open **Settings** to enter **your own** DeepSeek key. The app can open without a key; Full10 evidence examples remain available.
+
+Optional commands in the project folder:
+
+```sh
+# Linux / macOS
+sh start.sh --check
+sh start.sh --port 8771
+
+# Windows
+Start.bat --check
+Start.bat --port 8771
+```
+
+Use `?lang=en` in the browser address for English labels. Existing environments support Python 3.10–3.13. Setup uses the recommended Python 3.12. If its executable has another name on macOS/Linux, use `PYTHON312=/full/path/python3.12 sh scripts/bootstrap.sh`.
 
 ## Supply your own API key
 
